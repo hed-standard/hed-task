@@ -152,7 +152,7 @@ The word 'red', 'green' or 'blue' flashes in red or green letters on a black scr
 
 ### Relation to the catalog
 
-**Base form of [Stroop Color-Word Task](../tasks/hedtsk_stroop_color_word.md).** A manual Stroop (hedvar_stroop_color_word__manual_button_press_stroop) with only two print colors, each mapped to a mouse button, and a third color word ('blue') that names no response color as the neutral condition. Holbrook et al. (2025) point out that, unlike the classic form, the word is not mapped one to one onto the responses. No catalog variant restricts the response set to two of the named colors. The authors themselves call it distinct from the traditional Stroop (paper, Discussion, 10.1 Convergent validity): 'The present study's Stroop required participants to focus on two of three colors and did not employ color-­key mapping for each color, thereby deemphasizing word reading.'
+**Base form of [Stroop Task](../tasks/hedtsk_stroop.md).** A manual Stroop (hedvar_stroop__manual_button_press_stroop) with only two print colors, each mapped to a mouse button, and a third color word ('blue') that names no response color as the neutral condition. Holbrook et al. (2025) point out that, unlike the classic form, the word is not mapped one to one onto the responses. No catalog variant restricts the response set to two of the named colors. The authors themselves call it distinct from the traditional Stroop (paper, Discussion, 10.1 Convergent validity): 'The present study's Stroop required participants to focus on two of three colors and did not employ color-­key mapping for each color, thereby deemphasizing word reading.'
 
 The model differs from the base form on 2 answers; they are marked in the table below.
 
@@ -361,7 +361,7 @@ What `python src/paper_models.py check` reports for this file. Notes do not make
 - Flanker task: 2 differences from the base form of hedtsk_eriksen_flanker
 - Flanker task:   facet task_io_device: ['computer_screen', 'mouse'], catalog ['computer_screen', 'keys_or_buttons']
 - Flanker task:   facet trial_structure: ['fixed_time_trials', 'interleaved_trials'], catalog ['deadline_trials', 'fixed_time_trials']
-- Stroop task: 2 differences from the base form of hedtsk_stroop_color_word
+- Stroop task: 2 differences from the base form of hedtsk_stroop
 - Stroop task:   facet task_io_device: ['computer_screen', 'mouse'], catalog ['computer_screen', 'microphone']
 - Stroop task:   facet trial_structure: ['fixed_time_trials', 'interleaved_trials'], catalog ['fixed_time_trials']
 - Go/no-go task: 3 differences from the base form of hedtsk_go_no_go

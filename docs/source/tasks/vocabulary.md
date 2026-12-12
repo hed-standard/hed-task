@@ -44,8 +44,10 @@ Rules of the game type `respond_to_rule`.
 | <span id="rule-respond-to-rule-competitor-none"></span>`none` | Nothing competes with the correct response. |
 | <span id="rule-respond-to-rule-competitor-neighbouring-items"></span>`neighbouring_items` | Items next to the target call for a different response (the flankers of a flanker display). |
 | <span id="rule-respond-to-rule-competitor-irrelevant-dimension"></span>`irrelevant_dimension` | Another feature of the same item, which the player must ignore, calls for a different response (the word in Stroop). |
+| <span id="rule-respond-to-rule-competitor-distractor"></span>`distractor` | Something in or beside the item, which the player must ignore, calls for none of the responses but can draw attention away (the threat word in the emotional Stroop). |
 | <span id="rule-respond-to-rule-competitor-noise-or-mask"></span>`noise_or_mask` | Noise or a mask degrades the target. |
 | <span id="rule-respond-to-rule-competitor-preceding-prime"></span>`preceding_prime` | An item shown just before the target favours one response. |
+| <span id="rule-respond-to-rule-competitor-preceding-distractor"></span>`preceding_distractor` | An item shown just before the target, which the player must ignore, calls for none of the responses but can draw attention away (a masked threat word). |
 | <span id="rule-respond-to-rule-competitor-previous-rule"></span>`previous_rule` | The rule that was in force a moment ago still favours its own response. |
 
 <span id="rule-respond-to-rule-cue"></span>**Does a cue come before the target?** Rule `cue`, default `none`.

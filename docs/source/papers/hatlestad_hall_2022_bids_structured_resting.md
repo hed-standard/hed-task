@@ -34,7 +34,7 @@ Hatlestad-Hall, C., Rygvold, T. W., &amp; Andersson, S. (2022). BIDS-structured 
 | 5 | Rey Auditory Verbal Learning Test (scores in participants.tsv; not an EEG recording) | not modeled here; catalog task [Rey Auditory Verbal Learning Task](../tasks/hedtsk_rey_auditory_verbal_learning.md) | Given by a clinical psychologist at the first timepoint; when relative to the EEG is not stated. |
 | 6 | WAIS-IV Digit Span, forward, backward and sequencing (scores in participants.tsv) | not modeled here; catalog task [Digit Span Task](../tasks/hedtsk_digit_span.md) | First timepoint; when relative to the EEG is not stated. |
 | 7 | D-KEFS Trail Making Test (scores in participants.tsv) | not modeled here; catalog task [Trail Making Task](../tasks/hedtsk_trail_making.md) | First timepoint; when relative to the EEG is not stated. |
-| 8 | D-KEFS Colour-Word Interference Test (scores in participants.tsv) | not modeled here; catalog task [Stroop Color-Word Task](../tasks/hedtsk_stroop_color_word.md) | First timepoint; when relative to the EEG is not stated. |
+| 8 | D-KEFS Colour-Word Interference Test (scores in participants.tsv) | not modeled here; catalog task [Stroop Task](../tasks/hedtsk_stroop.md) | First timepoint; when relative to the EEG is not stated. |
 | 9 | D-KEFS Verbal Fluency, phonemic, semantic and switching (scores in participants.tsv) | not modeled here; catalog task [Verbal Fluency Task](../tasks/hedtsk_verbal_fluency.md) | First timepoint; when relative to the EEG is not stated. |
 
 **second timepoint (t2).** A second EEG recording for 42 of the 111 participants, 2-3 months after the first, from which a second four-minute eyes-closed rest segment was extracted.

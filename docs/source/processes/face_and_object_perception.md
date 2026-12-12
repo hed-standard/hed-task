@@ -56,7 +56,7 @@ Perception of distance and three-dimensional structure from monocular and binocu
 
 Identification of an individual from face-specific features.
 
-**Tasks that engage this process:** [Cambridge Face Memory Task](../tasks/hedtsk_cambridge_face_memory.md)
+**Tasks that engage this process:** [Cambridge Face Memory Task](../tasks/hedtsk_cambridge_face_memory.md), [Face Processing Task](../tasks/hedtsk_face_processing.md)
 
 **Fundamental references**
 
@@ -75,7 +75,7 @@ Identification of an individual from face-specific features.
 
 Recognition and processing of faces as a specialized perceptual category; N170-sensitive, FFA-dependent.
 
-**Tasks that engage this process:** [Cambridge Face Memory Task](../tasks/hedtsk_cambridge_face_memory.md), [Face Processing Task](../tasks/hedtsk_face_processing.md), [Facial Emotion Recognition Task](../tasks/hedtsk_facial_emotion_recognition.md), [Reading the Mind in the Eyes Task](../tasks/hedtsk_reading_the_mind_in_the_eyes.md), [Weapons Identification Task](../tasks/hedtsk_weapons_identification.md)
+**Tasks that engage this process:** [Affective Priming Task](../tasks/hedtsk_affective_priming.md), [Body Ownership Illusion Task](../tasks/hedtsk_body_ownership_illusion.md), [Cambridge Face Memory Task](../tasks/hedtsk_cambridge_face_memory.md), [Face Processing Task](../tasks/hedtsk_face_processing.md), [Facial Emotion Recognition Task](../tasks/hedtsk_facial_emotion_recognition.md), [Mnemonic Similarity Task](../tasks/hedtsk_mnemonic_similarity.md), [Paired Associates Learning Task](../tasks/hedtsk_paired_associates_learning.md), [Reading the Mind in the Eyes Task](../tasks/hedtsk_reading_the_mind_in_the_eyes.md), [Stroop Task](../tasks/hedtsk_stroop.md), [Weapons Identification Task](../tasks/hedtsk_weapons_identification.md)
 
 **Fundamental references**
 
@@ -126,7 +126,7 @@ Detection and interpretation of moving stimuli; includes global motion and optic
 
 Perception of odor via the olfactory system.
 
-**Tasks that engage this process:** none in the current Catalog.
+**Tasks that engage this process:** [Autobiographical Memory Task](../tasks/hedtsk_autobiographical_memory.md)
 
 **Fundamental references**
 
@@ -158,7 +158,7 @@ Categorization of sensory input according to its structure.
 
 Perception of bodily sensations, including touch, proprioception, temperature, and pain.
 
-**Tasks that engage this process:** none in the current Catalog.
+**Tasks that engage this process:** [Artificial Grammar Learning Task](../tasks/hedtsk_artificial_grammar_learning.md), [Body Ownership Illusion Task](../tasks/hedtsk_body_ownership_illusion.md), [Contextual Cueing Task](../tasks/hedtsk_contextual_cueing.md), [Instrumental Conditioning Task](../tasks/hedtsk_instrumental_conditioning.md), [Posner Spatial Cueing Task](../tasks/hedtsk_posner_spatial_cueing.md), [Psychological Refractory Period Task](../tasks/hedtsk_psychological_refractory_period.md)
 
 **Further references**
 
@@ -192,7 +192,7 @@ Assignment of visual input to a shape category prior to semantic identification.
 
 Identification of objects from visual input, invariant over viewpoint, size, and lighting.
 
-**Tasks that engage this process:** [Face Processing Task](../tasks/hedtsk_face_processing.md), [Picture Naming Task](../tasks/hedtsk_picture_naming.md), [Picture-Word Interference Task](../tasks/hedtsk_picture_word_interference.md), [Weapons Identification Task](../tasks/hedtsk_weapons_identification.md)
+**Tasks that engage this process:** [Cambridge Face Memory Task](../tasks/hedtsk_cambridge_face_memory.md), [Face Processing Task](../tasks/hedtsk_face_processing.md), [Picture Naming Task](../tasks/hedtsk_picture_naming.md), [Picture-Word Interference Task](../tasks/hedtsk_picture_word_interference.md), [Semantic Priming Task](../tasks/hedtsk_semantic_priming.md), [Visual Search Task](../tasks/hedtsk_visual_search.md), [Weapons Identification Task](../tasks/hedtsk_weapons_identification.md)
 
 **Further references**
 
@@ -205,7 +205,7 @@ Identification of objects from visual input, invariant over viewpoint, size, and
 
 Perception of visual information; includes form, motion, depth, color, and spatial layout.
 
-**Tasks that engage this process:** [Affective Picture Viewing Task](../tasks/hedtsk_affective_picture_viewing.md), [Biological Motion Perception Task](../tasks/hedtsk_biological_motion_perception.md), [Cambridge Face Memory Task](../tasks/hedtsk_cambridge_face_memory.md), [Digit Symbol Substitution Task](../tasks/hedtsk_digit_symbol_substitution.md), [Face Processing Task](../tasks/hedtsk_face_processing.md), [Mental Rotation Task](../tasks/hedtsk_mental_rotation.md), [Navon Task](../tasks/hedtsk_navon.md), [Random Dot Kinematogram Task](../tasks/hedtsk_random_dot_kinematogram.md), [Raven's Progressive Matrices Task](../tasks/hedtsk_ravens_progressive_matrices.md), [Useful Field of View Task](../tasks/hedtsk_useful_field_of_view.md), [Visual Masking Task](../tasks/hedtsk_visual_masking.md), [Visual Search Task](../tasks/hedtsk_visual_search.md)
+**Tasks that engage this process:** [Affective Picture Viewing Task](../tasks/hedtsk_affective_picture_viewing.md), [Biological Motion Perception Task](../tasks/hedtsk_biological_motion_perception.md), [Cambridge Face Memory Task](../tasks/hedtsk_cambridge_face_memory.md), [Digit Span Task](../tasks/hedtsk_digit_span.md), [Digit Symbol Substitution Task](../tasks/hedtsk_digit_symbol_substitution.md), [Face Processing Task](../tasks/hedtsk_face_processing.md), [Finger Tapping Task](../tasks/hedtsk_finger_tapping.md), [Heartbeat Detection Task](../tasks/hedtsk_heartbeat_detection.md), [Mental Rotation Task](../tasks/hedtsk_mental_rotation.md), [Mismatch Negativity Task](../tasks/hedtsk_mismatch_negativity.md), [Navon Task](../tasks/hedtsk_navon.md), [Oddball Task](../tasks/hedtsk_oddball.md), [Random Dot Kinematogram Task](../tasks/hedtsk_random_dot_kinematogram.md), [Raven's Progressive Matrices Task](../tasks/hedtsk_ravens_progressive_matrices.md), [Useful Field of View Task](../tasks/hedtsk_useful_field_of_view.md), [Verbal Fluency Task](../tasks/hedtsk_verbal_fluency.md), [Visual Masking Task](../tasks/hedtsk_visual_masking.md), [Visual Search Task](../tasks/hedtsk_visual_search.md)
 
 **Fundamental references**
 

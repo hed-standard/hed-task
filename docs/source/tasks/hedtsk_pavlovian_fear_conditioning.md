@@ -1,156 +1,130 @@
 (hedtsk_pavlovian_fear_conditioning)=
 # Pavlovian Fear Conditioning Task
 
-**HED task ID:** `hedtsk_pavlovian_fear_conditioning`
-
 **Family:** [Conditioning, reinforcement and implicit learning tasks](families/conditioning_and_reinforcement.md)
 
 **Also known as:** Fear Conditioning, Classical Conditioning, FC
 
-A neutral CS is paired with an aversive US (shock, loud sound); conditioned responses (SCR, startle, amygdala BOLD) index fear learning.
-
-## Description
-
 A neutral conditioned stimulus (CS; auditory tone or visual cue) is paired with an aversive unconditioned stimulus (US; mild shock, loud noise). After conditioning, the CS alone elicits conditioned fear responses including skin conductance increases, heart rate changes, freezing (in animals), and subjective fear ratings (in humans). Extinction is measured in a subsequent phase where the CS is presented without the US. The task is fundamental to understanding emotional learning and has been used extensively to study the amygdala's role in fear acquisition and the prefrontal cortex's role in extinction.
 
-## Game model
+## Base form
 
-The base form of the task, the one the inclusion test defines, as a game, in the terms
-of the [game vocabulary](vocabulary.md). [The task model](../task_model.md) explains the
-parts. A variant states only what it changes.
+What every variation of the task has. The terms of the game are defined in the
+[game vocabulary](vocabulary.md).
 
-- **Game type:** <a href="vocabulary.html#game-experience-passively">Experience passively</a> (`experience_passively`)
-- **Game rules:** the answers that differ from the defaults of the game type
-  - *What is the player told to do while it runs?* <a href="vocabulary.html#rule-experience-passively-instruction-none">none</a>
-- **Game motivators:**
-  - *Is there an incentive or motivating factor beyond being asked?* <a href="vocabulary.html#motivator-incentive-outcome">outcome</a>
-  - *Can the player gain, lose, or both?* <a href="vocabulary.html#motivator-sign-loss">loss</a>
-  - *What earns the outcome, as the task is presented to the player?* <a href="vocabulary.html#motivator-earned-by-nothing">nothing</a>
-  - *What is the outcome?* <a href="vocabulary.html#motivator-what-aversive">aversive</a>
-  - *Is the outcome real?* <a href="vocabulary.html#motivator-real-paid">paid</a>
-- **Game phases:** <a href="vocabulary.html#phase-acquisition">acquisition</a>, <a href="vocabulary.html#phase-extinction">extinction</a>
-- **Game facets:**
-  - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>, <a href="vocabulary.html#facet-stimulus-modality-somatic">somatic</a>
-  - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-electrical">electrical</a>, <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>
-  - Emotional aspect: <a href="vocabulary.html#facet-emotional-aspect-emotion-induction">emotion induction</a>
-  - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-stimulator">stimulator</a>
-  - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
-  - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
-- **Settings:** <a href="vocabulary.html#setting-reward-probability">reward probability</a>
-- **Material:** A neutral visual cue or tone (CS+) paired with a mild shock or loud noise, and a second cue (CS-) that is never paired.
+- Does: Participants view a neutral stimulus (CS+) paired with an aversive unconditioned stimulus (US, typically mild shock or loud noise). Another stimulus (CS-) is never paired. Acquisition is followed by extinction (CS+ presented without US). Optional: A day or more after extinction the extinguished CS is tested again without the US to measure retention of extinction. Optional: A single reactivation presentation of the CS a day after acquisition is followed by extinction within a window of minutes to hours. Optional: After acquisition to one CS, cues differing from it by graded amounts are tested and fear is plotted against similarity.
+- Game type: <a href="vocabulary.html#game-experience-passively">Experience passively</a>
+- Instruction: <a href="vocabulary.html#rule-experience-passively-instruction-none">none</a>
+- Report after: <a href="vocabulary.html#rule-experience-passively-report-after-rating">rating</a>
+- Incentive: <a href="vocabulary.html#motivator-incentive-outcome">outcome</a>
+- Sign: <a href="vocabulary.html#motivator-sign-loss">loss</a>
+- Earned by: <a href="vocabulary.html#motivator-earned-by-nothing">nothing</a>
+- What: <a href="vocabulary.html#motivator-what-aversive">aversive</a>
+- Real: <a href="vocabulary.html#motivator-real-paid">paid</a>
+- Emotional aspect: <a href="vocabulary.html#facet-emotional-aspect-emotion-induction">emotion induction</a>
+- Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
+- Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
+- Settings: <a href="vocabulary.html#setting-reward-probability">reward probability</a>
+- Material: A neutral visual cue or tone (CS+) paired with a mild shock or loud noise, and a second cue (CS-) that is never paired.
 
-## Inclusion test
+An experiment is an instance of the task when it has the base form, varies at least
+one of the variables and records at least one of the measures below.
 
-An experiment is an instance of this task when its procedure matches, it manipulates at
-least one of the listed variables, and it records at least one of the listed measures.
+- Varies:
+  - CS+/CS- discrimination
+  - Reinforcement schedule (partial vs. 100%)
+  - Extinction timing
+  - Reinstatement/renewal context
+  - CS-US interval (trace gap vs. delay)
+  - Predictive cue (context as the CS vs. discrete cue)
+  - Number of conditioned cues (compound CS vs. single CS)
+- Measures:
+  - Differential SCR (CS+ > CS-)
+  - Startle potentiation
+  - FMRI amygdala and vmPFC activation
+  - Fear ratings
+  - Extinction learning curve
 
-```{list-table}
-:widths: 15 85
-:header-rows: 0
+## Cognitive processes
 
-* - **Procedure**
-  - 1. Participants view a neutral stimulus (CS+) paired with an aversive unconditioned stimulus (US, typically mild shock or loud noise).
-    2. Another stimulus (CS-) is never paired.
-    3. Acquisition is followed by extinction (CS+ presented without US).
-    4. Optional: A day or more after extinction the extinguished CS is tested again without the US to measure retention of extinction.
-    5. Optional: A single reactivation presentation of the CS a day after acquisition is followed by extinction within a window of minutes to hours.
-    6. Optional: After acquisition to one CS, cues differing from it by graded amounts are tested and fear is plotted against similarity.
-* - **Manipulations**
-  - - CS+/CS- discrimination
-    - Reinforcement schedule (partial vs. 100%)
-    - Extinction timing
-    - reinstatement/renewal context
-    - CS-US interval (trace gap vs. delay)
-    - Predictive cue (context as the CS vs. discrete cue)
-    - Number of conditioned cues (compound CS vs. single CS)
-* - **Measurements**
-  - - Differential SCR (CS+ > CS-)
-    - Startle potentiation
-    - fMRI amygdala and vmPFC activation
-    - Fear ratings
-    - Extinction learning curve
-```
+Every variation of the task is designed to engage:
 
-## Variants
+- [Pavlovian conditioning](../processes/associative_learning_and_reinforcement.md#hed-pavlovian-conditioning)
+- [Associative learning](../processes/associative_learning_and_reinforcement.md#hed-associative-learning)
+- [Extinction](../processes/associative_learning_and_reinforcement.md#hed-extinction)
+- [Avoidance motivation](../processes/reward_anticipation_and_motivation.md#hed-avoidance-motivation)
+- [Emotion regulation](../processes/emotion_perception_and_regulation.md#hed-emotion-regulation)
 
-Attested forms of the task that change the participant's job: a rule, the phases, a
-second game combined in, or a change the vocabulary cannot yet code (said in the note).
-Each states only what differs from the base form above and inherits the rest. The
-identifier is `hedvar_<task>__<variant>`.
+Each variation lists the further processes it engages.
+
+## Variations
+
+The forms of the task that studies use, each described in full.
 
 ```{list-table}
-:widths: 22 33 15 30
+:widths: 20 40 40
 :header-rows: 1
 
-* - Name
-  - What differs
-  - Processes added
-  - Note
-* - Extinction Recall
-
-    `hedvar_pavlovian_fear_conditioning__extinction_recall`
-  - phases: <a href="vocabulary.html#phase-acquisition">acquisition</a>, <a href="vocabulary.html#phase-extinction">extinction</a>, <a href="vocabulary.html#phase-test">test</a>
-  - [Consolidation](../processes/long_term_memory.md#hed-consolidation)
-  - A day or more after extinction the extinguished CS is tested again without the US to measure retention of extinction.
-* - Renewal (Context Change)
-
-    `hedvar_pavlovian_fear_conditioning__renewal_context_change`
-  - phases: <a href="vocabulary.html#phase-acquisition">acquisition</a>, <a href="vocabulary.html#phase-extinction">extinction</a>
-  - -
-  - Acquisition in one setting, extinction in another, and the CS tested back in the original or a new setting where fear returns.
-* - Reinstatement
-
-    `hedvar_pavlovian_fear_conditioning__reinstatement`
-  - phases: <a href="vocabulary.html#phase-acquisition">acquisition</a>, <a href="vocabulary.html#phase-extinction">extinction</a>
-  - -
-  - After extinction a few unsignalled USs are given and the CS is then tested, where fear returns.
-* - Reconsolidation Paradigm
-
-    `hedvar_pavlovian_fear_conditioning__reconsolidation_paradigm`
-  - phases: <a href="vocabulary.html#phase-acquisition">acquisition</a>, <a href="vocabulary.html#phase-extinction">extinction</a>, <a href="vocabulary.html#phase-test">test</a>
-  - [Reconsolidation](../processes/long_term_memory.md#hed-reconsolidation)
-  - A single reactivation presentation of the CS a day after acquisition is followed by extinction within a window of minutes to hours.
-* - Generalization Gradient
-
-    `hedvar_pavlovian_fear_conditioning__generalization_gradient`
-  - phases: <a href="vocabulary.html#phase-acquisition">acquisition</a>, <a href="vocabulary.html#phase-test">test</a>
-  - -
-  - After acquisition to one CS, cues differing from it by graded amounts are tested and fear is plotted against similarity.
-* - Instructed vs. Uninstructed
-
-    `hedvar_pavlovian_fear_conditioning__instructed_vs_uninstructed`
-  - named form
-  - -
-  - Some participants are told in advance which cue predicts the US, so the contingency is given verbally rather than learned by exposure.
-```
-
-## Versions
-
-Named ways of running the base form with the same job: another sense, material or
-device, or a named instrument. Each states only what differs from the base form and
-inherits the rest; a named instrument may differ in name only. A paper's task is
-compared with the base form or a variant, never with a version.
-
-```{list-table}
-:widths: 22 33 15 30
-:header-rows: 1
-
-* - Name
-  - What differs
-  - Processes added
-  - Note
-* - Contextual Conditioning
-
-    `hedvar_pavlovian_fear_conditioning__contextual_conditioning`
-  - stimulus type: <a href="vocabulary.html#facet-stimulus-type-scenes">scenes</a>, <a href="vocabulary.html#facet-stimulus-type-electrical">electrical</a>
-  - -
-  - No discrete cue predicts the US; it arrives at unpredictable times within one of two settings, so the setting itself becomes the CS.
-* - Compound CS Conditioning
-
-    `hedvar_pavlovian_fear_conditioning__compound_cs_conditioning`
-  - stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>, <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>, <a href="vocabulary.html#facet-stimulus-modality-somatic">somatic</a>; stimulus type: <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>, <a href="vocabulary.html#facet-stimulus-type-tones">tones</a>, <a href="vocabulary.html#facet-stimulus-type-electrical">electrical</a>; task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-headphones">headphones</a>, <a href="vocabulary.html#facet-task-io-device-stimulator">stimulator</a>
-  - [Auditory perception](../processes/auditory_and_pre_attentive_deviance_processing.md#hed-auditory-perception)
+* - Variation
+  - Description
+  - Variation differences
+* - <span id="variation-compound-cs-conditioning"></span>Compound CS Conditioning
   - Two cues (a light and a tone) are presented together before the US and later tested as elements and as a compound.
+  - - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>, <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>, <a href="vocabulary.html#facet-stimulus-modality-somatic">somatic</a>
+    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>, <a href="vocabulary.html#facet-stimulus-type-tones">tones</a>, <a href="vocabulary.html#facet-stimulus-type-electrical">electrical</a>
+    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-headphones">headphones</a>, <a href="vocabulary.html#facet-task-io-device-stimulator">stimulator</a>
+    - Phases: <a href="vocabulary.html#phase-acquisition">acquisition</a>, <a href="vocabulary.html#phase-extinction">extinction</a>
+    - Also engages: [Auditory perception](../processes/auditory_and_pre_attentive_deviance_processing.md#hed-auditory-perception)
+* - <span id="variation-contextual-conditioning"></span>Contextual Conditioning
+  - No discrete cue predicts the US; it arrives at unpredictable times within one of two settings, so the setting itself becomes the CS.
+  - - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>, <a href="vocabulary.html#facet-stimulus-modality-somatic">somatic</a>
+    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-scenes">scenes</a>, <a href="vocabulary.html#facet-stimulus-type-electrical">electrical</a>
+    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-stimulator">stimulator</a>
+    - Phases: <a href="vocabulary.html#phase-acquisition">acquisition</a>, <a href="vocabulary.html#phase-extinction">extinction</a>
+* - <span id="variation-extinction-recall"></span>Extinction Recall
+  - A day or more after extinction the extinguished CS is tested again without the US to measure retention of extinction.
+  - - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>, <a href="vocabulary.html#facet-stimulus-modality-somatic">somatic</a>
+    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-electrical">electrical</a>, <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>
+    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-stimulator">stimulator</a>
+    - Phases: <a href="vocabulary.html#phase-acquisition">acquisition</a>, <a href="vocabulary.html#phase-extinction">extinction</a>, <a href="vocabulary.html#phase-test">test</a>
+    - Also engages: [Consolidation](../processes/long_term_memory.md#hed-consolidation)
+* - <span id="variation-generalization-gradient"></span>Generalization Gradient
+  - After acquisition to one CS, cues differing from it by graded amounts are tested and fear is plotted against similarity.
+  - - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>, <a href="vocabulary.html#facet-stimulus-modality-somatic">somatic</a>
+    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-electrical">electrical</a>, <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>
+    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-stimulator">stimulator</a>
+    - Phases: <a href="vocabulary.html#phase-acquisition">acquisition</a>, <a href="vocabulary.html#phase-test">test</a>
+* - <span id="variation-instructed-vs-uninstructed"></span>Instructed vs. Uninstructed
+  - Some participants are told in advance which cue predicts the US, so the contingency is given verbally rather than learned by exposure.
+  - - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>, <a href="vocabulary.html#facet-stimulus-modality-somatic">somatic</a>
+    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-electrical">electrical</a>, <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>
+    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-stimulator">stimulator</a>
+    - Phases: <a href="vocabulary.html#phase-acquisition">acquisition</a>, <a href="vocabulary.html#phase-extinction">extinction</a>
+* - <span id="variation-pavlovian-fear-conditioning-task-original-form"></span>Pavlovian Fear Conditioning Task, original form
+  - Provisional record of the form the task record described before 2026-12-12; its name and description are still to be written.
+  - - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>, <a href="vocabulary.html#facet-stimulus-modality-somatic">somatic</a>
+    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-electrical">electrical</a>, <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>
+    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-stimulator">stimulator</a>
+    - Phases: <a href="vocabulary.html#phase-acquisition">acquisition</a>, <a href="vocabulary.html#phase-extinction">extinction</a>
+* - <span id="variation-reconsolidation-paradigm"></span>Reconsolidation Paradigm
+  - A single reactivation presentation of the CS a day after acquisition is followed by extinction within a window of minutes to hours.
+  - - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>, <a href="vocabulary.html#facet-stimulus-modality-somatic">somatic</a>
+    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-electrical">electrical</a>, <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>
+    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-stimulator">stimulator</a>
+    - Phases: <a href="vocabulary.html#phase-acquisition">acquisition</a>, <a href="vocabulary.html#phase-extinction">extinction</a>, <a href="vocabulary.html#phase-test">test</a>
+    - Also engages: [Reconsolidation](../processes/long_term_memory.md#hed-reconsolidation)
+* - <span id="variation-reinstatement"></span>Reinstatement
+  - After extinction a few unsignalled USs are given and the CS is then tested, where fear returns.
+  - - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>, <a href="vocabulary.html#facet-stimulus-modality-somatic">somatic</a>
+    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-electrical">electrical</a>, <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>
+    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-stimulator">stimulator</a>
+    - Phases: <a href="vocabulary.html#phase-acquisition">acquisition</a>, <a href="vocabulary.html#phase-extinction">extinction</a>
+* - <span id="variation-renewal-context-change"></span>Renewal (Context Change)
+  - Acquisition in one setting, extinction in another, and the CS tested back in the original or a new setting where fear returns.
+  - - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>, <a href="vocabulary.html#facet-stimulus-modality-somatic">somatic</a>
+    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-electrical">electrical</a>, <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>
+    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-stimulator">stimulator</a>
+    - Phases: <a href="vocabulary.html#phase-acquisition">acquisition</a>, <a href="vocabulary.html#phase-extinction">extinction</a>
 ```
 
 ## Studies compared with this task
@@ -187,4 +161,14 @@ This task is designed to engage the following processes:
 - Cognitive Atlas: [pavlovian conditioning task](https://www.cognitiveatlas.org/task/id/trm_4c898acd1f28e) (close match)
 
 - CogPO: [Classical Conditioning Paradigm](http://www.wiki.cogpo.org/index.php?title=Classical_Conditioning_Paradigm) (close match)
+
+### Datasets
+
+Datasets on [NEMAR](https://nemar.org) that run the task, from the task models of their papers:
+
+- Semantic_conditioning: [10.82901/nemar.on005410](https://doi.org/10.82901/nemar.on005410)
+
+Datasets that may run the task, not yet checked:
+
+- SUBEMOcondEEG1: [10.82901/nemar.on007114](https://doi.org/10.82901/nemar.on007114)
 

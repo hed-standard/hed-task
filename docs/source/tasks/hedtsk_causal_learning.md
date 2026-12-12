@@ -1,118 +1,88 @@
 (hedtsk_causal_learning)=
 # Causal Learning Task
 
-**HED task ID:** `hedtsk_causal_learning`
-
 **Family:** [Conditioning, reinforcement and implicit learning tasks](families/conditioning_and_reinforcement.md)
 
 **Also known as:** Contingency Judgment Task, Contingency Learning Task, Causal Judgment Task, Causal Induction Task, Delta-P Task, Allergy Prediction Task
 
-Participants observe cue-outcome pairings across trials and judge the causal strength of the relationship; judgment profiles across contingency conditions index causal induction and associative learning mechanisms.
-
-## Description
-
 Causal learning tasks measure how people acquire and represent causal relationships from observed co-occurrences. In the standard contingency judgment paradigm, participants observe a series of trials in which a candidate cause (e.g., a food, a medicine, a button press) is either present or absent and an outcome (e.g., an allergic reaction, a health improvement, a light turning on) either occurs or does not. After observing multiple trials, participants rate the causal strength of the relationship (typically -100 to +100 or 0 to 100). The normative benchmark is delta-P (P(outcome|cause) - P(outcome|no cause)), but human judgments systematically deviate: they are sensitive to outcome density, show cue competition effects (blocking, overshadowing), and are influenced by prior causal beliefs. Associative models (Rescorla-Wagner) and statistical models (causal power; Cheng, 1997) compete to explain these patterns. The paradigm bridges associative learning, causal reasoning, and Bayesian inference literatures. It is the human analogue of animal conditioning studies and is foundational for understanding how people learn cause-effect relationships in medicine, engineering, and everyday reasoning.
 
-## Game model
+## Base form
 
-The base form of the task, the one the inclusion test defines, as a game, in the terms
-of the [game vocabulary](vocabulary.md). [The task model](../task_model.md) explains the
-parts. A variant states only what it changes.
+What every variation of the task has. The terms of the game are defined in the
+[game vocabulary](vocabulary.md).
 
-- **Game type:** <a href="vocabulary.html#game-study-then-test">Study, then be tested</a> (`study_then_test`)
-- **Game rules:** the answers that differ from the defaults of the game type
-  - *What is studied?* <a href="vocabulary.html#rule-study-then-test-studied-material-pairs">pairs</a>
-  - *How long is it held?* <a href="vocabulary.html#rule-study-then-test-retention-interval-seconds">seconds</a>
-- **Game motivators:**
-  - *Is there an incentive or motivating factor beyond being asked?* <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
-- **Game phases:** none beyond the game's own structure
-- **Game facets:**
-  - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
-  - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-pictures">pictures</a>, <a href="vocabulary.html#facet-stimulus-type-words">words</a>
-  - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
-  - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
-  - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
-- **Settings:** <a href="vocabulary.html#setting-number-of-trials">number of trials</a>, <a href="vocabulary.html#setting-set-size">set size</a>, <a href="vocabulary.html#setting-target-probability">target probability</a>
-- **Material:** Trials showing whether a candidate cause (a food, a medicine, a button press) is present and whether an outcome (an allergic reaction, a light turning on) follows.
+- Does: Participants observe a series of trials presenting the presence/absence of candidate causes and occurrence/non-occurrence of outcomes, then judge the causal strength of cause-outcome relationships.
+- Game type: <a href="vocabulary.html#game-study-then-test">Study, then be tested</a>
+- Cycles: <a href="vocabulary.html#rule-study-then-test-cycles-one">one</a>
+- Interval filler: <a href="vocabulary.html#rule-study-then-test-interval-filler-nothing">nothing</a>
+- Study and test: <a href="vocabulary.html#rule-study-then-test-study-and-test-separate">separate</a>
+- Retention interval: <a href="vocabulary.html#rule-study-then-test-retention-interval-seconds">seconds</a>
+- Studied material: <a href="vocabulary.html#rule-study-then-test-studied-material-pairs">pairs</a>
+- Study instruction: <a href="vocabulary.html#rule-study-then-test-study-instruction-remember-all">remember all</a>
+- Study job: <a href="vocabulary.html#rule-study-then-test-study-job-view">view</a>
+- Test form: <a href="vocabulary.html#rule-study-then-test-test-form-cued-recall">cued recall</a>
+- Incentive: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
+- Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
+- Stimulus type: <a href="vocabulary.html#facet-stimulus-type-pictures">pictures</a>, <a href="vocabulary.html#facet-stimulus-type-words">words</a>
+- Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
+- Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
+- Settings: <a href="vocabulary.html#setting-number-of-trials">number of trials</a>, <a href="vocabulary.html#setting-set-size">set size</a>, <a href="vocabulary.html#setting-target-probability">target probability</a>
+- Material: Trials showing whether a candidate cause (a food, a medicine, a button press) is present and whether an outcome (an allergic reaction, a light turning on) follows.
 
-## Inclusion test
+An experiment is an instance of the task when it has the base form, varies at least
+one of the variables and records at least one of the measures below.
 
-An experiment is an instance of this task when its procedure matches, it manipulates at
-least one of the listed variables, and it records at least one of the listed measures.
+- Varies:
+  - Contingency (delta-P value: positive, zero, negative)
+  - Outcome base rate (common vs. rare outcomes)
+  - Cue competition (blocking, backward blocking, overshadowing, relative validity)
+  - Number of trials
+  - Trial-by-trial vs. summary presentation
+  - Number of candidate causes
+  - Temporal contiguity between cause and outcome
+- Measures:
+  - Causal strength ratings
+  - Trial-by-trial prediction accuracy
+  - Judgment latency
+  - Sensitivity to contingency components (P(O|C) and P(O|~C) separately)
+  - Blocking magnitude
+  - Correspondence between judgments and normative models (delta-P, causal power, Rescorla-Wagner)
 
-```{list-table}
-:widths: 15 85
-:header-rows: 0
+## Cognitive processes
 
-* - **Procedure**
-  - Participants observe a series of trials presenting the presence/absence of candidate causes and occurrence/non-occurrence of outcomes, then judge the causal strength of cause-outcome relationships.
-* - **Manipulations**
-  - - Contingency (delta-P value: positive, zero, negative)
-    - Outcome base rate (common vs. rare outcomes)
-    - Cue competition (blocking, backward blocking, overshadowing, relative validity)
-    - Number of trials
-    - Trial-by-trial vs. summary presentation
-    - Number of candidate causes
-    - Temporal contiguity between cause and outcome
-* - **Measurements**
-  - - Causal strength ratings
-    - Trial-by-trial prediction accuracy
-    - Judgment latency
-    - Sensitivity to contingency components (P(O|C) and P(O|~C) separately)
-    - Blocking magnitude
-    - Correspondence between judgments and normative models (delta-P, causal power, Rescorla-Wagner)
-```
+Every variation of the task is designed to engage:
 
-## Variants
+- [Causal reasoning](../processes/reasoning_and_problem_solving.md#hed-causal-reasoning)
+- [Associative learning](../processes/associative_learning_and_reinforcement.md#hed-associative-learning)
+- [Reward prediction error](../processes/associative_learning_and_reinforcement.md#hed-reward-prediction-error)
+- [Probability judgment](../processes/value_based_decision_making_under_risk_and_uncertainty.md#hed-probability-judgment)
 
-Attested forms of the task that change the participant's job: a rule, the phases, a
-second game combined in, or a change the vocabulary cannot yet code (said in the note).
-Each states only what differs from the base form above and inherits the rest. The
-identifier is `hedvar_<task>__<variant>`.
+## Variations
+
+The forms of the task that studies use, each described in full.
 
 ```{list-table}
-:widths: 22 33 15 30
+:widths: 20 40 40
 :header-rows: 1
 
-* - Name
-  - What differs
-  - Processes added
-  - Note
-* - Trial-by-Trial Prediction
-
-    `hedvar_causal_learning__trial_by_trial_prediction`
-  - feedback: <a href="vocabulary.html#facet-feedback-trial-feedback">trial feedback</a>; combined with: <a href="vocabulary.html#how-interleaved">interleaved</a>, <a href="vocabulary.html#game-respond-to-rule">respond to rule</a> (The outcome is predicted on each trial before it is shown)
-  - -
-  - Before each outcome the participant predicts whether it will occur, adding a per-trial response with feedback to the stream.
-* - Causal Direction Manipulation
-
-    `hedvar_causal_learning__causal_direction_manipulation`
-  - named form
-  - -
+* - Variation
+  - Description
+  - Variation differences
+* - <span id="variation-causal-direction-manipulation"></span>Causal Direction Manipulation
   - The same trials are judged predictively (does the cause produce the effect) or diagnostically (given the effect, which cause).
-```
-
-## Versions
-
-Named ways of running the base form with the same job: another sense, material or
-device, or a named instrument. Each states only what differs from the base form and
-inherits the rest; a named instrument may differ in name only. A paper's task is
-compared with the base form or a variant, never with a version.
-
-```{list-table}
-:widths: 22 33 15 30
-:header-rows: 1
-
-* - Name
-  - What differs
-  - Processes added
-  - Note
-* - Summary vs. Sequential Presentation
-
-    `hedvar_causal_learning__summary_vs_sequential_presentation`
-  - trial structure: <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self paced trials</a>
-  - -
+  - - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
+* - <span id="variation-causal-learning-task-original-form"></span>Causal Learning Task, original form
+  - Provisional record of the form the task record described before 2026-12-12; its name and description are still to be written.
+  - - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
+* - <span id="variation-summary-vs-sequential-presentation"></span>Summary vs. Sequential Presentation
   - In the summary version the four cell counts are shown at once in a table and rated, so there is no stream of trials.
+  - - Trial structure: <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self paced trials</a>
+* - <span id="variation-trial-by-trial-prediction"></span>Trial-by-Trial Prediction
+  - Before each outcome the participant predicts whether it will occur, adding a per-trial response with feedback to the stream.
+  - - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
+    - Feedback: <a href="vocabulary.html#facet-feedback-trial-feedback">trial feedback</a>
+    - Combined with: <a href="vocabulary.html#how-interleaved">interleaved</a>, <a href="vocabulary.html#game-respond-to-rule">respond to rule</a> (The outcome is predicted on each trial before it is shown)
 ```
 
 ## Cognitive processes

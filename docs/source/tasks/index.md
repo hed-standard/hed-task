@@ -1,6 +1,6 @@
 # Tasks
 
-The task catalog holds 113 traditional cognitive and behavioral neuroscience tasks, the
+The task catalog holds 112 traditional cognitive and behavioral neuroscience tasks, the
 starting point of the HED task models. They were drawn from the Cognitive Atlas, with gaps
 filled from the literature, and each is modeled as a game. Each task page gives the canonical
 name and aliases, a description, the game model of the base form of the task (its game
@@ -29,9 +29,10 @@ Ways in:
 
 - [Tasks by family](tasks_by_family.md) lists every task under its family, with the
   family's scope statement.
-- [Tasks alphabetically](tasks_alphabetically.md) lists every task in name order, for when you
-  know the name and not the family.
-- [Tasks by game type](by_game_type.md) lists the tasks under the game their base form is.
+- [Tasks and variants alphabetically](tasks_alphabetically.md) lists every task and every
+  variant in name order, one sentence each, for when you know the name.
+- [Tasks by base task](by_base_task.md) lists every task under its game type, describes the
+  game its base form plays, and links its variants.
 - [Tasks by facet](by_facet.md) lists, for each facet value, the tasks and variants that carry it.
 - The [game vocabulary](vocabulary.md) defines every game type, rule, motivator, phase and facet
   value used on the task pages, with the settings and the ways of combining games.
@@ -40,7 +41,7 @@ Ways in:
 
 | Family | Tasks filed | Cross-listed |
 |---|---|---|
-| [Conflict and interference tasks](families/conflict_and_interference.md) | 8 | 2 |
+| [Conflict and interference tasks](families/conflict_and_interference.md) | 7 | 2 |
 | [Response inhibition and stopping tasks](families/response_inhibition.md) | 5 | - |
 | [Attentional cueing and orienting tasks](families/attentional_cueing.md) | 3 | 1 |
 | [Visual search and tracking tasks](families/visual_search_and_tracking.md) | 4 | 2 |
@@ -66,8 +67,8 @@ Ways in:
 :maxdepth: 3
 
 Tasks by family <tasks_by_family>
-Tasks alphabetically <tasks_alphabetically>
-Tasks by game type <by_game_type>
+Tasks and variants alphabetically <tasks_alphabetically>
+Tasks by base task <by_base_task>
 Tasks by facet <by_facet>
 Game vocabulary <vocabulary>
 ```

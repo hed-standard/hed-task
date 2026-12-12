@@ -15,8 +15,9 @@ Four routes lead to a task page.
 - **By name or alias.** The search box in the sidebar indexes canonical names, aliases,
   definitions and variant names, so "CWIT", "Stroop" and "color-word interference"
   all reach the Stroop Color-Word Task.
-- **By the kind of game.** [Tasks by game type](tasks/by_game_type.md) lists the
-  {{ n_tasks }} tasks under the thirteen game types, and
+- **By the kind of game.** [Tasks by base task](tasks/by_base_task.md) lists the
+  {{ n_tasks }} tasks under the thirteen game types, each with its base game described
+  and its variants linked, and
   [tasks by facet](tasks/by_facet.md) lists, for each facet value, the tasks and
   variants that carry it.
 - **By family.** The [task index](tasks/index.md) groups the tasks into task families
@@ -26,14 +27,14 @@ Four routes lead to a task page.
   tasks linked to the process, and the [task-process links](task_process_links.md) page
   gives the whole matrix.
 
-The [alphabetical list](tasks/tasks_alphabetically.md) is the fallback when you know the
-name but not the family.
+The [alphabetical list](tasks/tasks_alphabetically.md) of every task and variant is the
+fallback when you know the name but not the family.
 
 ## Reading a task page
 
-Take the [Stroop Color-Word Task](tasks/hedtsk_stroop_color_word.md) as the example.
+Take the [Stroop Color-Word Task](tasks/hedtsk_stroop.md) as the example.
 
-**Identifier and aliases.** The identifier `hedtsk_stroop_color_word` is the value to
+**Identifier and aliases.** The identifier `hedtsk_stroop` is the value to
 record when tagging. The aliases are the other names the literature uses for the same
 procedure.
 

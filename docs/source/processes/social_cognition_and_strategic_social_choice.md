@@ -18,7 +18,7 @@ This category contains 11 processes.
 
 Action in conflict with another agent's interests for a contested resource.
 
-**Tasks that engage this process:** [Prisoner's Dilemma Task](../tasks/hedtsk_prisoners_dilemma.md)
+**Tasks that engage this process:** [False Belief Task](../tasks/hedtsk_false_belief.md), [Prisoner's Dilemma Task](../tasks/hedtsk_prisoners_dilemma.md)
 
 **Further references**
 
@@ -63,7 +63,7 @@ Reproduction of observed actions or behaviors.
 
 Differential processing of members of one's own group versus other groups.
 
-**Tasks that engage this process:** [Implicit Association Task](../tasks/hedtsk_implicit_association.md), [Weapons Identification Task](../tasks/hedtsk_weapons_identification.md)
+**Tasks that engage this process:** [Implicit Association Task](../tasks/hedtsk_implicit_association.md), [Trust Game Task](../tasks/hedtsk_trust_game.md), [Weapons Identification Task](../tasks/hedtsk_weapons_identification.md)
 
 **Further references**
 
@@ -95,7 +95,7 @@ Coordinated focus by two or more agents on the same object or event, involving s
 
 Representation of another's viewpoint, visual or cognitive.
 
-**Tasks that engage this process:** [Dictator Game Task](../tasks/hedtsk_dictator_game.md), [False Belief Task](../tasks/hedtsk_false_belief.md), [Prisoner's Dilemma Task](../tasks/hedtsk_prisoners_dilemma.md), [Reading the Mind in the Eyes Task](../tasks/hedtsk_reading_the_mind_in_the_eyes.md), [Trust Game Task](../tasks/hedtsk_trust_game.md)
+**Tasks that engage this process:** [Dictator Game Task](../tasks/hedtsk_dictator_game.md), [False Belief Task](../tasks/hedtsk_false_belief.md), [Mental Rotation Task](../tasks/hedtsk_mental_rotation.md), [Prisoner's Dilemma Task](../tasks/hedtsk_prisoners_dilemma.md), [Reading the Mind in the Eyes Task](../tasks/hedtsk_reading_the_mind_in_the_eyes.md), [Trust Game Task](../tasks/hedtsk_trust_game.md)
 
 **Further references**
 
@@ -121,7 +121,7 @@ Contingent positive or negative responses to another's prior behavior.
 
 Discrimination between self-generated and other-generated states or actions.
 
-**Tasks that engage this process:** [False Belief Task](../tasks/hedtsk_false_belief.md)
+**Tasks that engage this process:** [Body Ownership Illusion Task](../tasks/hedtsk_body_ownership_illusion.md), [False Belief Task](../tasks/hedtsk_false_belief.md), [Intentional Binding Task](../tasks/hedtsk_intentional_binding.md), [Simon Task](../tasks/hedtsk_simon.md)
 
 **Fundamental references**
 
@@ -138,7 +138,7 @@ Discrimination between self-generated and other-generated states or actions.
 
 Choice involving other agents and their preferences, often in strategic settings.
 
-**Tasks that engage this process:** [Dictator Game Task](../tasks/hedtsk_dictator_game.md), [Prisoner's Dilemma Task](../tasks/hedtsk_prisoners_dilemma.md), [Trust Game Task](../tasks/hedtsk_trust_game.md), [Ultimatum Game Task](../tasks/hedtsk_ultimatum_game.md)
+**Tasks that engage this process:** [Dictator Game Task](../tasks/hedtsk_dictator_game.md), [Multi-Armed Bandit Task](../tasks/hedtsk_multi_armed_bandit.md), [Prisoner's Dilemma Task](../tasks/hedtsk_prisoners_dilemma.md), [Trust Game Task](../tasks/hedtsk_trust_game.md), [Ultimatum Game Task](../tasks/hedtsk_ultimatum_game.md)
 
 **Fundamental references**
 

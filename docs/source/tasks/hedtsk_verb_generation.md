@@ -1,91 +1,77 @@
 (hedtsk_verb_generation)=
 # Verb Generation Task
 
-**HED task ID:** `hedtsk_verb_generation`
-
 **Family:** [Language comprehension and production tasks](families/language.md)
 
 **Also known as:** Verb Gen, Verb Generation
 
-Produce a verb associated with each presented noun; indexes lexical-semantic retrieval and inhibition of prepotent responses, with well-known left-prefrontal activation.
-
-## Description
-
 The Verb Generation Task is a semantic retrieval and language production paradigm. Participants see or hear a concrete noun (e.g., "hammer") and must generate an associated verb (e.g., "hit" or "pound"). The task requires accessing semantic knowledge, selecting among competing responses, and executing a language production response. It robustly activates left inferior frontal gyrus (Broca's area) and anterior cingulate cortex, and is one of the most frequently used language tasks in neuroimaging. Performance is measured by response latency, accuracy, and the specificity/typicality of verb selections.
 
-## Game model
+## Base form
 
-The base form of the task, the one the inclusion test defines, as a game, in the terms
-of the [game vocabulary](vocabulary.md). [The task model](../task_model.md) explains the
-parts. A variant states only what it changes.
+What every variation of the task has. The terms of the game are defined in the
+[game vocabulary](vocabulary.md).
 
-- **Game type:** <a href="vocabulary.html#game-respond-to-rule">Respond under a rule</a> (`respond_to_rule`)
-- **Game rules:** the answers that differ from the defaults of the game type
-  - *What does the rule ask about each stimulus?* <a href="vocabulary.html#rule-respond-to-rule-rule-asks-generate">generate</a>
-- **Game motivators:**
-  - *Is there an incentive or motivating factor beyond being asked?* <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
-- **Game phases:** none beyond the game's own structure
-- **Game facets:**
-  - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
-  - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-words">words</a>
-  - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-microphone">microphone</a>
-  - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
-  - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
-- **Material:** Concrete nouns (such as hammer), seen or heard, varying in imageability, frequency and number of competing verb associates.
+- Does: A concrete noun is presented (e.g., HAMMER). Participants generate an associated verb (e.g., 'hit' or 'pound') as quickly as possible. Optional: The same noun list is repeated across blocks until responses become automatic, then a new list is introduced.
+- Game type: <a href="vocabulary.html#game-respond-to-rule">Respond under a rule</a>
+- Response demand: <a href="vocabulary.html#rule-respond-to-rule-response-demand-always-respond">always respond</a>
+- Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-generate">generate</a>
+- Rule source: <a href="vocabulary.html#rule-respond-to-rule-rule-source-instructed">instructed</a>
+- Rule stability: <a href="vocabulary.html#rule-respond-to-rule-rule-stability-fixed">fixed</a>
+- Stream: <a href="vocabulary.html#rule-respond-to-rule-stream-discrete-trials">discrete trials</a>
+- Target stimulus rate: <a href="vocabulary.html#rule-respond-to-rule-target-stimulus-rate-frequent">frequent</a>
+- Incentive: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
+- Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
+- Stimulus type: <a href="vocabulary.html#facet-stimulus-type-words">words</a>
+- Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
+- Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
+- Material: Concrete nouns (such as hammer), seen or heard, varying in imageability, frequency and number of competing verb associates.
 
-## Inclusion test
+An experiment is an instance of the task when it has the base form, varies at least
+one of the variables and records at least one of the measures below.
 
-An experiment is an instance of this task when its procedure matches, it manipulates at
-least one of the listed variables, and it records at least one of the listed measures.
+- Varies:
+  - Noun imageability and frequency
+  - Number of competing verb associates
+  - Repetition (novel vs. repeated nouns)
+  - Overt vs. covert generation
+  - Task direction (generate a noun for a verb vs. a verb for a noun)
+- Measures:
+  - Response latency
+  - Competition effect (slower for nouns with many associates)
+  - Repetition suppression
+  - FMRI left IFG (Broca's area) activation
 
-```{list-table}
-:widths: 15 85
-:header-rows: 0
+## Cognitive processes
 
-* - **Procedure**
-  - 1. A concrete noun is presented (e.g., HAMMER).
-    2. Participants generate an associated verb (e.g., 'hit' or 'pound') as quickly as possible.
-    3. Optional: The same noun list is repeated across blocks until responses become automatic, then a new list is introduced.
-* - **Manipulations**
-  - - Noun imageability and frequency
-    - Number of competing verb associates
-    - Repetition (novel vs. repeated nouns)
-    - Overt vs. covert generation
-    - Task direction (generate a noun for a verb vs. a verb for a noun)
-* - **Measurements**
-  - - Response latency
-    - Competition effect (slower for nouns with many associates)
-    - Repetition suppression
-    - fMRI left IFG (Broca's area) activation
-```
+Every variation of the task is designed to engage:
 
-## Versions
+- [Language production](../processes/language_comprehension_and_production.md#hed-language-production)
+- [Lexical access](../processes/language_comprehension_and_production.md#hed-lexical-access)
+- [Semantic processing](../processes/language_comprehension_and_production.md#hed-semantic-processing)
+- [Response selection](../processes/motor_preparation_timing_and_execution.md#hed-response-selection)
+- [Speech production](../processes/language_comprehension_and_production.md#hed-speech-production)
 
-Named ways of running the base form with the same job: another sense, material or
-device, or a named instrument. Each states only what differs from the base form and
-inherits the rest; a named instrument may differ in name only. A paper's task is
-compared with the base form or a variant, never with a version.
+## Variations
+
+The forms of the task that studies use, each described in full.
 
 ```{list-table}
-:widths: 22 33 15 30
+:widths: 20 40 40
 :header-rows: 1
 
-* - Name
-  - What differs
-  - Processes added
-  - Note
-* - Covert Verb Generation
-
-    `hedvar_verb_generation__covert_verb_generation`
-  - task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>
-  - -
+* - Variation
+  - Description
+  - Variation differences
+* - <span id="variation-covert-verb-generation"></span>Covert Verb Generation
   - The verb is thought but not spoken and a key press marks when it has come to mind, to avoid speech movement in the scanner.
-* - Written Verb Generation
-
-    `hedvar_verb_generation__written_verb_generation`
-  - task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>
-  - -
+  - - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>
+* - <span id="variation-verb-generation-task-original-form"></span>Verb Generation Task, original form
+  - Provisional record of the form the task record described before 2026-12-12; its name and description are still to be written.
+  - - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-microphone">microphone</a>
+* - <span id="variation-written-verb-generation"></span>Written Verb Generation
   - The verb is typed or written instead of spoken.
+  - - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>
 ```
 
 ## Cognitive processes

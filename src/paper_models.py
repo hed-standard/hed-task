@@ -9,10 +9,11 @@ vocabulary fits it (`exact`, `nearest`, `none`) and the passages it rests on, ea
 one of the file's `sources`. It also says how the game relates to a task of the catalog. docs/source/modeling_process.md describes the
 steps; data/paper_models/README.md says how to fill the file in.
 
-Two commands:
+Three commands:
 
     python src/paper_models.py new [GAME_TYPE] [--from HEDTSK_ID] [--out FILE]
     python src/paper_models.py check PATH [PATH ...] [--texts FOLDER]
+    python src/paper_models.py games [PATH ...] [--out FILE]
 
 `new` prints a blank file with one task entry. With GAME_TYPE the entry lists every rule
 question of that game type, answered with its default. With `--from` the answers are
@@ -28,6 +29,12 @@ names. With `--texts FOLDER` it also looks up every quotation whose source is th
 or its supplement in FOLDER/<file stem>.md or FOLDER/<file stem>_supplement.md, the text
 extracted from the PDF, and notes the ones it does not find. Exit status is 1 if any
 file has a problem, otherwise 0.
+
+`games` prints, as TSV, the game of every catalog base form, variant and version and of
+every paper task entry (PATH defaults to data/paper_models/): its game key - the game
+type, its non-default rule answers, its phases and its combined games, the id a game is
+known by at every level - and how it compares with its catalog task and which other
+catalog tasks play the same game.
 
 Usage is from the repository root, with the venv active.
 """
@@ -65,6 +72,8 @@ SINGLE_MOTIVATORS = ("sign", "earned_by")
 # Facets left out of the comparison with the catalog. In a paper model `population` says who
 # was tested; in the catalog it says which versions of the task exist.
 NOT_COMPARED_FACETS = frozenset({"population"})
+# A rule answer left empty (no vocabulary value fits) in a game; it matches any value.
+UNKNOWN = "?"
 
 
 class Vocabulary:
@@ -89,6 +98,7 @@ class Vocabulary:
         self.facets = {f["facet"]: {v["value"] for v in f["values"]} for f in facets}
         self.tasks = {t["hedtsk_id"]: t for t in load_json(data_dir / "task_details.json")}
         self.processes = {p["process_id"] for p in load_json(data_dir / "process_details.json")["processes"]}
+        self.games: dict[str, dict] | None = None  # filled by `catalog_games` on first use
 
     def catalog_form(self, hedtsk_id: str, hedvar_id: str = "") -> dict:
         """Return the full game model of a catalog task, or of one of its variants.
@@ -99,9 +109,13 @@ class Vocabulary:
 
         Parameters:
             hedtsk_id: The catalog task.
-            hedvar_id: One of its records, or "" for the base form.
+            hedvar_id: One of its records, or "" for the base form. The task record holds
+                only what all its forms share, so the base form's game is the game of its
+                original-form record (`hedvar_<task>__original_form`) when it has one.
         """
         task = self.tasks[hedtsk_id]
+        if not hedvar_id:
+            hedvar_id = "hedvar_" + hedtsk_id.removeprefix("hedtsk_") + "__original_form"
         variant = next((v for v in task.get("variants", []) if v["variant_id"] == hedvar_id), {})
         game_type = task["game_type"]
         rules = {rule: default for rule, (default, _) in self.rules[game_type].items()}
@@ -362,6 +376,155 @@ def catalog_differences(vocab: Vocabulary, entry: dict) -> list[str] | None:
     return _differences(entry, vocab.catalog_form(match["hedtsk_id"], match["hedvar_id"]))
 
 
+def game_of(vocab: Vocabulary, game_type: str, rules: dict, phases: list, combined_with: list) -> dict:
+    """Return a task's game: game type, every rule answer, phases and combined games.
+
+    The game is what a task is identified by at every level (catalog task, paper task,
+    dataset task). Rules not given take their default; a rule given with an empty value is
+    UNKNOWN, which matches any value. Motivators are not part of the game (decision of
+    2026-12-11, "Motivators do not change the relation").
+
+    Parameters:
+        vocab: The vocabulary.
+        game_type: A game type of data/task_game_defs.json.
+        rules: Rule answers, as bare values; a catalog record states only non-defaults.
+        phases: Phase names, in order.
+        combined_with: Combined games, each with `task` or `game_type` and `how`.
+    """
+    full = {rule: default for rule, (default, _) in vocab.rules.get(game_type, {}).items()}
+    for rule, value in (rules or {}).items():
+        full[rule] = value if value else UNKNOWN
+    # a list, not a set: a game combined twice (a triple task) differs from one combined once
+    combined = sorted(
+        (c.get("task") or c.get("game_type"), c.get("how") or "")
+        for c in combined_with or []
+        if c.get("task") or c.get("game_type")
+    )
+    return {"game_type": game_type, "rules": full, "phases": list(phases or []), "combined_with": combined}
+
+
+def game_key(vocab: Vocabulary, game: dict) -> str:
+    """Return the readable key of a game, its id.
+
+    The game type, then its non-default rule answers in alphabetical order in brackets,
+    then its phases in braces, then each combined game with how it is combined:
+    `respond_to_rule[response_demand=withhold_on_some]`,
+    `experience_passively[instruction=none,report_after=none] + experience_passively(throughout)`.
+    Equal games have equal keys.
+
+    Parameters:
+        vocab: The vocabulary.
+        game: A game from `game_of`.
+    """
+    if not game["game_type"]:
+        return ""
+    defaults = {rule: default for rule, (default, _) in vocab.rules.get(game["game_type"], {}).items()}
+    rules = [f"{rule}={value}" for rule, value in sorted(game["rules"].items()) if value != defaults.get(rule)]
+    key = game["game_type"] + (f"[{','.join(rules)}]" if rules else "")
+    if game["phases"]:
+        key += "{" + ",".join(game["phases"]) + "}"
+    for what, how in game["combined_with"]:
+        key += f" + {what}" + (f"({how})" if how else "")
+    return key
+
+
+def game_differences(game: dict, other: dict) -> list[str]:
+    """Return the parts on which one game differs from another; UNKNOWN matches anything.
+
+    Parameters:
+        game: A game from `game_of`.
+        other: The game it is compared with.
+    """
+    if game["game_type"] != other["game_type"]:
+        return [f"game_type: {game['game_type']!r}, other {other['game_type']!r}"]
+    out = []
+    for rule in sorted(set(game["rules"]) | set(other["rules"])):
+        ours, theirs = game["rules"].get(rule, UNKNOWN), other["rules"].get(rule, UNKNOWN)
+        if UNKNOWN not in (ours, theirs) and ours != theirs:
+            out.append(f"rule {rule}: {ours!r}, other {theirs!r}")
+    if game["phases"] != other["phases"]:
+        out.append(f"phases: {game['phases']}, other {other['phases']}")
+    if game["combined_with"] != other["combined_with"]:
+        out.append(f"combined_with: {game['combined_with']}, other {other['combined_with']}")
+    return out
+
+
+def catalog_game(vocab: Vocabulary, hedtsk_id: str, hedvar_id: str = "") -> dict:
+    """Return the game of a catalog task's base form, or of one of its records."""
+    form = vocab.catalog_form(hedtsk_id, hedvar_id)
+    return game_of(vocab, form["game_type"], form["rules"], form["phases"], form["combined_with"])
+
+
+def catalog_games(vocab: Vocabulary) -> dict[str, dict]:
+    """Return the game of every catalog base form and record, by id; computed once."""
+    if vocab.games is None:
+        vocab.games = {}
+        for hedtsk_id, task in vocab.tasks.items():
+            vocab.games[hedtsk_id] = catalog_game(vocab, hedtsk_id)
+            for record in task.get("variants", []):
+                vocab.games[record["variant_id"]] = catalog_game(vocab, hedtsk_id, record["variant_id"])
+    return vocab.games
+
+
+def entry_game(vocab: Vocabulary, entry: dict) -> dict | None:
+    """Return the game of a paper model's task entry, or None when it has no game type."""
+    if not entry["game_type"]["value"]:
+        return None
+    rules = {rule: answer["value"] for rule, answer in entry["rules"].items()}
+    return game_of(vocab, entry["game_type"]["value"], rules, entry["phases"]["value"], entry["combined_with"])
+
+
+def _task_of(record_id: str) -> str:
+    """Return the catalog task id of a base form or record id (`hedvar_<task>__<slug>`)."""
+    return record_id if record_id.startswith("hedtsk_") else "hedtsk_" + record_id[len("hedvar_") :].split("__")[0]
+
+
+def _played_by(games: dict[str, dict], game: dict, own: str) -> list[str]:
+    """Return the base forms and records of catalog tasks other than `own` that play this game.
+
+    A record that plays its own base game is left out: its task's id stands for it.
+    """
+    out = []
+    for record_id, other in games.items():
+        task_id = _task_of(record_id)
+        if task_id == own or game_differences(game, other):
+            continue
+        if record_id != task_id and not game_differences(other, games[task_id]):
+            continue
+        out.append(record_id)
+    return out
+
+
+def compare_game(vocab: Vocabulary, entry: dict) -> dict | None:
+    """Return the computed game comparison of a paper task entry with the catalog.
+
+    Returns:
+        None when the entry has no game type; otherwise a dict with `key` (the game key),
+        `same_as` (`base_form`, the ids of the named records of its catalog task that play
+        the same game, or "" when neither), `differences` (from the base form, when
+        `same_as` is "") and `played_by` (base forms and records of other catalog tasks
+        that play the same game). A record that plays its own base game is not listed:
+        its task's id stands for it.
+    """
+    game = entry_game(vocab, entry)
+    if game is None:
+        return None
+    games = catalog_games(vocab)
+    own = entry["catalog_match"]["hedtsk_id"]
+    base, records = False, []
+    for record_id, other in games.items():
+        if _task_of(record_id) != own or game_differences(game, other):
+            continue
+        if record_id == own:
+            base = True
+        elif game_differences(other, games[own]):  # a record that plays its base game is its task
+            records.append(record_id)
+    same_as = "base_form" if base else records or ""
+    differences = game_differences(game, games[own]) if own in games and not same_as else []
+    played_by = _played_by(games, game, own)
+    return {"key": game_key(vocab, game), "same_as": same_as, "differences": differences, "played_by": played_by}
+
+
 def _proposed_game_type(entry: dict) -> str:
     """Return the game type an entry proposes under not_in_vocabulary, or "".
 
@@ -533,9 +696,6 @@ def _check_match_ids(label, entry, task, vocab, game_type, problems, notes) -> N
     ok = True
     if hedvar_id and variant is None:
         problems.append(f"{label}: {hedvar_id!r} is not a variant of {tid}")
-        ok = False
-    elif variant is not None and variant.get("kind") != "variant":
-        problems.append(f"{label}: {hedvar_id!r} is a version, not a variant; a version is not named here")
         ok = False
     elif variant is not None and relation == "base_form":
         problems.append(f"{label}: hedvar_id is given with relation `base_form`; use `variant`, or leave it empty")
@@ -760,6 +920,59 @@ def check_dataset_tasks(stem: str, model: dict, table: list[dict]) -> tuple[list
     return problems, notes
 
 
+GAMES_COLUMNS = ("level", "id", "catalog_task", "game_key", "same_as", "differences", "played_by")
+
+
+def games_report(vocab: Vocabulary, paths: list[Path]) -> list[dict]:
+    """Return one row per catalog base form, catalog record and paper task entry, with its game.
+
+    For a catalog record `same_as` is `base_form` when it plays its base game; for a paper
+    entry it is the computed comparison of `compare_game`. `played_by` lists the base forms
+    and records of other catalog tasks that play the same game.
+
+    Parameters:
+        vocab: The vocabulary and the catalog.
+        paths: Paper model files.
+    """
+    games = catalog_games(vocab)
+    rows = []
+    for hedtsk_id, task in vocab.tasks.items():
+        for record_id, level in [(hedtsk_id, "task")] + [(r["variant_id"], "variant") for r in task.get("variants", [])]:
+            game = games[record_id]
+            base = record_id == hedtsk_id or not game_differences(game, games[hedtsk_id])
+            others = _played_by(games, game, hedtsk_id)
+            rows.append(
+                {
+                    "level": level,
+                    "id": record_id,
+                    "catalog_task": hedtsk_id,
+                    "game_key": game_key(vocab, game),
+                    "same_as": "base_form" if base and record_id != hedtsk_id else "",
+                    "differences": "; ".join([] if base else game_differences(game, games[hedtsk_id])),
+                    "played_by": " ".join(others),
+                }
+            )
+    for path in paths:
+        model = json.loads(path.read_text(encoding="utf-8"))
+        for entry in model["tasks"]:
+            found = compare_game(vocab, entry)
+            if found is None:
+                continue
+            same_as = found["same_as"]
+            rows.append(
+                {
+                    "level": "paper",
+                    "id": f"{path.stem}#{entry['task_label']}",
+                    "catalog_task": entry["catalog_match"]["hedtsk_id"],
+                    "game_key": found["key"],
+                    "same_as": " ".join(same_as) if isinstance(same_as, list) else same_as,
+                    "differences": "; ".join(found["differences"]),
+                    "played_by": " ".join(found["played_by"]),
+                }
+            )
+    return rows
+
+
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__.split("\n")[0])
     sub = parser.add_subparsers(dest="command", required=True)
@@ -770,8 +983,24 @@ def main() -> None:
     check = sub.add_parser("check", help="check paper model files")
     check.add_argument("paths", nargs="+", type=Path, help="files, or directories of *.json files")
     check.add_argument("--texts", type=Path, help="folder of extracted source texts to look quotations up in")
+    games = sub.add_parser("games", help="print the game key of every catalog form and paper task, as TSV")
+    games.add_argument("paths", nargs="*", type=Path, help="paper model files or directories (default: data/paper_models)")
+    games.add_argument("--out", type=Path, help="write to this file instead of standard output")
     args = parser.parse_args()
     vocab = Vocabulary(DATA_DIR)
+
+    if args.command == "games":
+        files = []
+        for path in args.paths or [DATA_DIR / "paper_models"]:
+            files += sorted(p for p in path.glob("*.json") if p.name != "template.json") if path.is_dir() else [path]
+        lines = ["\t".join(GAMES_COLUMNS)]
+        lines += ["\t".join(row[c] for c in GAMES_COLUMNS) for row in games_report(vocab, files)]
+        text = "\n".join(lines) + "\n"
+        if args.out:
+            args.out.write_text(text, encoding="utf-8", newline="\n")
+        else:
+            sys.stdout.buffer.write(text.encode("utf-8"))
+        return
 
     if args.command == "new":
         if args.game_type and args.game_type not in vocab.game_types:

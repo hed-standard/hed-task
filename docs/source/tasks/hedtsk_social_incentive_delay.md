@@ -1,104 +1,101 @@
 (hedtsk_social_incentive_delay)=
 # Social Incentive Delay Task
 
-**HED task ID:** `hedtsk_social_incentive_delay`
-
 **Family:** [Reward, risk and value-based choice tasks](families/reward_and_value_choice.md)
 
 **Also known as:** SID, Social Incentive Delay
 
-MID variant in which cues predict potential social (smiling/frowning face) rather than monetary outcomes; indexes social reward anticipation.
-
-## Description
-
 The Social Incentive Delay Task is a variant of the Monetary Incentive Delay Task (Task 63) that replaces monetary outcomes with social rewards and punishments. Cues signal the potential for positive social feedback (e.g., a smiling face with a thumbs-up), negative social feedback (e.g., a frowning face with a thumbs-down), or neutral outcomes. Participants then respond to a target stimulus, and outcome delivery depends on response speed. The SID was developed to compare the neural substrates of social versus non-social reward anticipation and consumption, testing whether social rewards engage the same striatal dopaminergic circuitry as monetary rewards. The task has been particularly impactful in autism spectrum disorder research, where reduced social reward sensitivity is hypothesized.
 
-## Game model
+## Base form
 
-The base form of the task, the one the inclusion test defines, as a game, in the terms
-of the [game vocabulary](vocabulary.md). [The task model](../task_model.md) explains the
-parts. A variant states only what it changes.
+What every variation of the task has. The terms of the game are defined in the
+[game vocabulary](vocabulary.md).
 
-- **Game type:** <a href="vocabulary.html#game-respond-to-rule">Respond under a rule</a> (`respond_to_rule`)
-- **Game rules:** the answers that differ from the defaults of the game type
-  - *What does the rule ask about each stimulus?* <a href="vocabulary.html#rule-respond-to-rule-rule-asks-detect">detect</a>
-  - *Does a cue come before the target?* <a href="vocabulary.html#rule-respond-to-rule-cue-incentive-cue">incentive cue</a>
-- **Game motivators:**
-  - *Is there an incentive or motivating factor beyond being asked?* <a href="vocabulary.html#motivator-incentive-outcome">outcome</a>
-  - *Can the player gain, lose, or both?* <a href="vocabulary.html#motivator-sign-both">both</a>
-  - *What earns the outcome, as the task is presented to the player?* <a href="vocabulary.html#motivator-earned-by-performance">performance</a>
-  - *What is the outcome?* <a href="vocabulary.html#motivator-what-social">social</a>
-  - *Is the outcome real?* <a href="vocabulary.html#motivator-real-paid">paid</a>
-- **Game phases:** none beyond the game's own structure
-- **Game facets:**
-  - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
-  - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>, <a href="vocabulary.html#facet-stimulus-type-words">words</a>, <a href="vocabulary.html#facet-stimulus-type-faces">faces</a>
-  - Emotional aspect: <a href="vocabulary.html#facet-emotional-aspect-emotional-stimuli">emotional stimuli</a>
-  - Social aspect: <a href="vocabulary.html#facet-social-aspect-social-stimuli">social stimuli</a>
-  - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
-  - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>, <a href="vocabulary.html#facet-trial-structure-adaptive-trials">adaptive trials</a>
-  - Feedback: <a href="vocabulary.html#facet-feedback-trial-feedback">trial feedback</a>
-  - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
-- **Settings:** <a href="vocabulary.html#setting-reward-magnitude">reward magnitude</a>
-- **Material:** A cue (a smiling face, a neutral face or a geometric shape), a target, and feedback faces such as a smiling face with a thumbs-up or a frowning face with a thumbs-down.
+- Does: Cues signal potential social reward (smiling face), social non-reward (neutral face), or control (geometric shape). After a delay, participants respond to a target. Outcome is contingent on response speed.
+- Game type: <a href="vocabulary.html#game-respond-to-rule">Respond under a rule</a>
+- Cue: <a href="vocabulary.html#rule-respond-to-rule-cue-incentive-cue">incentive cue</a>
+- Response demand: <a href="vocabulary.html#rule-respond-to-rule-response-demand-always-respond">always respond</a>
+- Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-detect">detect</a>
+- Rule source: <a href="vocabulary.html#rule-respond-to-rule-rule-source-instructed">instructed</a>
+- Rule stability: <a href="vocabulary.html#rule-respond-to-rule-rule-stability-fixed">fixed</a>
+- Stream: <a href="vocabulary.html#rule-respond-to-rule-stream-discrete-trials">discrete trials</a>
+- Target stimulus rate: <a href="vocabulary.html#rule-respond-to-rule-target-stimulus-rate-frequent">frequent</a>
+- Incentive: <a href="vocabulary.html#motivator-incentive-outcome">outcome</a>
+- Sign: <a href="vocabulary.html#motivator-sign-both">both</a>
+- Earned by: <a href="vocabulary.html#motivator-earned-by-performance">performance</a>
+- What: <a href="vocabulary.html#motivator-what-social">social</a>
+- Real: <a href="vocabulary.html#motivator-real-paid">paid</a>
+- Emotional aspect: <a href="vocabulary.html#facet-emotional-aspect-emotional-stimuli">emotional stimuli</a>
+- Feedback: <a href="vocabulary.html#facet-feedback-trial-feedback">trial feedback</a>
+- Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
+- Settings: <a href="vocabulary.html#setting-reward-magnitude">reward magnitude</a>
+- Material: A cue (a smiling face, a neutral face or a geometric shape), a target, and feedback faces such as a smiling face with a thumbs-up or a frowning face with a thumbs-down.
 
-## Inclusion test
+An experiment is an instance of the task when it has the base form, varies at least
+one of the variables and records at least one of the measures below.
 
-An experiment is an instance of this task when its procedure matches, it manipulates at
-least one of the listed variables, and it records at least one of the listed measures.
+- Varies:
+  - Cue type (social reward, social non-reward, non-social control)
+  - Target duration (titrated)
+  - Reward magnitude
+  - Reward type within session (social vs. monetary, cued per trial)
+- Measures:
+  - RT by cue type
+  - FMRI ventral striatum activation
+  - Comparison of social vs. monetary reward anticipation signals
 
-```{list-table}
-:widths: 15 85
-:header-rows: 0
+## Cognitive processes
 
-* - **Procedure**
-  - 1. Cues signal potential social reward (smiling face), social non-reward (neutral face), or control (geometric shape).
-    2. After a delay, participants respond to a target.
-    3. Outcome is contingent on response speed.
-* - **Manipulations**
-  - - Cue type (social reward, social non-reward, non-social control)
-    - Target duration (titrated)
-    - Reward magnitude
-    - Reward type within session (social vs. monetary, cued per trial)
-* - **Measurements**
-  - - RT by cue type
-    - fMRI ventral striatum activation
-    - Comparison of social vs. monetary reward anticipation signals
-```
+Every variation of the task is designed to engage:
 
-## Versions
+- [Reward anticipation](../processes/reward_anticipation_and_motivation.md#hed-reward-anticipation)
+- [Social perception](../processes/social_cognition_and_strategic_social_choice.md#hed-social-perception)
+- [Incentive salience](../processes/reward_anticipation_and_motivation.md#hed-incentive-salience)
+- [Approach motivation](../processes/reward_anticipation_and_motivation.md#hed-approach-motivation)
 
-Named ways of running the base form with the same job: another sense, material or
-device, or a named instrument. Each states only what differs from the base form and
-inherits the rest; a named instrument may differ in name only. A paper's task is
-compared with the base form or a variant, never with a version.
+Each variation lists the further processes it engages.
+
+## Variations
+
+The forms of the task that studies use, each described in full.
 
 ```{list-table}
-:widths: 22 33 15 30
+:widths: 20 40 40
 :header-rows: 1
 
-* - Name
-  - What differs
-  - Processes added
-  - Note
-* - SID with Personalized Social Stimuli
-
-    `hedvar_social_incentive_delay__sid_with_personalized_social_stimuli`
-  - named form
-  - -
-  - The reward faces are photographs of people the participant knows rather than strangers.
-* - SID vs. MID within-Subjects
-
-    `hedvar_social_incentive_delay__sid_vs_mid_within_subjects`
-  - stimulus type: <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>, <a href="vocabulary.html#facet-stimulus-type-faces">faces</a>, <a href="vocabulary.html#facet-stimulus-type-words">words</a>, <a href="vocabulary.html#facet-stimulus-type-value-amounts">value amounts</a>; trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>, <a href="vocabulary.html#facet-trial-structure-adaptive-trials">adaptive trials</a>, <a href="vocabulary.html#facet-trial-structure-interleaved-trials">interleaved trials</a>
-  - -
+* - Variation
+  - Description
+  - Variation differences
+* - <span id="variation-sid-vs-mid-within-subjects"></span>SID vs. MID within-Subjects
   - Social and monetary trials are run in the same session with the cue saying which kind of reward is at stake.
-* - SID with Real Social Interaction
-
-    `hedvar_social_incentive_delay__sid_with_real_social_interaction`
-  - stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>, <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>; social aspect: <a href="vocabulary.html#facet-social-aspect-social-stimuli">social stimuli</a>, <a href="vocabulary.html#facet-social-aspect-social-interaction">social interaction</a>; task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-loudspeaker">loudspeaker</a>
-  - [Speech perception](../processes/language_comprehension_and_production.md#hed-speech-perception)
+  - - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
+    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>, <a href="vocabulary.html#facet-stimulus-type-faces">faces</a>, <a href="vocabulary.html#facet-stimulus-type-words">words</a>, <a href="vocabulary.html#facet-stimulus-type-value-amounts">value amounts</a>
+    - Social aspect: <a href="vocabulary.html#facet-social-aspect-social-stimuli">social stimuli</a>
+    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
+    - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>, <a href="vocabulary.html#facet-trial-structure-adaptive-trials">adaptive trials</a>, <a href="vocabulary.html#facet-trial-structure-interleaved-trials">interleaved trials</a>
+* - <span id="variation-sid-with-personalized-social-stimuli"></span>SID with Personalized Social Stimuli
+  - The reward faces are photographs of people the participant knows rather than strangers.
+  - - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
+    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>, <a href="vocabulary.html#facet-stimulus-type-words">words</a>, <a href="vocabulary.html#facet-stimulus-type-faces">faces</a>
+    - Social aspect: <a href="vocabulary.html#facet-social-aspect-social-stimuli">social stimuli</a>
+    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
+    - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>, <a href="vocabulary.html#facet-trial-structure-adaptive-trials">adaptive trials</a>
+* - <span id="variation-sid-with-real-social-interaction"></span>SID with Real Social Interaction
   - The social reward is delivered live by an experimenter or confederate over a video link instead of by a stored photograph.
+  - - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>, <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>
+    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>, <a href="vocabulary.html#facet-stimulus-type-words">words</a>, <a href="vocabulary.html#facet-stimulus-type-faces">faces</a>
+    - Social aspect: <a href="vocabulary.html#facet-social-aspect-social-stimuli">social stimuli</a>, <a href="vocabulary.html#facet-social-aspect-social-interaction">social interaction</a>
+    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-loudspeaker">loudspeaker</a>
+    - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>, <a href="vocabulary.html#facet-trial-structure-adaptive-trials">adaptive trials</a>
+    - Also engages: [Speech perception](../processes/language_comprehension_and_production.md#hed-speech-perception)
+* - <span id="variation-social-incentive-delay-task-original-form"></span>Social Incentive Delay Task, original form
+  - Provisional record of the form the task record described before 2026-12-12; its name and description are still to be written.
+  - - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
+    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>, <a href="vocabulary.html#facet-stimulus-type-words">words</a>, <a href="vocabulary.html#facet-stimulus-type-faces">faces</a>
+    - Social aspect: <a href="vocabulary.html#facet-social-aspect-social-stimuli">social stimuli</a>
+    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
+    - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>, <a href="vocabulary.html#facet-trial-structure-adaptive-trials">adaptive trials</a>
 ```
 
 ## Cognitive processes

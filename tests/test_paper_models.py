@@ -89,7 +89,7 @@ class TestTemplate(PaperModelTestCase):
 
 
 class TestRelation(PaperModelTestCase):
-    """The relation is decided by the job; a catalog version is never named."""
+    """The relation is decided by the job."""
 
     def setUp(self):
         self.model = paper_models.new_model(self.vocab, hedtsk_id="hedtsk_oddball")
@@ -114,10 +114,11 @@ class TestRelation(PaperModelTestCase):
         self.assertEqual(problems, [])
         self.assertFalse(any("relation is" in n for n in notes))
 
-    def test_a_version_given_as_hedvar_id_is_a_problem(self):
+    def test_a_delivery_only_record_may_be_named(self):
+        # the catalog no longer stores a kind, so any record of the task may be named
         self.entry["catalog_match"].update({"relation": "variant", "hedvar_id": self.visual})
         problems, _notes = self.check(self.model)
-        self.assertTrue(any("is a version, not a variant" in p for p in problems))
+        self.assertFalse(any("is not a variant" in p for p in problems))
 
     def test_new_variant_without_a_job_difference_is_noted(self):
         self.entry["catalog_match"]["relation"] = "new_variant"
@@ -142,6 +143,88 @@ class TestRelation(PaperModelTestCase):
         self.answer("motivators", "incentive", ["instructed_emphasis"])
         _problems, notes = self.check(self.model)
         self.assertFalse(any("relation is" in n for n in notes))
+
+
+class TestGames(PaperModelTestCase):
+    """The game of a task, its key, and the computed comparison with the catalog."""
+
+    def entry_from(self, hedtsk_id):
+        """Return a task entry whose answers are the base form of a catalog task."""
+        entry = paper_models.new_model(self.vocab, hedtsk_id=hedtsk_id)["tasks"][0]
+        entry["catalog_match"]["hedtsk_id"] = hedtsk_id
+        return entry
+
+    def key_of(self, hedtsk_id, hedvar_id=""):
+        return paper_models.game_key(self.vocab, paper_models.catalog_game(self.vocab, hedtsk_id, hedvar_id))
+
+    def test_key_names_the_game_type_and_its_non_default_rules_in_order(self):
+        self.assertEqual(self.key_of("hedtsk_eriksen_flanker"), "respond_to_rule[competitor=neighbouring_items]")
+        self.assertEqual(
+            self.key_of("hedtsk_oddball"),
+            "respond_to_rule[response_demand=withhold_on_some,rule_asks=detect,target_stimulus_rate=rare]",
+        )
+
+    def test_key_of_a_game_type_with_no_rules_is_the_game_type(self):
+        self.assertEqual(self.key_of("hedtsk_tower_of_london"), "solve_problem")
+
+    def test_an_entry_from_a_catalog_task_plays_its_base_game(self):
+        found = paper_models.compare_game(self.vocab, self.entry_from("hedtsk_eriksen_flanker"))
+        self.assertEqual(found["same_as"], "base_form")
+        self.assertEqual(found["differences"], [])
+        self.assertEqual(found["key"], self.key_of("hedtsk_eriksen_flanker"))
+
+    def test_a_changed_rule_is_a_difference_from_the_base_game(self):
+        entry = self.entry_from("hedtsk_oddball")
+        entry["rules"]["response_demand"]["value"] = "always_respond"
+        found = paper_models.compare_game(self.vocab, entry)
+        self.assertEqual(found["same_as"], "")
+        self.assertEqual(found["differences"], ["rule response_demand: 'always_respond', other 'withhold_on_some'"])
+
+    def test_a_game_of_a_named_variant_is_found(self):
+        entry = self.entry_from("hedtsk_sternberg_item_recognition")
+        entry["rules"]["study_instruction"]["value"] = "remember_or_forget_by_cue"
+        found = paper_models.compare_game(self.vocab, entry)
+        self.assertEqual(found["same_as"], ["hedvar_sternberg_item_recognition__sternberg_with_ignored_items"])
+
+    def test_an_empty_rule_is_unknown_and_matches_any_value(self):
+        entry = self.entry_from("hedtsk_oddball")
+        entry["rules"]["rule_asks"].update({"value": "", "fit": "none"})
+        found = paper_models.compare_game(self.vocab, entry)
+        self.assertIn("rule_asks=?", found["key"])
+        self.assertEqual(found["same_as"], "base_form")
+
+    def test_motivators_and_facets_are_not_part_of_the_game(self):
+        entry = self.entry_from("hedtsk_eriksen_flanker")
+        entry["motivators"]["incentive"]["value"] = ["outcome"]
+        entry["task_facets"]["stimulus_modality"]["value"] = ["auditory"]
+        self.assertEqual(paper_models.compare_game(self.vocab, entry)["same_as"], "base_form")
+
+    def test_a_game_combined_twice_differs_from_one_combined_once(self):
+        triple = "hedvar_psychological_refractory_period__triple_task_prp"
+        self.assertNotEqual(
+            self.key_of("hedtsk_psychological_refractory_period", triple),
+            self.key_of("hedtsk_psychological_refractory_period"),
+        )
+
+    def test_other_catalog_tasks_playing_the_same_game_are_listed(self):
+        found = paper_models.compare_game(self.vocab, self.entry_from("hedtsk_stroop"))
+        self.assertIn("hedtsk_simon", found["played_by"])
+        self.assertNotIn("hedtsk_stroop", found["played_by"])
+        # a record that plays its own base game stands under its task, not on its own
+        for record_id in found["played_by"]:
+            if record_id.startswith("hedvar_"):
+                task_id = "hedtsk_" + record_id[len("hedvar_") :].split("__")[0]
+                self.assertNotEqual(self.key_of(task_id, record_id), self.key_of(task_id))
+
+    def test_report_has_a_row_per_catalog_form_and_paper_entry(self):
+        path = MODELS_DIR / "kappenman_2021_erp_core.json"
+        rows = paper_models.games_report(self.vocab, [path])
+        records = sum(len(t.get("variants", [])) for t in self.vocab.tasks.values())
+        entries = len(json.loads(path.read_text(encoding="utf-8"))["tasks"])
+        self.assertEqual(len(rows), len(self.vocab.tasks) + records + entries)
+        self.assertEqual({r["level"] for r in rows}, {"task", "variant", "paper"})
+        visual = next(r for r in rows if r["id"] == "hedvar_oddball__visual_oddball")
+        self.assertEqual(visual["same_as"], "base_form")
 
 
 class TestChecker(PaperModelTestCase):

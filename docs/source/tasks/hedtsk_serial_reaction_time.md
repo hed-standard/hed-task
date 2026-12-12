@@ -1,99 +1,92 @@
 (hedtsk_serial_reaction_time)=
 # Serial Reaction Time Task
 
-**HED task ID:** `hedtsk_serial_reaction_time`
-
 **Family:** [Conditioning, reinforcement and implicit learning tasks](families/conditioning_and_reinforcement.md) (also [Motor performance and speeded response tasks](families/motor_performance.md))
 
 **Also known as:** SRTT, Serial RT, Serial Reaction Time
 
-Sequential key-press responses to cued locations; RT speedup on repeating vs random sequences indexes implicit sequence learning.
-
-## Description
-
 The SRTT measures implicit motor sequence learning. Visual stimuli appear sequentially at different spatial locations, each corresponding to a response button. Participants respond as quickly as possible, unaware that stimuli follow a repeating sequence interspersed with random blocks. Learning is inferred from decreasing RT for the repeating sequence relative to random sequences. The dissociation between improved performance and lack of conscious awareness of the sequence structure is a hallmark of implicit learning and provides evidence for procedural memory systems.
 
-## Game model
+## Base form
 
-The base form of the task, the one the inclusion test defines, as a game, in the terms
-of the [game vocabulary](vocabulary.md). [The task model](../task_model.md) explains the
-parts. A variant states only what it changes.
+What every variation of the task has. The terms of the game are defined in the
+[game vocabulary](vocabulary.md).
 
-- **Game type:** <a href="vocabulary.html#game-respond-to-rule">Respond under a rule</a> (`respond_to_rule`)
-- **Game rules:** the answers that differ from the defaults of the game type
-  - *What does the rule ask about each stimulus?* <a href="vocabulary.html#rule-respond-to-rule-rule-asks-localize">localize</a>
-  - *Where does the rule come from?* <a href="vocabulary.html#rule-respond-to-rule-rule-source-hidden-regularity">hidden regularity</a>
-- **Game motivators:**
-  - *Is there an incentive or motivating factor beyond being asked?* <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
-- **Game phases:** none beyond the game's own structure
-- **Game facets:**
-  - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
-  - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-symbols">symbols</a>
-  - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
-  - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>, <a href="vocabulary.html#facet-trial-structure-blocked-trials">blocked trials</a>
-  - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
-- **Settings:** <a href="vocabulary.html#setting-list-length">list length</a>
-- **Material:** A stimulus at one of several screen locations, each mapped to a key, following a repeating sequence or a random order.
+- Does: Stimuli appear at one of several spatial locations in a repeating (but covert) sequence. Participants respond to each location with a spatially mapped keypress. Sequence awareness is typically not disclosed. Optional: After the main task the participant is asked whether a sequence was noticed, asked to reproduce it, or shown fragments to recognize.
+- Game type: <a href="vocabulary.html#game-respond-to-rule">Respond under a rule</a>
+- Response demand: <a href="vocabulary.html#rule-respond-to-rule-response-demand-always-respond">always respond</a>
+- Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-localize">localize</a>
+- Rule source: <a href="vocabulary.html#rule-respond-to-rule-rule-source-hidden-regularity">hidden regularity</a>
+- Rule stability: <a href="vocabulary.html#rule-respond-to-rule-rule-stability-fixed">fixed</a>
+- Stream: <a href="vocabulary.html#rule-respond-to-rule-stream-discrete-trials">discrete trials</a>
+- Target stimulus rate: <a href="vocabulary.html#rule-respond-to-rule-target-stimulus-rate-frequent">frequent</a>
+- Incentive: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
+- Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
+- Settings: <a href="vocabulary.html#setting-list-length">list length</a>
+- Material: A stimulus at one of several screen locations, each mapped to a key, following a repeating sequence or a random order.
 
-## Inclusion test
+An experiment is an instance of the task when it has the base form, varies at least
+one of the variables and records at least one of the measures below.
 
-An experiment is an instance of this task when its procedure matches, it manipulates at
-least one of the listed variables, and it records at least one of the listed measures.
+- Varies:
+  - Sequence length and complexity
+  - Sequence vs. random blocks
+  - Explicit vs. implicit instruction
+  - Secondary task (dual-task interference)
+  - Sequence structure (probabilistic vs. deterministic)
+- Measures:
+  - RT slowing when sequence is replaced by random order (sequence learning effect)
+  - Explicit sequence knowledge (generation task, recognition)
+  - Offline consolidation gains
 
-```{list-table}
-:widths: 15 85
-:header-rows: 0
+## Cognitive processes
 
-* - **Procedure**
-  - 1. Stimuli appear at one of several spatial locations in a repeating (but covert) sequence.
-    2. Participants respond to each location with a spatially mapped keypress.
-    3. Sequence awareness is typically not disclosed.
-    4. Optional: After the main task the participant is asked whether a sequence was noticed, asked to reproduce it, or shown fragments to recognize.
-* - **Manipulations**
-  - - Sequence length and complexity
-    - Sequence vs. random blocks
-    - Explicit vs. implicit instruction
-    - Secondary task (dual-task interference)
-    - Sequence structure (probabilistic vs. deterministic)
-* - **Measurements**
-  - - RT slowing when sequence is replaced by random order (sequence learning effect)
-    - Explicit sequence knowledge (generation task, recognition)
-    - Offline consolidation gains
-```
+Every variation of the task is designed to engage:
 
-## Versions
+- [Motor sequence learning](../processes/motor_preparation_timing_and_execution.md#hed-motor-sequence-learning)
+- [Implicit memory](../processes/implicit_and_statistical_learning.md#hed-implicit-memory)
+- [Procedural memory](../processes/implicit_and_statistical_learning.md#hed-procedural-memory)
+- [Motor preparation](../processes/motor_preparation_timing_and_execution.md#hed-motor-preparation)
+- [Response execution](../processes/motor_preparation_timing_and_execution.md#hed-response-execution)
 
-Named ways of running the base form with the same job: another sense, material or
-device, or a named instrument. Each states only what differs from the base form and
-inherits the rest; a named instrument may differ in name only. A paper's task is
-compared with the base form or a variant, never with a version.
+Each variation lists the further processes it engages.
+
+## Variations
+
+The forms of the task that studies use, each described in full.
 
 ```{list-table}
-:widths: 22 33 15 30
+:widths: 20 40 40
 :header-rows: 1
 
-* - Name
-  - What differs
-  - Processes added
-  - Note
-* - Alternating Serial Reaction Time (ASRT)
-
-    `hedvar_serial_reaction_time__alternating_serial_reaction_time_asrt`
-  - trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>, <a href="vocabulary.html#facet-trial-structure-interleaved-trials">interleaved trials</a>
-  - -
+* - Variation
+  - Description
+  - Variation differences
+* - <span id="variation-alternating-serial-reaction-time-asrt"></span>Alternating Serial Reaction Time (ASRT)
   - Fixed-sequence positions alternate item by item with random positions, so the regularity spans every other element.
-* - Arm-Reaching/Foot-Stepping SRTT
-
-    `hedvar_serial_reaction_time__arm_reaching_foot_stepping_srtt`
-  - task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-motion-capture">motion capture</a>, <a href="vocabulary.html#facet-task-io-device-pedal">pedal</a>
-  - -
+  - - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
+    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-symbols">symbols</a>
+    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
+    - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>, <a href="vocabulary.html#facet-trial-structure-interleaved-trials">interleaved trials</a>
+* - <span id="variation-arm-reaching-foot-stepping-srtt"></span>Arm-Reaching/Foot-Stepping SRTT
   - The responses are reaches to targets or steps onto floor pads instead of finger presses.
-* - Cross-Modal SRTT
-
-    `hedvar_serial_reaction_time__cross_modal_srtt`
-  - stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>; stimulus type: <a href="vocabulary.html#facet-stimulus-type-tones">tones</a>; task I/O device: <a href="vocabulary.html#facet-task-io-device-headphones">headphones</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>
-  - [Auditory perception](../processes/auditory_and_pre_attentive_deviance_processing.md#hed-auditory-perception)
+  - - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
+    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-symbols">symbols</a>
+    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-motion-capture">motion capture</a>, <a href="vocabulary.html#facet-task-io-device-pedal">pedal</a>
+    - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>, <a href="vocabulary.html#facet-trial-structure-blocked-trials">blocked trials</a>
+* - <span id="variation-cross-modal-srtt"></span>Cross-Modal SRTT
   - The cues are tones of different pitches mapped to keys instead of visual positions, or the modality switches between learning and test.
+  - - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>
+    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-tones">tones</a>
+    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-headphones">headphones</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>
+    - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>, <a href="vocabulary.html#facet-trial-structure-blocked-trials">blocked trials</a>
+    - Also engages: [Auditory perception](../processes/auditory_and_pre_attentive_deviance_processing.md#hed-auditory-perception)
+* - <span id="variation-serial-reaction-time-task-original-form"></span>Serial Reaction Time Task, original form
+  - Provisional record of the form the task record described before 2026-12-12; its name and description are still to be written.
+  - - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
+    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-symbols">symbols</a>
+    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
+    - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>, <a href="vocabulary.html#facet-trial-structure-blocked-trials">blocked trials</a>
 ```
 
 ## Cognitive processes

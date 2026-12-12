@@ -1,141 +1,150 @@
 (hedtsk_paired_associates_learning)=
 # Paired Associates Learning Task
 
-**HED task ID:** `hedtsk_paired_associates_learning`
-
 **Family:** [Recall and recognition memory tests](families/recall_and_recognition.md)
 
 **Also known as:** PAL, Paired Associate Learning, Paired Associates Learning
 
-Study of cue-target pairs followed by cued recall; proportion recalled indexes associative encoding and retrieval.
-
-## Description
-
 Participants learn arbitrary associations between stimuli and their locations (or between word pairs). In a typical computerized version (CANTAB PAL), abstract patterns appear in boxes around the screen during the study phase, and during test, patterns are presented centrally and participants must identify the correct box location. Difficulty increases across stages from 1-2 to 6-8 pairs. Performance is measured by patterns correctly learned and errors made. The PAL task is particularly sensitive to hippocampal function and shows early sensitivity to amyloid-beta pathology in preclinical Alzheimer's disease.
 
-## Game model
+## Base form
 
-The base form of the task, the one the inclusion test defines, as a game, in the terms
-of the [game vocabulary](vocabulary.md). [The task model](../task_model.md) explains the
-parts. A variant states only what it changes.
+What every variation of the task has. The terms of the game are defined in the
+[game vocabulary](vocabulary.md).
 
-- **Game type:** <a href="vocabulary.html#game-study-then-test">Study, then be tested</a> (`study_then_test`)
-- **Game rules:** the answers that differ from the defaults of the game type
-  - *What is studied?* <a href="vocabulary.html#rule-study-then-test-studied-material-pairs">pairs</a>
-- **Game motivators:**
-  - *Is there an incentive or motivating factor beyond being asked?* <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
-- **Game phases:** none beyond the game's own structure
-- **Game facets:**
-  - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
-  - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-words">words</a>
-  - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
-  - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
-  - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
-- **Settings:** <a href="vocabulary.html#setting-list-length">list length</a>, <a href="vocabulary.html#setting-number-of-repetitions">number of repetitions</a>
-- **Material:** Pairs of items - related or unrelated word pairs, face-name pairs, or (in CANTAB PAL) abstract patterns in boxes around the screen.
+- Does: Participants study pairs of items (word-word, face-name, object-location) and are later cued with one member to recall the other. Optional: The same pairs are studied and tested in alternation several times and accuracy per cycle gives a learning curve. Optional: A second list re-pairs the same cues with new responses, and memory for the first list after the second, or the second given the first, is tested.
+- Game type: <a href="vocabulary.html#game-study-then-test">Study, then be tested</a>
+- Cycles: Depends on the variation
+- Interval filler: Depends on the variation
+- Study and test: <a href="vocabulary.html#rule-study-then-test-study-and-test-separate">separate</a>
+- Retention interval: Depends on the variation
+- Studied material: <a href="vocabulary.html#rule-study-then-test-studied-material-pairs">pairs</a>
+- Study instruction: <a href="vocabulary.html#rule-study-then-test-study-instruction-remember-all">remember all</a>
+- Study job: Depends on the variation
+- Test form: <a href="vocabulary.html#rule-study-then-test-test-form-cued-recall">cued recall</a>
+- Incentive: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
+- Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
+- Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
+- Settings: <a href="vocabulary.html#setting-list-length">list length</a>, <a href="vocabulary.html#setting-number-of-repetitions">number of repetitions</a>
+- Material: Pairs of items - related or unrelated word pairs, face-name pairs, or (in CANTAB PAL) abstract patterns in boxes around the screen.
 
-## Inclusion test
+An experiment is an instance of the task when it has the base form, varies at least
+one of the variables and records at least one of the measures below.
 
-An experiment is an instance of this task when its procedure matches, it manipulates at
-least one of the listed variables, and it records at least one of the listed measures.
+- Varies:
+  - Pair relatedness (semantic, unrelated)
+  - Number of pairs
+  - Study-test cycles
+  - Cue type
+  - Pair type (word-word, face-name, object-location)
+  - Encoding instruction (incidental vs. intentional)
+- Measures:
+  - Cued recall accuracy
+  - Number of cycles to criterion
+  - Intrusion errors
 
-```{list-table}
-:widths: 15 85
-:header-rows: 0
+## Cognitive processes
 
-* - **Procedure**
-  - 1. Participants study pairs of items (word-word, face-name, object-location) and are later cued with one member to recall the other.
-    2. Optional: The same pairs are studied and tested in alternation several times and accuracy per cycle gives a learning curve.
-    3. Optional: A second list re-pairs the same cues with new responses, and memory for the first list after the second, or the second given the first, is tested.
-* - **Manipulations**
-  - - Pair relatedness (semantic, unrelated)
-    - Number of pairs
-    - Study-test cycles
-    - Cue type
-    - Pair type (word-word, face-name, object-location)
-    - Encoding instruction (incidental vs. intentional)
-* - **Measurements**
-  - - Cued recall accuracy
-    - Number of cycles to criterion
-    - Intrusion errors
-```
+Every variation of the task is designed to engage:
 
-## Variants
+- [Associative learning](../processes/associative_learning_and_reinforcement.md#hed-associative-learning)
+- [Encoding](../processes/long_term_memory.md#hed-encoding)
+- [Retrieval](../processes/long_term_memory.md#hed-retrieval)
+- [Episodic memory](../processes/long_term_memory.md#hed-episodic-memory)
+- [Declarative memory](../processes/long_term_memory.md#hed-declarative-memory)
 
-Attested forms of the task that change the participant's job: a rule, the phases, a
-second game combined in, or a change the vocabulary cannot yet code (said in the note).
-Each states only what differs from the base form above and inherits the rest. The
-identifier is `hedvar_<task>__<variant>`.
+Each variation lists the further processes it engages.
+
+## Variations
+
+The forms of the task that studies use, each described in full.
 
 ```{list-table}
-:widths: 22 33 15 30
+:widths: 20 40 40
 :header-rows: 1
 
-* - Name
-  - What differs
-  - Processes added
-  - Note
-* - Multi-Trial Learning Curves
-
-    `hedvar_paired_associates_learning__multi_trial_learning_curves`
-  - cycles: <a href="vocabulary.html#rule-study-then-test-cycles-repeated-lists">repeated lists</a>
-  - -
-  - The same pairs are studied and tested in alternation several times and accuracy per cycle gives a learning curve.
-* - Retroactive/Proactive Interference Variants
-
-    `hedvar_paired_associates_learning__retroactive_proactive_interference_variants`
-  - interval filler: <a href="vocabulary.html#rule-study-then-test-interval-filler-interference-list">interference list</a>; cycles: <a href="vocabulary.html#rule-study-then-test-cycles-repeated-lists">repeated lists</a>
-  - [Proactive interference](../processes/long_term_memory.md#hed-proactive-interference), [Retroactive interference](../processes/long_term_memory.md#hed-retroactive-interference)
-  - A second list re-pairs the same cues with new responses, and memory for the first list after the second (or the second given the first) is tested.
-* - Incidental vs. Intentional Encoding
-
-    `hedvar_paired_associates_learning__incidental_vs_intentional_encoding`
+* - Variation
+  - Description
+  - Variation differences
+* - <span id="variation-cantab-pal"></span>CANTAB PAL
+  - A named touchscreen instrument of the object-location form with the number of patterns rising across stages.
+  - - Cycles: <a href="vocabulary.html#rule-study-then-test-cycles-one">one</a>
+    - Interval filler: <a href="vocabulary.html#rule-study-then-test-interval-filler-nothing">nothing</a>
+    - Retention interval: <a href="vocabulary.html#rule-study-then-test-retention-interval-minutes">minutes</a>
+    - Study job: <a href="vocabulary.html#rule-study-then-test-study-job-view">view</a>
+    - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
+    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-abstract-patterns">abstract patterns</a>
+    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-touch-surface">touch surface</a>
+* - <span id="variation-cross-modal-paired-associates"></span>Cross-Modal Paired Associates
+  - The two members of a pair arrive through different senses or formats, such as a sound with a picture.
+  - - Cycles: <a href="vocabulary.html#rule-study-then-test-cycles-one">one</a>
+    - Interval filler: <a href="vocabulary.html#rule-study-then-test-interval-filler-nothing">nothing</a>
+    - Retention interval: <a href="vocabulary.html#rule-study-then-test-retention-interval-minutes">minutes</a>
+    - Study job: <a href="vocabulary.html#rule-study-then-test-study-job-view">view</a>
+    - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>, <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>
+    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-words">words</a>, <a href="vocabulary.html#facet-stimulus-type-pictures">pictures</a>, <a href="vocabulary.html#facet-stimulus-type-nonvocal-sounds">nonvocal sounds</a>
+    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-headphones">headphones</a>
+    - Also engages: [Speech perception](../processes/language_comprehension_and_production.md#hed-speech-perception)
+* - <span id="variation-face-name-paired-associates"></span>Face-Name Paired Associates
+  - Each pair is a face photograph and a name, with the face as cue and the name recalled (or chosen from a list).
+  - - Cycles: <a href="vocabulary.html#rule-study-then-test-cycles-one">one</a>
+    - Interval filler: <a href="vocabulary.html#rule-study-then-test-interval-filler-nothing">nothing</a>
+    - Retention interval: <a href="vocabulary.html#rule-study-then-test-retention-interval-minutes">minutes</a>
+    - Study job: <a href="vocabulary.html#rule-study-then-test-study-job-view">view</a>
+    - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
+    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-faces">faces</a>, <a href="vocabulary.html#facet-stimulus-type-words">words</a>
+    - Social aspect: <a href="vocabulary.html#facet-social-aspect-social-stimuli">social stimuli</a>
+    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
+    - Also engages: [Face perception](../processes/face_and_object_perception.md#hed-face-perception)
+* - <span id="variation-incidental-vs-intentional-encoding"></span>Incidental vs. Intentional Encoding
 
     Cognitive Atlas: [Incidental encoding task](https://www.cognitiveatlas.org/task/id/trm_50df0dd9d0b6f) (close match)
-  - study job: <a href="vocabulary.html#rule-study-then-test-study-job-incidental-judgment">incidental judgment</a>; retention interval: <a href="vocabulary.html#rule-study-then-test-retention-interval-surprise">surprise</a>
-  - -
   - In the incidental condition the participant performs a cover judgment on the pairs (rating fit) and the memory test is a surprise.
-```
-
-## Versions
-
-Named ways of running the base form with the same job: another sense, material or
-device, or a named instrument. Each states only what differs from the base form and
-inherits the rest; a named instrument may differ in name only. A paper's task is
-compared with the base form or a variant, never with a version.
-
-```{list-table}
-:widths: 22 33 15 30
-:header-rows: 1
-
-* - Name
-  - What differs
-  - Processes added
-  - Note
-* - Face-Name Paired Associates
-
-    `hedvar_paired_associates_learning__face_name_paired_associates`
-  - stimulus type: <a href="vocabulary.html#facet-stimulus-type-faces">faces</a>, <a href="vocabulary.html#facet-stimulus-type-words">words</a>; social aspect: <a href="vocabulary.html#facet-social-aspect-social-stimuli">social stimuli</a>
-  - [Face perception](../processes/face_and_object_perception.md#hed-face-perception)
-  - Each pair is a face photograph and a name, with the face as cue and the name recalled (or chosen from a list).
-* - Object-Location Pairs
-
-    `hedvar_paired_associates_learning__object_location_pairs`
-  - stimulus type: <a href="vocabulary.html#facet-stimulus-type-pictures">pictures</a>
-  - [Spatial memory](../processes/spatial_cognition_and_navigation.md#hed-spatial-memory)
+  - - Cycles: <a href="vocabulary.html#rule-study-then-test-cycles-one">one</a>
+    - Interval filler: <a href="vocabulary.html#rule-study-then-test-interval-filler-nothing">nothing</a>
+    - Retention interval: <a href="vocabulary.html#rule-study-then-test-retention-interval-surprise">surprise</a>
+    - Study job: <a href="vocabulary.html#rule-study-then-test-study-job-incidental-judgment">incidental judgment</a>
+    - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
+    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-words">words</a>
+    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
+* - <span id="variation-multi-trial-learning-curves"></span>Multi-Trial Learning Curves
+  - The same pairs are studied and tested in alternation several times and accuracy per cycle gives a learning curve.
+  - - Cycles: <a href="vocabulary.html#rule-study-then-test-cycles-repeated-lists">repeated lists</a>
+    - Interval filler: <a href="vocabulary.html#rule-study-then-test-interval-filler-nothing">nothing</a>
+    - Retention interval: <a href="vocabulary.html#rule-study-then-test-retention-interval-minutes">minutes</a>
+    - Study job: <a href="vocabulary.html#rule-study-then-test-study-job-view">view</a>
+    - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
+    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-words">words</a>
+    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
+* - <span id="variation-object-location-pairs"></span>Object-Location Pairs
   - Each pair is an object and a screen or scene location, with either member able to cue the other.
-* - CANTAB PAL
-
-    `hedvar_paired_associates_learning__cantab_pal`
-  - stimulus type: <a href="vocabulary.html#facet-stimulus-type-abstract-patterns">abstract patterns</a>; task I/O device: <a href="vocabulary.html#facet-task-io-device-touch-surface">touch surface</a>
-  - -
-  - A named touchscreen instrument of the object-location form with the number of patterns rising across stages.
-* - Cross-Modal Paired Associates
-
-    `hedvar_paired_associates_learning__cross_modal_paired_associates`
-  - stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>, <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>; stimulus type: <a href="vocabulary.html#facet-stimulus-type-words">words</a>, <a href="vocabulary.html#facet-stimulus-type-pictures">pictures</a>, <a href="vocabulary.html#facet-stimulus-type-nonvocal-sounds">nonvocal sounds</a>; task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-headphones">headphones</a>
-  - [Speech perception](../processes/language_comprehension_and_production.md#hed-speech-perception)
-  - The two members of a pair arrive through different senses or formats, such as a sound with a picture.
+  - - Cycles: <a href="vocabulary.html#rule-study-then-test-cycles-one">one</a>
+    - Interval filler: <a href="vocabulary.html#rule-study-then-test-interval-filler-nothing">nothing</a>
+    - Retention interval: <a href="vocabulary.html#rule-study-then-test-retention-interval-minutes">minutes</a>
+    - Study job: <a href="vocabulary.html#rule-study-then-test-study-job-view">view</a>
+    - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
+    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-pictures">pictures</a>
+    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
+    - Also engages: [Spatial memory](../processes/spatial_cognition_and_navigation.md#hed-spatial-memory)
+* - <span id="variation-paired-associates-learning-task-original-form"></span>Paired Associates Learning Task, original form
+  - Provisional record of the form the task record described before 2026-12-12; its name and description are still to be written.
+  - - Cycles: <a href="vocabulary.html#rule-study-then-test-cycles-one">one</a>
+    - Interval filler: <a href="vocabulary.html#rule-study-then-test-interval-filler-nothing">nothing</a>
+    - Retention interval: <a href="vocabulary.html#rule-study-then-test-retention-interval-minutes">minutes</a>
+    - Study job: <a href="vocabulary.html#rule-study-then-test-study-job-view">view</a>
+    - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
+    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-words">words</a>
+    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
+* - <span id="variation-retroactive-proactive-interference-variants"></span>Retroactive/Proactive Interference Variants
+  - A second list re-pairs the same cues with new responses, and memory for the first list after the second (or the second given the first) is tested.
+  - - Cycles: <a href="vocabulary.html#rule-study-then-test-cycles-repeated-lists">repeated lists</a>
+    - Interval filler: <a href="vocabulary.html#rule-study-then-test-interval-filler-interference-list">interference list</a>
+    - Retention interval: <a href="vocabulary.html#rule-study-then-test-retention-interval-minutes">minutes</a>
+    - Study job: <a href="vocabulary.html#rule-study-then-test-study-job-view">view</a>
+    - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
+    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-words">words</a>
+    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
+    - Also engages: [Proactive interference](../processes/long_term_memory.md#hed-proactive-interference), [Retroactive interference](../processes/long_term_memory.md#hed-retroactive-interference)
 ```
 
 ## Studies compared with this task
@@ -170,4 +179,17 @@ This task is designed to engage the following processes:
 - Cognitive Atlas: [paired associate learning](https://www.cognitiveatlas.org/task/id/trm_4da88a2a63d97)
 
 - CogPO: [Paired Associate Recall Paradigm](http://www.wiki.cogpo.org/index.php?title=Paired_Associate_Recall_Paradigm)
+
+### Datasets
+
+Datasets on [NEMAR](https://nemar.org) that run the task, from the task models of their papers:
+
+- Electrophysiological signatures underlying variability in human memory consolidation: raw intracranial EEG (learning and sleep TMR): [10.82901/nemar.nm000374](https://doi.org/10.82901/nemar.nm000374)
+- Electrophysiological signatures underlying variability in human memory consolidation: raw intracranial EEG (learning and sleep TMR): [10.82901/nemar.nm000374](https://doi.org/10.82901/nemar.nm000374)
+- planmemreplay: [10.82901/nemar.on004398](https://doi.org/10.82901/nemar.on004398)
+
+Datasets that may run the task, not yet checked:
+
+- Paired Associates Learning: Memory for Word Pairs in Cued Recall: [10.82901/nemar.on005059](https://doi.org/10.82901/nemar.on005059)
+- Cued Recall of Paired Associates with Open-Loop Stimulation at Encoding or Retrieval: [10.82901/nemar.on005494](https://doi.org/10.82901/nemar.on005494)
 

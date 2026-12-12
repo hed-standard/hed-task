@@ -181,7 +181,7 @@ Hajcak, G., McDonald, N., & Simons, R. F. (2003). Anxiety and error-related brai
 **Modified Stroop task (Gehring et al., 2000 version)**
 
 - Game type: Respond under a rule
-- Catalog: base form of [Stroop Color-Word Task](../tasks/hedtsk_stroop_color_word.md)
+- Catalog: base form of [Stroop Task](../tasks/hedtsk_stroop.md)
 - Rules: competitor: irrelevant dimension; cue: none; reference: none; response demand: always respond; rule asks: classify; rule source: instructed; rule stability: fixed; stream: discrete trials; target stimulus rate: frequent
 - Motivators: incentive: instructions only
 - Facets: stimulus modality: visual; stimulus type: words; task io device: mouse, computer screen; trial structure: fixed time trials, interleaved trials
@@ -204,7 +204,7 @@ Inzlicht, M., McGregor, I., Hirsh, J. B., & Nash, K. (2009). Neural markers of r
 **Stroop task, Study 1**
 
 - Game type: Respond under a rule
-- Catalog: base form of [Stroop Color-Word Task](../tasks/hedtsk_stroop_color_word.md)
+- Catalog: base form of [Stroop Task](../tasks/hedtsk_stroop.md)
 - Rules: competitor: irrelevant dimension; cue: none; reference: none; response demand: always respond; rule asks: classify; rule source: instructed; rule stability: fixed; stream: discrete trials; target stimulus rate: frequent
 - Motivators: incentive: instructions only
 - Facets: stimulus modality: visual; stimulus type: words; task io device: computer screen, keys or buttons; trial structure: fixed time trials, interleaved trials, deadline trials
@@ -212,7 +212,7 @@ Inzlicht, M., McGregor, I., Hirsh, J. B., & Nash, K. (2009). Neural markers of r
 **Stroop task, Study 2**
 
 - Game type: Respond under a rule
-- Catalog: base form of [Stroop Color-Word Task](../tasks/hedtsk_stroop_color_word.md)
+- Catalog: base form of [Stroop Task](../tasks/hedtsk_stroop.md)
 - Rules, motivators and facets as for *Stroop task, Study 1*; the two differ in their settings.
 
 ### Vidal, Hasbroucq, Grapperon and Bonnet (2000)
@@ -232,7 +232,7 @@ Vidal, F., Hasbroucq, T., Grapperon, J., & Bonnet, M. (2000). Is the ‘error ne
 **Colour-word go/no-go choice reaction time task (Experiment I)**
 
 - Game type: Respond under a rule
-- Catalog: new variant of [Stroop Color-Word Task](../tasks/hedtsk_stroop_color_word.md)
+- Catalog: new variant of [Stroop Task](../tasks/hedtsk_stroop.md)
 - Rules: competitor: irrelevant dimension; cue: none; reference: none; response demand: withhold on some; rule asks: classify; rule source: instructed; rule stability: fixed; stream: discrete trials; target stimulus rate: frequent
 - Motivators: incentive: instructions only
 - Facets: stimulus modality: visual; stimulus type: words; task io device: keys or buttons, computer screen; trial structure: fixed time trials, interleaved trials, deadline trials
@@ -240,7 +240,7 @@ Vidal, F., Hasbroucq, T., Grapperon, J., & Bonnet, M. (2000). Is the ‘error ne
 **Three-choice word-meaning reaction time task (Experiment II, choice RT task)**
 
 - Game type: Respond under a rule
-- Catalog: new task; the nearest catalog task is [Stroop Color-Word Task](../tasks/hedtsk_stroop_color_word.md)
+- Catalog: new task; the nearest catalog task is [Stroop Task](../tasks/hedtsk_stroop.md)
 - Differs from *Colour-word go/no-go choice reaction time task (Experiment I)* in: competitor: none (there: irrelevant dimension); response demand: always respond (there: withhold on some)
 
 **Simple reaction time task with 10% catch trials (Experiment II, simple RT task)**

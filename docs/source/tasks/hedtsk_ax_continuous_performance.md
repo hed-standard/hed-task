@@ -1,58 +1,70 @@
 (hedtsk_ax_continuous_performance)=
 # AX Continuous Performance Task
 
-**HED task ID:** `hedtsk_ax_continuous_performance`
-
 **Family:** [Oddball, vigilance and continuous performance tasks](families/oddball_and_vigilance.md)
 
 **Also known as:** AX-CPT, AX-CPT (Context Processing)
 
-Letters come in cue-probe pairs and the target is an X only when it follows an A; errors on the pairs that break the rule index use of the held cue.
-
-## Description
-
 Letters appear in pairs. The participant presses the target key only when an X follows an A; an X after any other letter, or any other letter after an A, gets the non-target key. The participant has to remember the previous letter to respond correctly, and A-then-X pairs are made frequent so that the A creates a strong expectation.
 
-## Game model
+## Base form
 
-The base form of the task, the one the inclusion test defines, as a game, in the terms
-of the [game vocabulary](vocabulary.md). [The task model](../task_model.md) explains the
-parts. A variant states only what it changes.
+What every variation of the task has. The terms of the game are defined in the
+[game vocabulary](vocabulary.md).
 
-- **Game type:** <a href="vocabulary.html#game-respond-to-rule">Respond under a rule</a> (`respond_to_rule`)
-- **Game rules:** the answers that differ from the defaults of the game type
-  - *What does the rule ask about each stimulus?* <a href="vocabulary.html#rule-respond-to-rule-rule-asks-detect">detect</a>
-  - *Is something held in mind to compare against?* <a href="vocabulary.html#rule-respond-to-rule-reference-held-in-mind">held in mind</a>
-- **Game motivators:**
-  - *Is there an incentive or motivating factor beyond being asked?* <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
-- **Game phases:** none beyond the game's own structure
-- **Game facets:**
-  - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
-  - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-letters">letters</a>
-  - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
-  - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
-  - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
-- **Settings:** <a href="vocabulary.html#setting-target-probability">target probability</a>
-- **Material:** Letters in cue-probe pairs, an A or another letter followed by an X or another letter, with A-then-X pairs frequent.
+- Does: Letters are presented in cue-probe pairs. Participants press the target key when an X follows an A and the non-target key for every other cue-probe pair.
+- Game type: <a href="vocabulary.html#game-respond-to-rule">Respond under a rule</a>
+- Reference: <a href="vocabulary.html#rule-respond-to-rule-reference-held-in-mind">held in mind</a>
+- Response demand: <a href="vocabulary.html#rule-respond-to-rule-response-demand-always-respond">always respond</a>
+- Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-detect">detect</a>
+- Rule source: <a href="vocabulary.html#rule-respond-to-rule-rule-source-instructed">instructed</a>
+- Rule stability: <a href="vocabulary.html#rule-respond-to-rule-rule-stability-fixed">fixed</a>
+- Stream: <a href="vocabulary.html#rule-respond-to-rule-stream-discrete-trials">discrete trials</a>
+- Target stimulus rate: <a href="vocabulary.html#rule-respond-to-rule-target-stimulus-rate-frequent">frequent</a>
+- Incentive: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
+- Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
+- Stimulus type: <a href="vocabulary.html#facet-stimulus-type-letters">letters</a>
+- Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
+- Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
+- Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
+- Settings: <a href="vocabulary.html#setting-target-probability">target probability</a>
+- Material: Letters in cue-probe pairs, an A or another letter followed by an X or another letter, with A-then-X pairs frequent.
 
-## Inclusion test
+An experiment is an instance of the task when it has the base form, varies at least
+one of the variables and records at least one of the measures below.
 
-An experiment is an instance of this task when its procedure matches, it manipulates at
-least one of the listed variables, and it records at least one of the listed measures.
+- Varies:
+  - Trial type (AX, AY, BX, BY)
+  - Proportion of AX pairs
+- Measures:
+  - Error rate by trial type
+  - RT by trial type
+
+## Cognitive processes
+
+Every variation of the task is designed to engage:
+
+- [Sustained attention](../processes/selective_and_sustained_attention.md#hed-sustained-attention)
+- [Alerting](../processes/selective_and_sustained_attention.md#hed-alerting)
+- [Response inhibition](../processes/inhibitory_control_and_conflict_monitoring.md#hed-response-inhibition)
+- [Selective attention](../processes/selective_and_sustained_attention.md#hed-selective-attention)
+- [Spontaneous thought](../processes/awareness_agency_and_metacognition.md#hed-mind-wandering)
+- [Goal maintenance](../processes/cognitive_flexibility_and_higher_order_executive_function.md#hed-goal-maintenance)
+- [Proactive control](../processes/inhibitory_control_and_conflict_monitoring.md#hed-proactive-control)
+- [Active maintenance](../processes/short_term_and_working_memory.md#hed-active-maintenance)
+
+## Variations
+
+The forms of the task that studies use, each described in full.
 
 ```{list-table}
-:widths: 15 85
-:header-rows: 0
+:widths: 25 75
+:header-rows: 1
 
-* - **Procedure**
-  - 1. Letters are presented in cue-probe pairs.
-    2. Participants press the target key when an X follows an A and the non-target key for every other cue-probe pair.
-* - **Manipulations**
-  - - Trial type (AX, AY, BX, BY)
-    - Proportion of AX pairs
-* - **Measurements**
-  - - Error rate by trial type
-    - RT by trial type
+* - Variation
+  - Description
+* - <span id="variation-ax-continuous-performance-task-original-form"></span>AX Continuous Performance Task, original form
+  - Provisional record of the form the task record described before 2026-12-12; its name and description are still to be written.
 ```
 
 ## Studies compared with this task
@@ -79,4 +91,10 @@ This task is designed to engage the following processes:
 ## External links
 
 - Cognitive Atlas: [AX-CPT task](https://www.cognitiveatlas.org/task/id/trm_4c40d2a93ea15)
+
+### Datasets
+
+Datasets on [NEMAR](https://nemar.org) that run the task, from the task models of their papers:
+
+- EEG: DPX Cog Ctl Task in Acute Mild TBI: [10.82901/nemar.on005114](https://doi.org/10.82901/nemar.on005114)
 

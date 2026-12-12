@@ -1,55 +1,59 @@
 (hedtsk_rest)=
 # Rest Task
 
-**HED task ID:** `hedtsk_rest`
-
 **Family:** [Spontaneous thought tasks](families/spontaneous_thought.md)
 
 **Also known as:** Resting State, Resting-State Recording, Rest Block, Baseline Rest
 
-Participant stays awake, still and unoccupied for a block of several minutes while spontaneous activity is recorded; the block is a baseline for task blocks or a resting-state recording in its own right.
-
-## Description
-
 The participant is asked to remain awake and relaxed, to keep still, and to do nothing in particular while the recording runs, typically for three to ten minutes. No stimulus is presented for processing and no response is required. Rest blocks appear at the start or end of a session as a baseline, between task blocks as a recovery period, or as the whole recording in resting-state studies of spontaneous brain activity and functional connectivity. Eye state is the standard manipulation: eyes closed removes visual input and raises occipital alpha; eyes open is often paired with a fixation cross to limit eye movement. When a cross is merely provided and the instruction is to rest, the block is a Rest Task; when the instruction is to hold gaze on the target and gaze is monitored or required, it is a Fixate Task. With no task to direct it, thought wanders: participants report thinking about themselves, their own past and their plans, and recent experience is replayed in a way that supports later memory. What the participant was thinking can be sampled afterwards by asking.
 
-## Game model
+## Base form
 
-The base form of the task, the one the inclusion test defines, as a game, in the terms
-of the [game vocabulary](vocabulary.md). [The task model](../task_model.md) explains the
-parts. A variant states only what it changes.
+What every variation of the task has. The terms of the game are defined in the
+[game vocabulary](vocabulary.md).
 
-- **Game type:** <a href="vocabulary.html#game-hold-state">Hold a state</a> (`hold_state`)
-- **Game rules:** none are defined for this game type
-- **Game motivators:**
-  - *Is there an incentive or motivating factor beyond being asked?* <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
-- **Game phases:** none beyond the game's own structure
-- **Game facets:**
-  - Trial structure: <a href="vocabulary.html#facet-trial-structure-continuous-recording">continuous recording</a>
-  - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
-- **Settings:** <a href="vocabulary.html#setting-block-duration">block duration</a>
+- Does: Participant remains awake, still and relaxed with no stimulus to process and no response to make, for a block typically lasting 3 to 10 minutes.
+- Game type: <a href="vocabulary.html#game-hold-state">Hold a state</a>
+- Incentive: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
+- Trial structure: <a href="vocabulary.html#facet-trial-structure-continuous-recording">continuous recording</a>
+- Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
+- Settings: <a href="vocabulary.html#setting-block-duration">block duration</a>
 
-## Inclusion test
+An experiment is an instance of the task when it has the base form, varies at least
+one of the variables and records at least one of the measures below.
 
-An experiment is an instance of this task when its procedure matches, it manipulates at
-least one of the listed variables, and it records at least one of the listed measures.
+- Varies:
+  - Eye state (open or closed)
+  - Block duration
+  - Position relative to task blocks (before, between, after)
+  - Instruction to let the mind wander versus to stay alert
+- Measures:
+  - Spontaneous EEG or MEG spectra and microstates
+  - Resting-state fMRI connectivity
+  - Heart rate and respiration
+  - Self-reported drowsiness or thought content after the block
+
+## Cognitive processes
+
+Every variation of the task is designed to engage:
+
+- [Spontaneous thought](../processes/awareness_agency_and_metacognition.md#hed-mind-wandering)
+- [Self-referential processing](../processes/awareness_agency_and_metacognition.md#hed-self-referential-processing)
+- [Autobiographical memory](../processes/long_term_memory.md#hed-autobiographical-memory)
+- [Consolidation](../processes/long_term_memory.md#hed-consolidation)
+
+## Variations
+
+The forms of the task that studies use, each described in full.
 
 ```{list-table}
-:widths: 15 85
-:header-rows: 0
+:widths: 25 75
+:header-rows: 1
 
-* - **Procedure**
-  - Participant remains awake, still and relaxed with no stimulus to process and no response to make, for a block typically lasting 3 to 10 minutes.
-* - **Manipulations**
-  - - Eye state (open or closed)
-    - Block duration
-    - Position relative to task blocks (before, between, after)
-    - Instruction to let the mind wander versus to stay alert
-* - **Measurements**
-  - - Spontaneous EEG or MEG spectra and microstates
-    - Resting-state fMRI connectivity
-    - Heart rate and respiration
-    - Self-reported drowsiness or thought content after the block
+* - Variation
+  - Description
+* - <span id="variation-rest-task-original-form"></span>Rest Task, original form
+  - Provisional record of the form the task record described before 2026-12-12; its name and description are still to be written.
 ```
 
 ## Studies compared with this task
@@ -115,4 +119,104 @@ This task is designed to engage the following processes:
 - Cognitive Atlas: [rest eyes open](https://www.cognitiveatlas.org/task/id/trm_4c8a834779883) (close match)
 
 - CogPO: [Rest Paradigm](http://www.wiki.cogpo.org/index.php?title=Rest_Paradigm)
+
+### Datasets
+
+Datasets on [NEMAR](https://nemar.org) that run the task, from the task models of their papers:
+
+- Healthy Brain Network EEG - Not for Commercial Use: [10.82901/nemar.nm000103](https://doi.org/10.82901/nemar.nm000103)
+- M3CV: Multi-subject, Multi-session, Multi-task EEG Database: [10.82901/nemar.nm000166](https://doi.org/10.82901/nemar.nm000166)
+- M3CV: Multi-subject, Multi-session, Multi-task EEG Database: [10.82901/nemar.nm000166](https://doi.org/10.82901/nemar.nm000166)
+- LEMON: MPI Leipzig Mind-Brain-Body EEG (Resting State): [10.82901/nemar.nm000179](https://doi.org/10.82901/nemar.nm000179)
+- THINGS-EEG2: A large and rich EEG dataset for modeling human visual object recognition: [10.82901/nemar.nm000232](https://doi.org/10.82901/nemar.nm000232)
+- SparrKULee: A Speech-Evoked Auditory Response Repository from KU Leuven, Containing the EEG of 85 Participants: [10.82901/nemar.nm000238](https://doi.org/10.82901/nemar.nm000238)
+- EEG: Depression rest: [10.82901/nemar.on003478](https://doi.org/10.82901/nemar.on003478)
+- A resource for assessing dynamic binary choices in the adult brain using EEG and mouse-tracking: [10.82901/nemar.on003766](https://doi.org/10.82901/nemar.on003766)
+- SRM Resting-state EEG: [10.82901/nemar.on003775](https://doi.org/10.82901/nemar.on003775)
+- EEG, pupillometry, ECG and photoplethysmography, and behavioral data in the digit span task and rest: [10.82901/nemar.on003838](https://doi.org/10.82901/nemar.on003838)
+- EEG: First Episode Psychosis vs. Control Resting Task 1: [10.82901/nemar.on003944](https://doi.org/10.82901/nemar.on003944)
+- A dataset of EEG recordings from: Alzheimer's disease, Frontotemporal dementia and Healthy subjects: [10.82901/nemar.on004504](https://doi.org/10.82901/nemar.on004504)
+- Rest eyes open: [10.82901/nemar.on004584](https://doi.org/10.82901/nemar.on004584)
+- A Polish Electroencephalography, Alzheimer's Risk-genes, Lifestyle and Neuroimaging (PEARL-Neuro) Database: [10.82901/nemar.on004796](https://doi.org/10.82901/nemar.on004796)
+- EEG Resting-state Microstates Correlates of Executive Functions: [10.82901/nemar.on005305](https://doi.org/10.82901/nemar.on005305)
+- Resting-state EEG data before and after cognitive activity across the adult lifespan and a 5-year follow-up: [10.82901/nemar.on005385](https://doi.org/10.82901/nemar.on005385)
+- Resting-state EEG data before and after cognitive activity across the adult lifespan and a 5-year follow-up: [10.82901/nemar.on005385](https://doi.org/10.82901/nemar.on005385)
+- PREDICT: [10.82901/nemar.on005486](https://doi.org/10.82901/nemar.on005486)
+- Healthy Brain Network (HBN) EEG - Release 1: [10.82901/nemar.on005505](https://doi.org/10.82901/nemar.on005505)
+- Healthy Brain Network (HBN) EEG - Release 2: [10.82901/nemar.on005506](https://doi.org/10.82901/nemar.on005506)
+- Healthy Brain Network (HBN) EEG - Release 3: [10.82901/nemar.on005507](https://doi.org/10.82901/nemar.on005507)
+- Healthy Brain Network (HBN) EEG - Release 4: [10.82901/nemar.on005508](https://doi.org/10.82901/nemar.on005508)
+- Healthy Brain Network (HBN) EEG - Release 5: [10.82901/nemar.on005509](https://doi.org/10.82901/nemar.on005509)
+- Healthy Brain Network (HBN) EEG - Release 6: [10.82901/nemar.on005510](https://doi.org/10.82901/nemar.on005510)
+- Healthy Brain Network (HBN) EEG - Release 7: [10.82901/nemar.on005511](https://doi.org/10.82901/nemar.on005511)
+- Healthy Brain Network (HBN) EEG - Release 8: [10.82901/nemar.on005512](https://doi.org/10.82901/nemar.on005512)
+- Healthy Brain Network (HBN) EEG - Release 9: [10.82901/nemar.on005514](https://doi.org/10.82901/nemar.on005514)
+- Healthy Brain Network (HBN) EEG - Release 10: [10.82901/nemar.on005515](https://doi.org/10.82901/nemar.on005515)
+- Healthy Brain Network (HBN) EEG - Release 11: [10.82901/nemar.on005516](https://doi.org/10.82901/nemar.on005516)
+- InclusionStudy: [10.82901/nemar.on006377](https://doi.org/10.82901/nemar.on006377)
+- InclusionStudy: [10.82901/nemar.on006377](https://doi.org/10.82901/nemar.on006377)
+- InclusionStudy: [10.82901/nemar.on006377](https://doi.org/10.82901/nemar.on006377)
+- InclusionStudy: [10.82901/nemar.on006377](https://doi.org/10.82901/nemar.on006377)
+- EEG Mortality Dataset in Parkinson's Disease: [10.82901/nemar.on007020](https://doi.org/10.82901/nemar.on007020)
+- EEG-Asymmetries Dataset: [10.82901/nemar.on007172](https://doi.org/10.82901/nemar.on007172)
+- A subset of large-scale EEG dataset (India + Tanzania): [10.82901/nemar.on007358](https://doi.org/10.82901/nemar.on007358)
+- A subset of large-scale EEG dataset (India + Tanzania): [10.82901/nemar.on007358](https://doi.org/10.82901/nemar.on007358)
+- PD-EEG: Resting-State & Walking EEG in Parkinson's Disease: [10.82901/nemar.on007526](https://doi.org/10.82901/nemar.on007526)
+
+Datasets that may run the task, not yet checked:
+
+- Alphawaves dataset: [10.82901/nemar.nm000221](https://doi.org/10.82901/nemar.nm000221)
+- Naturalistic viewing: An open-access dataset using simultaneous EEG-fMRI: [10.82901/nemar.nm000254](https://doi.org/10.82901/nemar.nm000254)
+- PROTEUS BCI Bordeaux - EEG/EMG Foundation Challenge 2026, Track 02: [10.82901/nemar.nm000290](https://doi.org/10.82901/nemar.nm000290)
+- PROTEUS BCI Bordeaux - EEG/EMG Foundation Challenge 2026, Track 02: [10.82901/nemar.nm000290](https://doi.org/10.82901/nemar.nm000290)
+- Chamanzar2020: Ultra high-density EEG of interictal migraine and controls during visual, auditory stimulation and rest: [10.82901/nemar.nm000349](https://doi.org/10.82901/nemar.nm000349)
+- Genuine cross-frequency coupling networks in human resting-state electrophysiological recordings (Siebenhuehner et al., 2020): SEEG and MEG connectomes (derivative): [10.82901/nemar.nm000389](https://doi.org/10.82901/nemar.nm000389)
+- Brain criticality predicts individual levels of inter-areal synchronization (Fusca, Siebenhuehner, Wang et al., 2023): SEEG/MEG PLV and DFA (derivative): [10.82901/nemar.nm000390](https://doi.org/10.82901/nemar.nm000390)
+- Developmental ECoG: resting-state electrocorticography from 13 epilepsy patients aged 3-33 years: [10.82901/nemar.nm000396](https://doi.org/10.82901/nemar.nm000396)
+- STN local field potentials from awake Parkinson's disease patients ON and OFF medication, with and without DBS (Wiest et al. 2023): [10.82901/nemar.nm000446](https://doi.org/10.82901/nemar.nm000446)
+- MEG-BIDS OMEGA RestingState_sample: [10.82901/nemar.on000247](https://doi.org/10.82901/nemar.on000247)
+- Single-pulse open-loop TMS-EEG dataset: [10.82901/nemar.on002094](https://doi.org/10.82901/nemar.on002094)
+- Mood induction in MDD and healthy adolescents: [10.82901/nemar.on003568](https://doi.org/10.82901/nemar.on003568)
+- Childhood Sexual Abuse and problem drinking in women: Neurobehavioral mechanisms: [10.82901/nemar.on003602](https://doi.org/10.82901/nemar.on003602)
+- Open multimodal iEEG-fMRI dataset from naturalistic stimulation with a short audiovisual film: [10.82901/nemar.on003688](https://doi.org/10.82901/nemar.on003688)
+- Simultaneous EEG and fMRI signals during sleep from humans: [10.82901/nemar.on003768](https://doi.org/10.82901/nemar.on003768)
+- Dataset Clinical Epilepsy iEEG to BIDS - RESPect_longterm_iEEG: [10.82901/nemar.on003848](https://doi.org/10.82901/nemar.on003848)
+- EEG: First Episode Psychosis vs. Control Resting Task 2: [10.82901/nemar.on003947](https://doi.org/10.82901/nemar.on003947)
+- TMS-EEG-MRI-fMRI-DWI data on paired associative stimulation and connectivity (Shirley Ryan AbilityLab, Chicago, IL): [10.82901/nemar.on004024](https://doi.org/10.82901/nemar.on004024)
+- MIND DATA: [10.82901/nemar.on004107](https://doi.org/10.82901/nemar.on004107)
+- A test-retest resting and cognitive state EEG dataset: [10.82901/nemar.on004148](https://doi.org/10.82901/nemar.on004148)
+- A test-retest resting and cognitive state EEG dataset: [10.82901/nemar.on004148](https://doi.org/10.82901/nemar.on004148)
+- Deception_data: [10.82901/nemar.on004511](https://doi.org/10.82901/nemar.on004511)
+- Dataset containing resting EEG for a sample of 103 normal infants in the first year of life: [10.82901/nemar.on004577](https://doi.org/10.82901/nemar.on004577)
+- The Nencki-Symfonia EEG/ERP dataset: [10.82901/nemar.on004621](https://doi.org/10.82901/nemar.on004621)
+- Mind in Motion Young Adults Walking Over Uneven Terrain: [10.82901/nemar.on004625](https://doi.org/10.82901/nemar.on004625)
+- A Resting-state EEG Dataset for Sleep Deprivation: [10.82901/nemar.on004902](https://doi.org/10.82901/nemar.on004902)
+- Exploring the electrophysiology of Parkinson's disease - magnetoencephalography combined with deep brain recordings from the subthalamic nucleus.: [10.82901/nemar.on004998](https://doi.org/10.82901/nemar.on004998)
+- The effect of theta tACS on working memory: [10.82901/nemar.on005034](https://doi.org/10.82901/nemar.on005034)
+- Resting state EEG with closed eyes and open eyes in females from 60 to 80 years old: [10.82901/nemar.on005420](https://doi.org/10.82901/nemar.on005420)
+- SEEG Resting State Recording: [10.82901/nemar.on005670](https://doi.org/10.82901/nemar.on005670)
+- Real-time personalized brain state-dependent TMS in healthy adults: [10.82901/nemar.on005779](https://doi.org/10.82901/nemar.on005779)
+- MULTI-CLARID (Multimodal Category Learning and Resting-state Imaging Data): [10.82901/nemar.on005795](https://doi.org/10.82901/nemar.on005795)
+- Mind in Motion Older Adults Walking Over Uneven Terrain: [10.82901/nemar.on006095](https://doi.org/10.82901/nemar.on006095)
+- HeartBEAM: Older Adult Resting State and Auditory Oddball Task EEG Data: [10.82901/nemar.on006466](https://doi.org/10.82901/nemar.on006466)
+- HeartBEAM: Older Adult Resting State and Auditory Oddball Task EEG Data: [10.82901/nemar.on006466](https://doi.org/10.82901/nemar.on006466)
+- Resting EEG: [10.82901/nemar.on006525](https://doi.org/10.82901/nemar.on006525)
+- Resting EEG: [10.82901/nemar.on006525](https://doi.org/10.82901/nemar.on006525)
+- Resting-state EEG before and after different study methods: [10.82901/nemar.on006801](https://doi.org/10.82901/nemar.on006801)
+- EEG recordings during sham neurofeedback in virtual reality: [10.82901/nemar.on006839](https://doi.org/10.82901/nemar.on006839)
+- AlphaDirection1: EEG, ECG, PPG in the resting state and working memory for sequentially and simultaneously presented digits: [10.82901/nemar.on006848](https://doi.org/10.82901/nemar.on006848)
+- Longitudinal Multitask Wireless ECoG Data from Two Fully Implanted Macaca fuscata: [10.82901/nemar.on006890](https://doi.org/10.82901/nemar.on006890)
+- High Density Resting State EEG of Phantom Limb Pain and Controls: [10.82901/nemar.on006921](https://doi.org/10.82901/nemar.on006921)
+- Dataset of Electroencephalograms of Juvenile Offenders: [10.82901/nemar.on006923](https://doi.org/10.82901/nemar.on006923)
+- Longitudinal EEG Test-Retest Reliability in Healthy Individuals: [10.82901/nemar.on007176](https://doi.org/10.82901/nemar.on007176)
+- A Light Weight Multi-Distance fNIRS Dataset for Ball-Squeezing Task and Purposeful Motion Artifact Creation Task: [10.82901/nemar.on007420](https://doi.org/10.82901/nemar.on007420)
+- A Light Weight Multi-Distance fNIRS Dataset for Ball-Squeezing Task and Purposeful Motion Artifact Creation Task: [10.82901/nemar.on007420](https://doi.org/10.82901/nemar.on007420)
+- LDAEP and resting-state EEG in healthy women: [10.82901/nemar.on007615](https://doi.org/10.82901/nemar.on007615)
+- Cambridge_data_resting: [10.82901/nemar.on007719](https://doi.org/10.82901/nemar.on007719)
+- Whole-Head Cocktail Party fNIRS: [10.82901/nemar.on007738](https://doi.org/10.82901/nemar.on007738)
+- Prisoner's Dilemma EEG Dataset: [10.82901/nemar.on007822](https://doi.org/10.82901/nemar.on007822)
+- A COVID-19 survivors and close contacts EEG dataset: [10.82901/nemar.on007823](https://doi.org/10.82901/nemar.on007823)
+- Raw resting-state EEG dataset with alternating eyes-open and eyes-closed recordings in healthy adults: [10.82901/nemar.on007987](https://doi.org/10.82901/nemar.on007987)
+- A COVID-19 survivors and close contacts EEG dataset: [10.82901/nemar.on008082](https://doi.org/10.82901/nemar.on008082)
+- Resting-State EEG in Parkinson's Disease and Healthy Controls: [10.82901/nemar.on008768](https://doi.org/10.82901/nemar.on008768)
 

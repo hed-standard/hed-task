@@ -195,8 +195,8 @@ and inheriting the rest:
 
 - a **variant** changes the participant's job: a rule, the phases, a second game
   combined in, or a change the vocabulary cannot yet code, said in its note;
-- a **version** is a named way of running the base form with the same job: another
-  sense, material or device, or a named instrument.
+- a **version** is a way of running the base form with the same job: another sense,
+  material or device.
 
 Three forms of the Stroop Color-Word Task, as the catalog records them:
 
@@ -295,7 +295,7 @@ answers side by side. Three tasks of the catalog, in their base forms:
 The three are the same kind of game, motivated and delivered in much the same way. What
 separates them is one rule each, and the table says which. The same comparison can be
 made between a catalog task and the task in a paper, or between two papers, and it is
-what the listings [tasks by game type](tasks/by_game_type.md) and
+what the listings [tasks by base task](tasks/by_base_task.md) and
 [tasks by facet](tasks/by_facet.md) are built from.
 
 ## What the vocabulary does not yet say

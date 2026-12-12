@@ -1,126 +1,99 @@
 (hedtsk_balloon_analog_risk)=
 # Balloon Analog Risk Task
 
-**HED task ID:** `hedtsk_balloon_analog_risk`
-
 **Family:** [Reward, risk and value-based choice tasks](families/reward_and_value_choice.md)
 
 **Also known as:** BART, Balloon Task, Balloon Analog Risk
 
-Sequential pumping of a virtual balloon for monetary reward with stochastic popping; average pumps per un-popped balloon indexes risk-taking.
-
-## Description
-
 Participants inflate a virtual balloon by clicking a pump button, earning money with each pump. The balloon may explode at any point, causing loss of all accumulated earnings for that trial. Participants can cash out at any time to save their earnings. The average number of pumps before cashing out indexes risk-taking propensity. BART risk-taking correlates with real-world risky behaviors. fMRI reveals activation in ventromedial PFC, anterior insula, and striatal regions during risk assessment.
 
-## Game model
+## Base form
 
-The base form of the task, the one the inclusion test defines, as a game, in the terms
-of the [game vocabulary](vocabulary.md). [The task model](../task_model.md) explains the
-parts. A variant states only what it changes.
+What every variation of the task has. The terms of the game are defined in the
+[game vocabulary](vocabulary.md).
 
-- **Game type:** <a href="vocabulary.html#game-choose-for-payoff">Choose for a payoff</a> (`choose_for_payoff`)
-- **Game rules:** the answers that differ from the defaults of the game type
-  - *What are the options?* <a href="vocabulary.html#rule-choose-for-payoff-option-set-one-option-with-stop">one option with stop</a>
-- **Game motivators:**
-  - *Is there an incentive or motivating factor beyond being asked?* <a href="vocabulary.html#motivator-incentive-outcome">outcome</a>
-  - *Can the player gain, lose, or both?* <a href="vocabulary.html#motivator-sign-both">both</a>
-  - *What earns the outcome, as the task is presented to the player?* <a href="vocabulary.html#motivator-earned-by-choice">choice</a>
-  - *What is the outcome?* <a href="vocabulary.html#motivator-what-money">money</a>
-  - *Is the outcome real?* <a href="vocabulary.html#motivator-real-paid">paid</a>, <a href="vocabulary.html#motivator-real-hypothetical">hypothetical</a>
-- **Game phases:** none beyond the game's own structure
-- **Game facets:**
-  - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
-  - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-value-amounts">value amounts</a>, <a href="vocabulary.html#facet-stimulus-type-game-objects">game objects</a>
-  - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
-  - Trial structure: <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self paced trials</a>
-  - Feedback: <a href="vocabulary.html#facet-feedback-trial-feedback">trial feedback</a>
-  - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
-- **Settings:** <a href="vocabulary.html#setting-number-of-trials">number of trials</a>, <a href="vocabulary.html#setting-reward-magnitude">reward magnitude</a>, <a href="vocabulary.html#setting-reward-probability">reward probability</a>
-- **Material:** A virtual balloon that grows with each pump and may pop, with the money earned on the trial shown.
+- Does: Participants sequentially pump a virtual balloon for incremental monetary reward. Each pump risks the balloon popping and losing that trial's earnings. They can stop and bank at any time.
+- Game type: <a href="vocabulary.html#game-choose-for-payoff">Choose for a payoff</a>
+- Contingency cue: Depends on the variation
+- Contingency stability: <a href="vocabulary.html#rule-choose-for-payoff-contingency-stability-fixed">fixed</a>
+- Option set: <a href="vocabulary.html#rule-choose-for-payoff-option-set-one-option-with-stop">one option with stop</a>
+- Outcome knowledge: <a href="vocabulary.html#rule-choose-for-payoff-outcome-knowledge-experienced">experienced</a>
+- Tradeoff: <a href="vocabulary.html#rule-choose-for-payoff-tradeoff-amount-vs-risk">amount vs risk</a>
+- Incentive: <a href="vocabulary.html#motivator-incentive-outcome">outcome</a>
+- Sign: Depends on the variation
+- Earned by: <a href="vocabulary.html#motivator-earned-by-choice">choice</a>
+- What: <a href="vocabulary.html#motivator-what-money">money</a>
+- Real: <a href="vocabulary.html#motivator-real-paid">paid</a>, <a href="vocabulary.html#motivator-real-hypothetical">hypothetical</a>
+- Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
+- Stimulus type: <a href="vocabulary.html#facet-stimulus-type-value-amounts">value amounts</a>, <a href="vocabulary.html#facet-stimulus-type-game-objects">game objects</a>
+- Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
+- Trial structure: <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self paced trials</a>
+- Feedback: <a href="vocabulary.html#facet-feedback-trial-feedback">trial feedback</a>
+- Settings: <a href="vocabulary.html#setting-number-of-trials">number of trials</a>, <a href="vocabulary.html#setting-reward-magnitude">reward magnitude</a>, <a href="vocabulary.html#setting-reward-probability">reward probability</a>
+- Material: A virtual balloon that grows with each pump and may pop, with the money earned on the trial shown.
 
-## Inclusion test
+An experiment is an instance of the task when it has the base form, varies at least
+one of the variables and records at least one of the measures below.
 
-An experiment is an instance of this task when its procedure matches, it manipulates at
-least one of the listed variables, and it records at least one of the listed measures.
+- Varies:
+  - Explosion probability function (risk schedule)
+  - Reward per pump
+  - Number of trials
+  - Pump decision (committed in advance vs. during inflation)
+  - Outcome domain (loss vs. gain)
+- Measures:
+  - Adjusted average pumps on un-popped balloons (risk-taking index)
+  - Total earnings
+  - Pump-by-pump decision sequences
+  - Response rate across trial segments
 
-```{list-table}
-:widths: 15 85
-:header-rows: 0
+## Cognitive processes
 
-* - **Procedure**
-  - 1. Participants sequentially pump a virtual balloon for incremental monetary reward.
-    2. Each pump risks the balloon popping and losing that trial's earnings.
-    3. They can stop and bank at any time.
-* - **Manipulations**
-  - - Explosion probability function (risk schedule)
-    - Reward per pump
-    - Number of trials
-    - Pump decision (committed in advance vs. during inflation)
-    - Outcome domain (loss vs. gain)
-* - **Measurements**
-  - - Adjusted average pumps on un-popped balloons (risk-taking index)
-    - Total earnings
-    - Pump-by-pump decision sequences
-    - Response rate across trial segments
-```
+Every variation of the task is designed to engage:
 
-## Variants
+- [Risk processing](../processes/value_based_decision_making_under_risk_and_uncertainty.md#hed-risk-processing)
+- [Value-based decision making](../processes/value_based_decision_making_under_risk_and_uncertainty.md#hed-value-based-decision-making)
+- [Reward anticipation](../processes/reward_anticipation_and_motivation.md#hed-reward-anticipation)
+- [Approach motivation](../processes/reward_anticipation_and_motivation.md#hed-approach-motivation)
+- [Response inhibition](../processes/inhibitory_control_and_conflict_monitoring.md#hed-response-inhibition)
 
-Attested forms of the task that change the participant's job: a rule, the phases, a
-second game combined in, or a change the vocabulary cannot yet code (said in the note).
-Each states only what differs from the base form above and inherits the rest. The
-identifier is `hedvar_<task>__<variant>`.
+Each variation lists the further processes it engages.
+
+## Variations
+
+The forms of the task that studies use, each described in full.
 
 ```{list-table}
-:widths: 22 33 15 30
+:widths: 20 40 40
 :header-rows: 1
 
-* - Name
-  - What differs
-  - Processes added
-  - Note
-* - Variable Explosion Probability
-
-    `hedvar_balloon_analog_risk__variable_explosion_probability`
-  - contingency cue: <a href="vocabulary.html#rule-choose-for-payoff-contingency-cue-per-trial-cue">per trial cue</a>
-  - [Associative learning](../processes/associative_learning_and_reinforcement.md#hed-associative-learning)
-  - Balloon color signals which hidden pop schedule applies, so the participant learns within the session which colors are risky.
-* - BART with Loss Domain
-
-    `hedvar_balloon_analog_risk__bart_with_loss_domain`
-  - sign: <a href="vocabulary.html#motivator-sign-loss">loss</a>
-  - [Avoidance motivation](../processes/reward_anticipation_and_motivation.md#hed-avoidance-motivation)
+* - Variation
+  - Description
+  - Variation differences
+* - <span id="variation-balloon-analog-risk-task-original-form"></span>Balloon Analog Risk Task, original form
+  - Provisional record of the form the task record described before 2026-12-12; its name and description are still to be written.
+  - - Sign: <a href="vocabulary.html#motivator-sign-both">both</a>
+    - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
+* - <span id="variation-bart-with-loss-domain"></span>BART with Loss Domain
   - Each balloon starts full of money and every pump removes some while raising the chance of a larger loss, so the same pump-or-stop structure is framed as accepting loss rather than chasing gain.
-```
-
-## Versions
-
-Named ways of running the base form with the same job: another sense, material or
-device, or a named instrument. Each states only what differs from the base form and
-inherits the rest; a named instrument may differ in name only. A paper's task is
-compared with the base form or a variant, never with a version.
-
-```{list-table}
-:widths: 22 33 15 30
-:header-rows: 1
-
-* - Name
-  - What differs
-  - Processes added
-  - Note
-* - BART-Y (Youth Version)
-
-    `hedvar_balloon_analog_risk__bart_y_youth_version`
-  - population: <a href="vocabulary.html#facet-population-children">children</a>, <a href="vocabulary.html#facet-population-adolescents">adolescents</a>
-  - -
+  - - Sign: <a href="vocabulary.html#motivator-sign-loss">loss</a>
+    - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
+    - Also engages: [Avoidance motivation](../processes/reward_anticipation_and_motivation.md#hed-avoidance-motivation)
+* - <span id="variation-bart-y-youth-version"></span>BART-Y (Youth Version)
   - A named children's instrument with points toward a prize, a simpler display and a progress meter; the pump-or-collect decision is unchanged.
-* - Social Context BART
-
-    `hedvar_balloon_analog_risk__social_context_bart`
-  - social aspect: <a href="vocabulary.html#facet-social-aspect-being-observed">being observed</a>
-  - -
+  - - Sign: <a href="vocabulary.html#motivator-sign-both">both</a>
+    - Population: <a href="vocabulary.html#facet-population-children">children</a>, <a href="vocabulary.html#facet-population-adolescents">adolescents</a>
+* - <span id="variation-social-context-bart"></span>Social Context BART
   - The participant plays while observed, or sees how other people pumped, instead of playing alone.
+  - - Sign: <a href="vocabulary.html#motivator-sign-both">both</a>
+    - Social aspect: <a href="vocabulary.html#facet-social-aspect-being-observed">being observed</a>
+    - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
+* - <span id="variation-variable-explosion-probability"></span>Variable Explosion Probability
+  - Balloon color signals which hidden pop schedule applies, so the participant learns within the session which colors are risky.
+  - - Contingency cue: <a href="vocabulary.html#rule-choose-for-payoff-contingency-cue-per-trial-cue">per trial cue</a>
+    - Sign: <a href="vocabulary.html#motivator-sign-both">both</a>
+    - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
+    - Also engages: [Associative learning](../processes/associative_learning_and_reinforcement.md#hed-associative-learning)
 ```
 
 ## Cognitive processes
@@ -148,4 +121,10 @@ This task is designed to engage the following processes:
 ## External links
 
 - Cognitive Atlas: [balloon analogue risk task](https://www.cognitiveatlas.org/task/id/trm_4d559bcd67c18)
+
+### Datasets
+
+Datasets that may run the task, not yet checked:
+
+- Subthalamic local field potentials during the balloon analogue risk task (Pearson et al., 2017): Parkinson's disease DBS surgery (derivative: decimated LFP): [10.82901/nemar.nm000401](https://doi.org/10.82901/nemar.nm000401)
 

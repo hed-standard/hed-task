@@ -1,127 +1,114 @@
 (hedtsk_mnemonic_similarity)=
 # Mnemonic Similarity Task
 
-**HED task ID:** `hedtsk_mnemonic_similarity`
-
 **Family:** [Recall and recognition memory tests](families/recall_and_recognition.md)
 
 **Also known as:** MST, Mnemonic Discrimination Task, Pattern Separation Task, Mnemonic Similarity
 
-Incidental encoding of images followed by a test with old, new, and lure items; discrimination of lures from repetitions indexes pattern separation.
-
-## Description
-
 The Mnemonic Similarity Task measures hippocampal pattern separation - the ability to distinguish similar but not identical memory representations. During encoding, participants view a series of everyday object images. At test, they classify each image as "old" (previously seen), "similar" (a different exemplar of a studied object with slight visual changes), or "new" (novel). The critical measure is the ability to correctly identify "similar" lures as similar rather than incorrectly endorsing them as old. This discrimination (lure discrimination index) is thought to rely on dentate gyrus/CA3 pattern separation processes and is impaired in early-stage Alzheimer's disease and normal aging.
 
-## Game model
+## Base form
 
-The base form of the task, the one the inclusion test defines, as a game, in the terms
-of the [game vocabulary](vocabulary.md). [The task model](../task_model.md) explains the
-parts. A variant states only what it changes.
+What every variation of the task has. The terms of the game are defined in the
+[game vocabulary](vocabulary.md).
 
-- **Game type:** <a href="vocabulary.html#game-study-then-test">Study, then be tested</a> (`study_then_test`)
-- **Game rules:** the answers that differ from the defaults of the game type
-  - *What does the player do while studying?* <a href="vocabulary.html#rule-study-then-test-study-job-incidental-judgment">incidental judgment</a>
-- **Game motivators:**
-  - *Is there an incentive or motivating factor beyond being asked?* <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
-- **Game phases:** none beyond the game's own structure
-- **Game facets:**
-  - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
-  - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-pictures">pictures</a>
-  - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
-  - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
-  - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
-- **Settings:** <a href="vocabulary.html#setting-list-length">list length</a>, <a href="vocabulary.html#setting-stimulus-similarity">stimulus similarity</a>
-- **Material:** Pictures of everyday objects, and at test the same objects, new objects and similar lures that differ slightly.
+- Does: Participants study a set of images, then view old items, new items, and similar lures (items resembling studied items). They classify each as old, new, or similar.
+- Game type: <a href="vocabulary.html#game-study-then-test">Study, then be tested</a>
+- Cycles: <a href="vocabulary.html#rule-study-then-test-cycles-one">one</a>
+- Interval filler: <a href="vocabulary.html#rule-study-then-test-interval-filler-nothing">nothing</a>
+- Study and test: Depends on the variation
+- Retention interval: Depends on the variation
+- Studied material: Depends on the variation
+- Study instruction: <a href="vocabulary.html#rule-study-then-test-study-instruction-remember-all">remember all</a>
+- Study job: <a href="vocabulary.html#rule-study-then-test-study-job-incidental-judgment">incidental judgment</a>
+- Test form: <a href="vocabulary.html#rule-study-then-test-test-form-cued-recall">cued recall</a>
+- Incentive: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
+- Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
+- Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
+- Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
+- Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
+- Settings: <a href="vocabulary.html#setting-list-length">list length</a>, <a href="vocabulary.html#setting-stimulus-similarity">stimulus similarity</a>
+- Material: Pictures of everyday objects, and at test the same objects, new objects and similar lures that differ slightly.
 
-## Inclusion test
+An experiment is an instance of the task when it has the base form, varies at least
+one of the variables and records at least one of the measures below.
 
-An experiment is an instance of this task when its procedure matches, it manipulates at
-least one of the listed variables, and it records at least one of the listed measures.
+- Varies:
+  - Lure similarity (mnemonic similarity parameter)
+  - Encoding depth
+  - Retention interval
+  - Number of items
+  - Stimulus type (objects, scenes, faces)
+  - Study and test structure (continuous vs. separate phases)
+  - Judged attribute (item location vs. item identity)
+- Measures:
+  - Lure discrimination index (LDI: p('similar'|lure) - p('similar'|foil))
+  - Recognition d-prime
+  - Pattern separation score
+
+## Cognitive processes
+
+Every variation of the task is designed to engage:
+
+- [Pattern separation](../processes/long_term_memory.md#hed-pattern-separation)
+- [Pattern completion](../processes/long_term_memory.md#hed-pattern-completion)
+- [Recognition](../processes/long_term_memory.md#hed-recognition)
+- [Encoding](../processes/long_term_memory.md#hed-encoding)
+- [Episodic memory](../processes/long_term_memory.md#hed-episodic-memory)
+- [Familiarity](../processes/long_term_memory.md#hed-familiarity)
+
+Each variation lists the further processes it engages.
+
+## Variations
+
+The forms of the task that studies use, each described in full.
 
 ```{list-table}
-:widths: 15 85
-:header-rows: 0
-
-* - **Procedure**
-  - 1. Participants study a set of images, then view old items, new items, and similar lures (items resembling studied items).
-    2. They classify each as old, new, or similar.
-* - **Manipulations**
-  - - Lure similarity (mnemonic similarity parameter)
-    - Encoding depth
-    - Retention interval
-    - Number of items
-    - Stimulus type (objects, scenes, faces)
-    - Study and test structure (continuous vs. separate phases)
-    - Judged attribute (item location vs. item identity)
-* - **Measurements**
-  - - Lure discrimination index (LDI: p('similar'|lure) - p('similar'|foil))
-    - Recognition d-prime
-    - Pattern separation score
-```
-
-## Variants
-
-Attested forms of the task that change the participant's job: a rule, the phases, a
-second game combined in, or a change the vocabulary cannot yet code (said in the note).
-Each states only what differs from the base form above and inherits the rest. The
-identifier is `hedvar_<task>__<variant>`.
-
-```{list-table}
-:widths: 22 33 15 30
+:widths: 20 40 40
 :header-rows: 1
 
-* - Name
-  - What differs
-  - Processes added
-  - Note
-* - Continuous MST
-
-    `hedvar_mnemonic_similarity__continuous_mst`
-  - study and test: <a href="vocabulary.html#rule-study-then-test-study-and-test-merged">merged</a>; retention interval: <a href="vocabulary.html#rule-study-then-test-retention-interval-seconds">seconds</a>
-  - -
+* - Variation
+  - Description
+  - Variation differences
+* - <span id="variation-continuous-mst"></span>Continuous MST
   - Study and test are merged into one stream in which each picture is judged old, similar or new as it appears.
-* - Spatial MST
-
-    `hedvar_mnemonic_similarity__spatial_mst`
-  - studied material: <a href="vocabulary.html#rule-study-then-test-studied-material-items-with-context">items with context</a>
-  - [Spatial memory](../processes/spatial_cognition_and_navigation.md#hed-spatial-memory)
-  - Objects are studied at screen locations and the test asks whether the location is the same, slightly shifted or new, so what is studied and judged is the item-location pairing rather than the item.
-* - Short-Delay vs. Long-Delay MST
-
-    `hedvar_mnemonic_similarity__short_delay_vs_long_delay_mst`
-  - retention interval: <a href="vocabulary.html#rule-study-then-test-retention-interval-hours-or-days">hours or days</a>
-  - -
-  - The test is given immediately in one condition and after hours or a day in another.
-```
-
-## Versions
-
-Named ways of running the base form with the same job: another sense, material or
-device, or a named instrument. Each states only what differs from the base form and
-inherits the rest; a named instrument may differ in name only. A paper's task is
-compared with the base form or a variant, never with a version.
-
-```{list-table}
-:widths: 22 33 15 30
-:header-rows: 1
-
-* - Name
-  - What differs
-  - Processes added
-  - Note
-* - Scene MST
-
-    `hedvar_mnemonic_similarity__scene_mst`
-  - stimulus type: <a href="vocabulary.html#facet-stimulus-type-scenes">scenes</a>
-  - -
-  - Indoor and outdoor scenes replace single objects, with lures being slightly altered versions of studied scenes.
-* - MST for Faces
-
-    `hedvar_mnemonic_similarity__mst_for_faces`
-  - stimulus type: <a href="vocabulary.html#facet-stimulus-type-faces">faces</a>; social aspect: <a href="vocabulary.html#facet-social-aspect-social-stimuli">social stimuli</a>
-  - [Face perception](../processes/face_and_object_perception.md#hed-face-perception)
+  - - Study and test: <a href="vocabulary.html#rule-study-then-test-study-and-test-merged">merged</a>
+    - Retention interval: <a href="vocabulary.html#rule-study-then-test-retention-interval-seconds">seconds</a>
+    - Studied material: <a href="vocabulary.html#rule-study-then-test-studied-material-items">items</a>
+    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-pictures">pictures</a>
+* - <span id="variation-mnemonic-similarity-task-original-form"></span>Mnemonic Similarity Task, original form
+  - Provisional record of the form the task record described before 2026-12-12; its name and description are still to be written.
+  - - Study and test: <a href="vocabulary.html#rule-study-then-test-study-and-test-separate">separate</a>
+    - Retention interval: <a href="vocabulary.html#rule-study-then-test-retention-interval-minutes">minutes</a>
+    - Studied material: <a href="vocabulary.html#rule-study-then-test-studied-material-items">items</a>
+    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-pictures">pictures</a>
+* - <span id="variation-mst-for-faces"></span>MST for Faces
   - Faces replace objects, with lures being similar faces or the same face with one feature changed.
+  - - Study and test: <a href="vocabulary.html#rule-study-then-test-study-and-test-separate">separate</a>
+    - Retention interval: <a href="vocabulary.html#rule-study-then-test-retention-interval-minutes">minutes</a>
+    - Studied material: <a href="vocabulary.html#rule-study-then-test-studied-material-items">items</a>
+    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-faces">faces</a>
+    - Social aspect: <a href="vocabulary.html#facet-social-aspect-social-stimuli">social stimuli</a>
+    - Also engages: [Face perception](../processes/face_and_object_perception.md#hed-face-perception)
+* - <span id="variation-scene-mst"></span>Scene MST
+  - Indoor and outdoor scenes replace single objects, with lures being slightly altered versions of studied scenes.
+  - - Study and test: <a href="vocabulary.html#rule-study-then-test-study-and-test-separate">separate</a>
+    - Retention interval: <a href="vocabulary.html#rule-study-then-test-retention-interval-minutes">minutes</a>
+    - Studied material: <a href="vocabulary.html#rule-study-then-test-studied-material-items">items</a>
+    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-scenes">scenes</a>
+* - <span id="variation-short-delay-vs-long-delay-mst"></span>Short-Delay vs. Long-Delay MST
+  - The test is given immediately in one condition and after hours or a day in another.
+  - - Study and test: <a href="vocabulary.html#rule-study-then-test-study-and-test-separate">separate</a>
+    - Retention interval: <a href="vocabulary.html#rule-study-then-test-retention-interval-hours-or-days">hours or days</a>
+    - Studied material: <a href="vocabulary.html#rule-study-then-test-studied-material-items">items</a>
+    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-pictures">pictures</a>
+* - <span id="variation-spatial-mst"></span>Spatial MST
+  - Objects are studied at screen locations and the test asks whether the location is the same, slightly shifted or new, so what is studied and judged is the item-location pairing rather than the item.
+  - - Study and test: <a href="vocabulary.html#rule-study-then-test-study-and-test-separate">separate</a>
+    - Retention interval: <a href="vocabulary.html#rule-study-then-test-retention-interval-minutes">minutes</a>
+    - Studied material: <a href="vocabulary.html#rule-study-then-test-studied-material-items-with-context">items with context</a>
+    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-pictures">pictures</a>
+    - Also engages: [Spatial memory](../processes/spatial_cognition_and_navigation.md#hed-spatial-memory)
 ```
 
 ## Cognitive processes

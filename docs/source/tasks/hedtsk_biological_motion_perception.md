@@ -1,125 +1,105 @@
 (hedtsk_biological_motion_perception)=
 # Biological Motion Perception Task
 
-**HED task ID:** `hedtsk_biological_motion_perception`
-
 **Family:** [Perceptual judgment and psychophysics tasks](families/perceptual_judgment.md)
 
 **Also known as:** Point-Light Displays, Point-Light Walker Task, PLW
 
-Judgment of human action or identity from sparse point-light displays attached to major joints; indexes recognition of biological motion from kinematic cues alone.
-
-## Description
-
 Participants view point-light display stimuli, animations created by placing markers on the joints of a person performing actions and capturing only the light points. The resulting stimuli (12-15 dots representing joints) convey complex human actions (walking, running, dancing) from minimal motion cues. Participants may recognize actions, judge coherence (upright vs. inverted), or discriminate biological from scrambled motion. The task measures perception of complex human movement and activates the posterior superior temporal sulcus, a region specialized for biological motion processing.
 
-## Game model
+## Base form
 
-The base form of the task, the one the inclusion test defines, as a game, in the terms
-of the [game vocabulary](vocabulary.md). [The task model](../task_model.md) explains the
-parts. A variant states only what it changes.
+What every variation of the task has. The terms of the game are defined in the
+[game vocabulary](vocabulary.md).
 
-- **Game type:** <a href="vocabulary.html#game-respond-to-rule">Respond under a rule</a> (`respond_to_rule`)
-- **Game rules:** every rule takes the default of the game type
-- **Game motivators:**
-  - *Is there an incentive or motivating factor beyond being asked?* <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
-- **Game phases:** none beyond the game's own structure
-- **Game facets:**
-  - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
-  - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-points-of-light">points of light</a>
-  - Social aspect: <a href="vocabulary.html#facet-social-aspect-social-stimuli">social stimuli</a>
-  - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
-  - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
-  - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
-- **Settings:** <a href="vocabulary.html#setting-stimulus-intensity">stimulus intensity</a>, <a href="vocabulary.html#setting-viewpoint-angle">viewpoint angle</a>
-- **Material:** Point-light animations of 12-15 dots at the joints of a person walking, running or dancing, shown intact, scrambled or inverted.
+- Does: Participants view point-light displays (dots at major joints) and identify actions, discriminate facing direction, or detect biological motion embedded in noise dots.
+- Game type: <a href="vocabulary.html#game-respond-to-rule">Respond under a rule</a>
+- Competitor: Depends on the variation
+- Response demand: <a href="vocabulary.html#rule-respond-to-rule-response-demand-always-respond">always respond</a>
+- Rule asks: Depends on the variation
+- Rule source: <a href="vocabulary.html#rule-respond-to-rule-rule-source-instructed">instructed</a>
+- Rule stability: <a href="vocabulary.html#rule-respond-to-rule-rule-stability-fixed">fixed</a>
+- Stream: <a href="vocabulary.html#rule-respond-to-rule-stream-discrete-trials">discrete trials</a>
+- Target stimulus rate: <a href="vocabulary.html#rule-respond-to-rule-target-stimulus-rate-frequent">frequent</a>
+- Incentive: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
+- Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
+- Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
+- Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
+- Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
+- Settings: <a href="vocabulary.html#setting-stimulus-intensity">stimulus intensity</a>, <a href="vocabulary.html#setting-viewpoint-angle">viewpoint angle</a>
+- Material: Point-light animations of 12-15 dots at the joints of a person walking, running or dancing, shown intact, scrambled or inverted.
 
-## Inclusion test
+An experiment is an instance of the task when it has the base form, varies at least
+one of the variables and records at least one of the measures below.
 
-An experiment is an instance of this task when its procedure matches, it manipulates at
-least one of the listed variables, and it records at least one of the listed measures.
+- Varies:
+  - Display type (intact, scrambled, inverted, reversed playback)
+  - Noise dot density
+  - Action category
+  - Viewpoint angle
+  - Comparison motion (mechanical vs. biological point-light motion)
+- Measures:
+  - Accuracy and RT for action identification, direction discrimination, or detection
+  - Noise-dot threshold for biological motion detection
+
+## Cognitive processes
+
+Every variation of the task is designed to engage:
+
+- [Biological motion perception](../processes/face_and_object_perception.md#hed-biological-motion-perception)
+- [Motion perception](../processes/face_and_object_perception.md#hed-motion-perception)
+- [Social perception](../processes/social_cognition_and_strategic_social_choice.md#hed-social-perception)
+- [Visual perception](../processes/face_and_object_perception.md#hed-visual-perception)
+- [Pattern recognition](../processes/face_and_object_perception.md#hed-pattern-recognition)
+
+Each variation lists the further processes it engages.
+
+## Variations
+
+The forms of the task that studies use, each described in full.
 
 ```{list-table}
-:widths: 15 85
-:header-rows: 0
-
-* - **Procedure**
-  - Participants view point-light displays (dots at major joints) and identify actions, discriminate facing direction, or detect biological motion embedded in noise dots.
-* - **Manipulations**
-  - - Display type (intact, scrambled, inverted, reversed playback)
-    - Noise dot density
-    - Action category
-    - Viewpoint angle
-    - Comparison motion (mechanical vs. biological point-light motion)
-* - **Measurements**
-  - - Accuracy and RT for action identification, direction discrimination, or detection
-    - Noise-dot threshold for biological motion detection
-```
-
-## Variants
-
-Attested forms of the task that change the participant's job: a rule, the phases, a
-second game combined in, or a change the vocabulary cannot yet code (said in the note).
-Each states only what differs from the base form above and inherits the rest. The
-identifier is `hedvar_<task>__<variant>`.
-
-```{list-table}
-:widths: 22 33 15 30
+:widths: 20 40 40
 :header-rows: 1
 
-* - Name
-  - What differs
-  - Processes added
-  - Note
-* - Action Recognition
-
-    `hedvar_biological_motion_perception__action_recognition`
-  - rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-identify">identify</a>
-  - -
+* - Variation
+  - Description
+  - Variation differences
+* - <span id="variation-action-recognition"></span>Action Recognition
   - The figure performs one of several actions and the participant names or chooses which.
-* - Detection in Noise
-
-    `hedvar_biological_motion_perception__detection_in_noise`
-  - stimulus type: <a href="vocabulary.html#facet-stimulus-type-points-of-light">points of light</a>, <a href="vocabulary.html#facet-stimulus-type-random-dots">random dots</a>; rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-detect">detect</a>; competitor: <a href="vocabulary.html#rule-respond-to-rule-competitor-noise-or-mask">noise or mask</a>
-  - -
+  - - Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-identify">identify</a>
+    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-points-of-light">points of light</a>
+    - Social aspect: <a href="vocabulary.html#facet-social-aspect-social-stimuli">social stimuli</a>
+* - <span id="variation-biological-motion-perception-task-original-form"></span>Biological Motion Perception Task, original form
+  - Provisional record of the form the task record described before 2026-12-12; its name and description are still to be written.
+  - - Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-classify">classify</a>
+    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-points-of-light">points of light</a>
+    - Social aspect: <a href="vocabulary.html#facet-social-aspect-social-stimuli">social stimuli</a>
+* - <span id="variation-detection-in-noise"></span>Detection in Noise
   - The walker's dots are hidden among extra random dots and the participant reports whether or where a walker is present.
-```
-
-## Versions
-
-Named ways of running the base form with the same job: another sense, material or
-device, or a named instrument. Each states only what differs from the base form and
-inherits the rest; a named instrument may differ in name only. A paper's task is
-compared with the base form or a variant, never with a version.
-
-```{list-table}
-:widths: 22 33 15 30
-:header-rows: 1
-
-* - Name
-  - What differs
-  - Processes added
-  - Note
-* - Gender/Identity Discrimination
-
-    `hedvar_biological_motion_perception__gender_identity_discrimination`
+  - - Competitor: <a href="vocabulary.html#rule-respond-to-rule-competitor-noise-or-mask">noise or mask</a>
+    - Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-detect">detect</a>
+    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-points-of-light">points of light</a>, <a href="vocabulary.html#facet-stimulus-type-random-dots">random dots</a>
+    - Social aspect: <a href="vocabulary.html#facet-social-aspect-social-stimuli">social stimuli</a>
+* - <span id="variation-emotion-from-body-motion"></span>Emotion from Body Motion
+  - The figure moves in an emotional style and the participant names the emotion from the movement alone.
+  - - Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-classify">classify</a>
+    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-points-of-light">points of light</a>
+    - Emotional aspect: <a href="vocabulary.html#facet-emotional-aspect-emotional-stimuli">emotional stimuli</a>, <a href="vocabulary.html#facet-emotional-aspect-explicit-emotion-task">explicit emotion task</a>
+    - Social aspect: <a href="vocabulary.html#facet-social-aspect-social-stimuli">social stimuli</a>, <a href="vocabulary.html#facet-social-aspect-explicit-social-task">explicit social task</a>
+    - Also engages: [Emotion recognition](../processes/emotion_perception_and_regulation.md#hed-emotion-recognition)
+* - <span id="variation-gender-identity-discrimination"></span>Gender/Identity Discrimination
 
     Cognitive Atlas: [gender discrimination task](https://www.cognitiveatlas.org/task/id/trm_4f241c8d4a75c) (close match)
-  - social aspect: <a href="vocabulary.html#facet-social-aspect-social-stimuli">social stimuli</a>, <a href="vocabulary.html#facet-social-aspect-explicit-social-task">explicit social task</a>
-  - -
   - The participant judges from the motion alone either the walker's gender, as in the base form, or which known person it is.
-* - Emotion from Body Motion
-
-    `hedvar_biological_motion_perception__emotion_from_body_motion`
-  - emotional aspect: <a href="vocabulary.html#facet-emotional-aspect-emotional-stimuli">emotional stimuli</a>, <a href="vocabulary.html#facet-emotional-aspect-explicit-emotion-task">explicit emotion task</a>; social aspect: <a href="vocabulary.html#facet-social-aspect-social-stimuli">social stimuli</a>, <a href="vocabulary.html#facet-social-aspect-explicit-social-task">explicit social task</a>
-  - [Emotion recognition](../processes/emotion_perception_and_regulation.md#hed-emotion-recognition)
-  - The figure moves in an emotional style and the participant names the emotion from the movement alone.
-* - Partial/Occluded Displays
-
-    `hedvar_biological_motion_perception__partial_occluded_displays`
-  - named form
-  - -
+  - - Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-classify">classify</a>
+    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-points-of-light">points of light</a>
+    - Social aspect: <a href="vocabulary.html#facet-social-aspect-social-stimuli">social stimuli</a>, <a href="vocabulary.html#facet-social-aspect-explicit-social-task">explicit social task</a>
+* - <span id="variation-partial-occluded-displays"></span>Partial/Occluded Displays
   - Only some joint dots are shown, or parts of the figure pass behind an invisible occluder, and the participant judges the incomplete display.
+  - - Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-classify">classify</a>
+    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-points-of-light">points of light</a>
+    - Social aspect: <a href="vocabulary.html#facet-social-aspect-social-stimuli">social stimuli</a>
 ```
 
 ## Cognitive processes

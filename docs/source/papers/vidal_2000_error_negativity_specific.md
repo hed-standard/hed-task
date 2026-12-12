@@ -48,7 +48,7 @@ A French colour word (red, blue or green) printed in red, blue or green appears 
 
 ### Relation to the catalog
 
-**New variant of [Stroop Color-Word Task](../tasks/hedtsk_stroop_color_word.md).** A manual colour-word Stroop (hedvar_stroop_color_word__manual_button_press_stroop) in which one of the three ink colours means no response; no catalog variant adds a no-go colour. The authors call it a variant of a go/no-go task with Stroop-like stimuli, but hedtsk_go_no_go has frequent go and rare no-go items, whereas here no-go is one equiprobable third, and the word's irrelevant colour name is the Stroop competitor.
+**New variant of [Stroop Task](../tasks/hedtsk_stroop.md).** A manual colour-word Stroop (hedvar_stroop__manual_button_press_stroop) in which one of the three ink colours means no response; no catalog variant adds a no-go colour. The authors call it a variant of a go/no-go task with Stroop-like stimuli, but hedtsk_go_no_go has frequent go and rare no-go items, whereas here no-go is one equiprobable third, and the word's irrelevant colour name is the Stroop competitor.
 
 The model differs from the base form on 3 answers; they are marked in the table below.
 
@@ -157,7 +157,7 @@ A French word meaning right, left or all appears in white at the centre of the s
 
 ### Relation to the catalog
 
-**New task; compared with [Stroop Color-Word Task](../tasks/hedtsk_stroop_color_word.md).** A plain three-choice reaction time task with spatially compatible word-to-hand mapping, no competitor and a two-hand response; the catalog has no choice reaction time task. It is compared with the Stroop task because it replaces the Stroop-like task of Experiment I, but without an irrelevant dimension it is not a Stroop variant.
+**New task; compared with [Stroop Task](../tasks/hedtsk_stroop.md).** A plain three-choice reaction time task with spatially compatible word-to-hand mapping, no competitor and a two-hand response; the catalog has no choice reaction time task. It is compared with the Stroop task because it replaces the Stroop-like task of Experiment I, but without an irrelevant dimension it is not a Stroop variant.
 
 The model differs from the base form on 3 answers; they are marked in the table below.
 
@@ -344,11 +344,11 @@ Not stated: the timing of response trials (deadline, interval after the response
 
 What `python src/paper_models.py check` reports for this file. Notes do not make a model invalid.
 
-- Colour-word go/no-go choice reaction time task (Experiment I): 3 differences from the base form of hedtsk_stroop_color_word
+- Colour-word go/no-go choice reaction time task (Experiment I): 3 differences from the base form of hedtsk_stroop
 - Colour-word go/no-go choice reaction time task (Experiment I):   rule response_demand: 'withhold_on_some', catalog 'always_respond'
 - Colour-word go/no-go choice reaction time task (Experiment I):   facet task_io_device: ['computer_screen', 'keys_or_buttons'], catalog ['computer_screen', 'microphone']
 - Colour-word go/no-go choice reaction time task (Experiment I):   facet trial_structure: ['deadline_trials', 'fixed_time_trials', 'interleaved_trials'], catalog ['fixed_time_trials']
-- Three-choice word-meaning reaction time task (Experiment II, choice RT task): 3 differences from the base form of hedtsk_stroop_color_word
+- Three-choice word-meaning reaction time task (Experiment II, choice RT task): 3 differences from the base form of hedtsk_stroop
 - Three-choice word-meaning reaction time task (Experiment II, choice RT task):   rule competitor: 'none', catalog 'irrelevant_dimension'
 - Three-choice word-meaning reaction time task (Experiment II, choice RT task):   facet task_io_device: ['computer_screen', 'keys_or_buttons'], catalog ['computer_screen', 'microphone']
 - Three-choice word-meaning reaction time task (Experiment II, choice RT task):   facet trial_structure: ['deadline_trials', 'fixed_time_trials', 'interleaved_trials'], catalog ['fixed_time_trials']

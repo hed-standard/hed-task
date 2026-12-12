@@ -1,112 +1,80 @@
 (hedtsk_ravens_progressive_matrices)=
 # Raven's Progressive Matrices Task
 
-**HED task ID:** `hedtsk_ravens_progressive_matrices`
-
 **Family:** [Rule use, planning and reasoning tasks](families/executive_and_reasoning.md)
 
-**Also known as:** Raven's Progressive Matrices Test, Raven's Progressive Matrices, RPM, Raven's, Progressive Matrices
-
-Matrix completion items requiring induction of a rule from a 3x3 array of figures; items correct is a standard measure of non-verbal reasoning.
-
-## Description
+**Also known as:** Raven's Progressive Matrices Test, Raven's Progressive Matrices, RPM, Raven's, Progressive Matrices, Advanced Progressive Matrices, APM, WAIS Matrix Reasoning, Sandia Matrices
 
 Participants view a matrix pattern with a missing element and select the correct completion from a set of alternatives. The patterns involve systematic variations in features such as shape, size, color, orientation, and number, governed by rules that increase in complexity across test items. Solving each item requires extracting the governing rules and applying them to predict the missing element. Raven's Progressive Matrices is the most widely used culture-reduced measure of fluid intelligence (Gf) and abstract relational reasoning, and is among the most extensively studied psychometric instruments in all of psychology. It has been central to debates about the neural basis of general intelligence, g-loading, and the structure of reasoning.
 
-## Game model
+## Base form
 
-The base form of the task, the one the inclusion test defines, as a game, in the terms
-of the [game vocabulary](vocabulary.md). [The task model](../task_model.md) explains the
-parts. A variant states only what it changes.
+What every variation of the task has. The terms of the game are defined in the
+[game vocabulary](vocabulary.md).
 
-- **Game type:** <a href="vocabulary.html#game-solve-problem">Solve a puzzle</a> (`solve_problem`)
-- **Game rules:** none are defined for this game type
-- **Game motivators:**
-  - *Is there an incentive or motivating factor beyond being asked?* <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
-- **Game phases:** none beyond the game's own structure
-- **Game facets:**
-  - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
-  - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-abstract-patterns">abstract patterns</a>
-  - Task I/O device: <a href="vocabulary.html#facet-task-io-device-writing-device">writing device</a>
-  - Trial structure: <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self paced trials</a>, <a href="vocabulary.html#facet-trial-structure-deadline-trials">deadline trials</a>
-  - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
-- **Settings:** <a href="vocabulary.html#setting-number-of-alternatives">number of alternatives</a>, <a href="vocabulary.html#setting-number-of-rules">number of rules</a>
-- **Material:** 3x3 matrices of geometric patterns that vary in shape, size, color, orientation and number, with one cell missing and a set of candidate completions.
+- Does: Participants view a 3x3 matrix of geometric patterns with one cell missing and select the pattern that completes the matrix from a set of alternatives.
+- Game type: <a href="vocabulary.html#game-solve-problem">Solve a puzzle</a>
+- Incentive: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
+- Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
+- Stimulus type: <a href="vocabulary.html#facet-stimulus-type-abstract-patterns">abstract patterns</a>
+- Settings: <a href="vocabulary.html#setting-number-of-alternatives">number of alternatives</a>, <a href="vocabulary.html#setting-number-of-rules">number of rules</a>
+- Material: 3x3 matrices of geometric patterns that vary in shape, size, color, orientation and number, with one cell missing and a set of candidate completions.
 
-## Inclusion test
+An experiment is an instance of the task when it has the base form, varies at least
+one of the variables and records at least one of the measures below.
 
-An experiment is an instance of this task when its procedure matches, it manipulates at
-least one of the listed variables, and it records at least one of the listed measures.
+- Varies:
+  - Number of relational rules to integrate
+  - Rule types (distribution of values, quantitative progression, figure addition)
+  - Number of response options
+  - Administration format (computerized adaptive vs. fixed item order)
+  - Time limit (strict overall limit vs. untimed)
+- Measures:
+  - Number correct (raw score, often converted to IQ-scale)
+  - Accuracy by item difficulty
+  - Response time
 
-```{list-table}
-:widths: 15 85
-:header-rows: 0
+## Cognitive processes
 
-* - **Procedure**
-  - Participants view a 3x3 matrix of geometric patterns with one cell missing and select the pattern that completes the matrix from a set of alternatives.
-* - **Manipulations**
-  - - Number of relational rules to integrate
-    - Rule types (distribution of values, quantitative progression, figure addition)
-    - Number of response options
-    - Administration format (computerized adaptive vs. fixed item order)
-    - Time limit (strict overall limit vs. untimed)
-* - **Measurements**
-  - - Number correct (raw score, often converted to IQ-scale)
-    - Accuracy by item difficulty
-    - Response time
-```
+Every variation of the task is designed to engage:
 
-## Versions
+- [Inductive reasoning](../processes/reasoning_and_problem_solving.md#hed-inductive-reasoning)
+- [Analogical reasoning](../processes/reasoning_and_problem_solving.md#hed-analogical-reasoning)
+- [Pattern recognition](../processes/face_and_object_perception.md#hed-pattern-recognition)
+- [Visual perception](../processes/face_and_object_perception.md#hed-visual-perception)
+- [Working memory](../processes/short_term_and_working_memory.md#hed-working-memory)
 
-Named ways of running the base form with the same job: another sense, material or
-device, or a named instrument. Each states only what differs from the base form and
-inherits the rest; a named instrument may differ in name only. A paper's task is
-compared with the base form or a variant, never with a version.
+## Variations
+
+The forms of the task that studies use, each described in full.
 
 ```{list-table}
-:widths: 22 33 15 30
+:widths: 20 40 40
 :header-rows: 1
 
-* - Name
-  - What differs
-  - Processes added
-  - Note
-* - Advanced Progressive Matrices (APM)
-
-    `hedvar_ravens_progressive_matrices__advanced_progressive_matrices_apm`
-  - named form
-  - -
-  - A named 36-item instrument restricted to harder items for high-ability adults.
-* - Colored Progressive Matrices (CPM)
-
-    `hedvar_ravens_progressive_matrices__colored_progressive_matrices_cpm`
-  - population: <a href="vocabulary.html#facet-population-children">children</a>, <a href="vocabulary.html#facet-population-older-adults">older adults</a>, <a href="vocabulary.html#facet-population-patients">patients</a>
-  - -
+* - Variation
+  - Description
+  - Variation differences
+* - <span id="variation-colored-progressive-matrices-cpm"></span>Colored Progressive Matrices (CPM)
   - A named easier 36-item instrument with colored backgrounds for children, older adults and patients.
-* - Computerized Adaptive Version
-
-    `hedvar_ravens_progressive_matrices__computerized_adaptive_version`
-  - task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>; trial structure: <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self paced trials</a>, <a href="vocabulary.html#facet-trial-structure-adaptive-trials">adaptive trials</a>
-  - -
+  - - Task I/O device: <a href="vocabulary.html#facet-task-io-device-writing-device">writing device</a>
+    - Trial structure: <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self paced trials</a>, <a href="vocabulary.html#facet-trial-structure-deadline-trials">deadline trials</a>
+    - Population: <a href="vocabulary.html#facet-population-children">children</a>, <a href="vocabulary.html#facet-population-older-adults">older adults</a>, <a href="vocabulary.html#facet-population-patients">patients</a>
+* - <span id="variation-computerized-adaptive-version"></span>Computerized Adaptive Version
   - The items are given on a computer and the next item is picked from the answers so far, so fewer items are needed.
-* - Matrix Reasoning (WAIS subtest)
-
-    `hedvar_ravens_progressive_matrices__matrix_reasoning_wais_subtest`
-  - named form
-  - -
-  - The same kind of item given as a 26-item subtest of the Wechsler scales with its own norms.
-* - Sandia Matrices
-
-    `hedvar_ravens_progressive_matrices__sandia_matrices`
-  - named form
-  - -
-  - A named open item set generated by software so the rule count and type of each item are known.
-* - Shortened Versions (15-Item)
-
-    `hedvar_ravens_progressive_matrices__shortened_versions_15_item`
-  - named form
-  - -
+  - - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>
+    - Trial structure: <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self paced trials</a>, <a href="vocabulary.html#facet-trial-structure-adaptive-trials">adaptive trials</a>
+    - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
+* - <span id="variation-raven-s-progressive-matrices-task-original-form"></span>Raven's Progressive Matrices Task, original form
+  - Provisional record of the form the task record described before 2026-12-12; its name and description are still to be written.
+  - - Task I/O device: <a href="vocabulary.html#facet-task-io-device-writing-device">writing device</a>
+    - Trial structure: <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self paced trials</a>, <a href="vocabulary.html#facet-trial-structure-deadline-trials">deadline trials</a>
+    - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
+* - <span id="variation-shortened-versions-15-item"></span>Shortened Versions (15-Item)
   - A named 15-item selection used as a quick screen.
+  - - Task I/O device: <a href="vocabulary.html#facet-task-io-device-writing-device">writing device</a>
+    - Trial structure: <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self paced trials</a>, <a href="vocabulary.html#facet-trial-structure-deadline-trials">deadline trials</a>
+    - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
 ```
 
 ## Studies compared with this task
@@ -138,4 +106,10 @@ This task is designed to engage the following processes:
 ## External links
 
 - Cognitive Atlas: [Raven's Progressive Matrices Test](https://www.cognitiveatlas.org/task/id/tsk_SJ4Q7gOYfy25Y)
+
+### Datasets
+
+Datasets on [NEMAR](https://nemar.org) that run the task, from the task models of their papers:
+
+- A subset of large-scale EEG dataset (India + Tanzania): [10.82901/nemar.on007358](https://doi.org/10.82901/nemar.on007358)
 

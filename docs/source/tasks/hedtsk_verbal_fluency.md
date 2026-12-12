@@ -1,106 +1,93 @@
 (hedtsk_verbal_fluency)=
 # Verbal Fluency Task
 
-**HED task ID:** `hedtsk_verbal_fluency`
-
 **Family:** [Language comprehension and production tasks](families/language.md)
 
 **Also known as:** FAS Test, Controlled Oral Word Association Test, COWAT, Letter Fluency, Phonemic Fluency, Category Fluency, Semantic Fluency
 
-Generate as many words as possible within a time limit matching a phonemic (letter) or semantic (category) constraint; production count and clustering/switching patterns index executive-lexical retrieval.
-
-## Description
-
 Participants produce as many unique words as possible in a fixed interval (typically 60 seconds) that satisfy a constraint: a starting letter (phonemic/letter fluency, e.g., F, A, S) or a semantic category (e.g., animals, fruits). Phonemic fluency loads heavily on left frontal executive systems involved in strategic search and self-monitoring, while semantic fluency additionally engages temporal-lobe semantic stores. Beyond raw word count, temporal analyses of clustering (runs of semantically or phonemically similar words) and switching (transitions between clusters) dissociate automatic retrieval from effortful executive search. Verbal fluency is one of the most widely administered neuropsychological tasks, sensitive to frontal-lobe lesions, neurodegenerative disease (especially Alzheimer's vs. frontotemporal dementia), schizophrenia, and normal aging. Its brevity, minimal equipment needs, and robust normative data make it a cornerstone of clinical assessment batteries.
 
-## Game model
+## Base form
 
-The base form of the task, the one the inclusion test defines, as a game, in the terms
-of the [game vocabulary](vocabulary.md). [The task model](../task_model.md) explains the
-parts. A variant states only what it changes.
+What every variation of the task has. The terms of the game are defined in the
+[game vocabulary](vocabulary.md).
 
-- **Game type:** <a href="vocabulary.html#game-solve-problem">Solve a puzzle</a> (`solve_problem`)
-- **Game rules:** none are defined for this game type
-- **Game motivators:**
-  - *Is there an incentive or motivating factor beyond being asked?* <a href="vocabulary.html#motivator-incentive-instructed-emphasis">instructed emphasis</a>
-- **Game phases:** none beyond the game's own structure
-- **Game facets:**
-  - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>
-  - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-letters">letters</a>
-  - Task I/O device: <a href="vocabulary.html#facet-task-io-device-examiner">examiner</a>
-  - Trial structure: <a href="vocabulary.html#facet-trial-structure-continuous-recording">continuous recording</a>
-  - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
-- **Settings:** <a href="vocabulary.html#setting-block-duration">block duration</a>
-- **Material:** A starting letter (such as F, A or S) or a semantic category (such as animals) given by the examiner.
+- Does: Participant generates words aloud matching a letter or category constraint within a timed interval. An examiner records all responses.
+- Game type: <a href="vocabulary.html#game-solve-problem">Solve a puzzle</a>
+- Incentive: <a href="vocabulary.html#motivator-incentive-instructed-emphasis">instructed emphasis</a>
+- Trial structure: <a href="vocabulary.html#facet-trial-structure-continuous-recording">continuous recording</a>
+- Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
+- Settings: <a href="vocabulary.html#setting-block-duration">block duration</a>
+- Material: A starting letter (such as F, A or S) or a semantic category (such as animals) given by the examiner.
 
-## Inclusion test
+An experiment is an instance of the task when it has the base form, varies at least
+one of the variables and records at least one of the measures below.
 
-An experiment is an instance of this task when its procedure matches, it manipulates at
-least one of the listed variables, and it records at least one of the listed measures.
+- Varies:
+  - Constraint type (phonemic letter vs. semantic category)
+  - Letter difficulty (e.g., F vs. Q)
+  - Category breadth (animals vs. tools)
+  - Time interval (30 s, 60 s, 90 s)
+  - Switching vs. free-generation instructions
+  - Response type (drawing designs vs. saying words)
+- Measures:
+  - Total correct words
+  - Number of perseverations and rule violations
+  - Cluster size (mean words per semantic/phonemic cluster)
+  - Number of switches between clusters
+  - Temporal production curve (words per 15-s quartile)
 
-```{list-table}
-:widths: 15 85
-:header-rows: 0
+## Cognitive processes
 
-* - **Procedure**
-  - 1. Participant generates words aloud matching a letter or category constraint within a timed interval.
-    2. An examiner records all responses.
-* - **Manipulations**
-  - - Constraint type (phonemic letter vs. semantic category)
-    - Letter difficulty (e.g., F vs. Q)
-    - Category breadth (animals vs. tools)
-    - Time interval (30 s, 60 s, 90 s)
-    - Switching vs. free-generation instructions
-    - Response type (drawing designs vs. saying words)
-* - **Measurements**
-  - - Total correct words
-    - Number of perseverations and rule violations
-    - Cluster size (mean words per semantic/phonemic cluster)
-    - Number of switches between clusters
-    - Temporal production curve (words per 15-s quartile)
-```
+Every variation of the task is designed to engage:
 
-## Versions
+- [Verbal fluency](../processes/language_comprehension_and_production.md#hed-verbal-fluency)
+- [Lexical access](../processes/language_comprehension_and_production.md#hed-lexical-access)
+- [Semantic knowledge](../processes/language_comprehension_and_production.md#hed-semantic-knowledge)
+- [Self-monitoring](../processes/awareness_agency_and_metacognition.md#hed-self-monitoring)
 
-Named ways of running the base form with the same job: another sense, material or
-device, or a named instrument. Each states only what differs from the base form and
-inherits the rest; a named instrument may differ in name only. A paper's task is
-compared with the base form or a variant, never with a version.
+Each variation lists the further processes it engages.
+
+## Variations
+
+The forms of the task that studies use, each described in full.
 
 ```{list-table}
-:widths: 22 33 15 30
+:widths: 20 40 40
 :header-rows: 1
 
-* - Name
-  - What differs
-  - Processes added
-  - Note
-* - Semantic / Category Fluency
-
-    `hedvar_verbal_fluency__semantic_category_fluency`
+* - Variation
+  - Description
+  - Variation differences
+* - <span id="variation-action-verb-fluency"></span>Action / Verb Fluency
+  - The constraint is a grammatical class, verbs for things people can do, a third constraint type beside letter and category.
+  - - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>
+    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-words">words</a>
+    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-examiner">examiner</a>
+* - <span id="variation-design-fluency"></span>Design Fluency
+  - The participant draws as many different designs as possible on a grid of dots, joining dots with a fixed number of lines, instead of saying words.
+  - - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
+    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>
+    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-writing-device">writing device</a>
+    - Also engages: [Visual perception](../processes/face_and_object_perception.md#hed-visual-perception)
+* - <span id="variation-semantic-category-fluency"></span>Semantic / Category Fluency
 
     Cognitive Atlas: [category fluency test](https://www.cognitiveatlas.org/task/id/tsk_4a57abb949923), [semantic fluency task](https://www.cognitiveatlas.org/task/id/trm_4f241bd52b509) (close match)
-  - stimulus type: <a href="vocabulary.html#facet-stimulus-type-words">words</a>
-  - -
   - The constraint is a semantic category such as animals instead of a starting letter.
-* - Action / Verb Fluency
-
-    `hedvar_verbal_fluency__action_verb_fluency`
-  - stimulus type: <a href="vocabulary.html#facet-stimulus-type-words">words</a>
-  - -
-  - The constraint is a grammatical class, verbs for things people can do, a third constraint type beside letter and category.
-* - Switching Fluency
-
-    `hedvar_verbal_fluency__switching_fluency`
-  - stimulus type: <a href="vocabulary.html#facet-stimulus-type-words">words</a>
-  - [Set shifting](../processes/cognitive_flexibility_and_higher_order_executive_function.md#hed-set-shifting)
+  - - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>
+    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-words">words</a>
+    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-examiner">examiner</a>
+* - <span id="variation-switching-fluency"></span>Switching Fluency
   - The participant alternates between two categories word by word for one minute.
-* - Design Fluency
-
-    `hedvar_verbal_fluency__design_fluency`
-  - stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>; stimulus type: <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>; task I/O device: <a href="vocabulary.html#facet-task-io-device-writing-device">writing device</a>
-  - [Visual perception](../processes/face_and_object_perception.md#hed-visual-perception)
-  - The participant draws as many different designs as possible on a grid of dots, joining dots with a fixed number of lines, instead of saying words.
+  - - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>
+    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-words">words</a>
+    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-examiner">examiner</a>
+    - Also engages: [Set shifting](../processes/cognitive_flexibility_and_higher_order_executive_function.md#hed-set-shifting)
+* - <span id="variation-verbal-fluency-task-original-form"></span>Verbal Fluency Task, original form
+  - Provisional record of the form the task record described before 2026-12-12; its name and description are still to be written.
+  - - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>
+    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-letters">letters</a>
+    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-examiner">examiner</a>
 ```
 
 ## Cognitive processes

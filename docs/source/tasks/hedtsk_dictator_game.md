@@ -1,138 +1,110 @@
 (hedtsk_dictator_game)=
 # Dictator Game Task
 
-**HED task ID:** `hedtsk_dictator_game`
-
 **Family:** [Social cognition and social choice tasks](families/social_cognition_and_games.md)
 
 **Also known as:** Dictator Game, DG
 
-One-shot allocation task in which a proposer unilaterally divides an endowment between self and a passive receiver; indexes altruism and social preferences.
-
-## Description
-
 One player (dictator) unilaterally decides how much of an endowment to give to an anonymous recipient, who has no power to reject. Despite having complete power, many dictators give 20-30% of their endowment, reflecting intrinsic fairness concerns. fMRI shows generous allocations activate reward regions (ventral striatum, OFC) and empathy regions (anterior insula, ACC), suggesting altruistic choices engage similar neural systems as personal reward.
 
-## Game model
+## Base form
 
-The base form of the task, the one the inclusion test defines, as a game, in the terms
-of the [game vocabulary](vocabulary.md). [The task model](../task_model.md) explains the
-parts. A variant states only what it changes.
+What every variation of the task has. The terms of the game are defined in the
+[game vocabulary](vocabulary.md).
 
-- **Game type:** <a href="vocabulary.html#game-interact-with-agent">Play against another player</a> (`interact_with_agent`)
-- **Game rules:** every rule takes the default of the game type
-- **Game motivators:**
-  - *Is there an incentive or motivating factor beyond being asked?* <a href="vocabulary.html#motivator-incentive-outcome">outcome</a>
-  - *Can the player gain, lose, or both?* <a href="vocabulary.html#motivator-sign-gain">gain</a>
-  - *What earns the outcome, as the task is presented to the player?* <a href="vocabulary.html#motivator-earned-by-choice">choice</a>
-  - *What is the outcome?* <a href="vocabulary.html#motivator-what-money">money</a>
-  - *Is the outcome real?* <a href="vocabulary.html#motivator-real-paid">paid</a>, <a href="vocabulary.html#motivator-real-hypothetical">hypothetical</a>
-- **Game phases:** none beyond the game's own structure
-- **Game facets:**
-  - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
-  - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-value-amounts">value amounts</a>
-  - Social aspect: <a href="vocabulary.html#facet-social-aspect-social-interaction">social interaction</a>
-  - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
-  - Trial structure: <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self paced trials</a>
-  - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
-- **Settings:** <a href="vocabulary.html#setting-reward-magnitude">reward magnitude</a>
-- **Material:** An endowment of money, of which the participant gives any share to an anonymous recipient.
+- Does: Participants in the dictator role are endowed with a sum and decide how much (if any) to give to an anonymous recipient. The recipient has no choice but to accept.
+- Game type: <a href="vocabulary.html#game-interact-with-agent">Play against another player</a>
+- Exit option: Depends on the variation
+- Move order: Depends on the variation
+- Partner: Depends on the variation
+- Players acting: <a href="vocabulary.html#rule-interact-with-agent-players-acting-both">both</a>
+- Repetition: <a href="vocabulary.html#rule-interact-with-agent-repetition-one-shot">one shot</a>
+- Incentive: <a href="vocabulary.html#motivator-incentive-outcome">outcome</a>
+- Sign: <a href="vocabulary.html#motivator-sign-gain">gain</a>
+- Earned by: <a href="vocabulary.html#motivator-earned-by-choice">choice</a>
+- What: <a href="vocabulary.html#motivator-what-money">money</a>
+- Real: <a href="vocabulary.html#motivator-real-paid">paid</a>, <a href="vocabulary.html#motivator-real-hypothetical">hypothetical</a>
+- Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
+- Stimulus type: <a href="vocabulary.html#facet-stimulus-type-value-amounts">value amounts</a>
+- Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
+- Trial structure: <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self paced trials</a>
+- Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
+- Settings: <a href="vocabulary.html#setting-reward-magnitude">reward magnitude</a>
+- Material: An endowment of money, of which the participant gives any share to an anonymous recipient.
 
-## Inclusion test
+An experiment is an instance of the task when it has the base form, varies at least
+one of the variables and records at least one of the measures below.
 
-An experiment is an instance of this task when its procedure matches, it manipulates at
-least one of the listed variables, and it records at least one of the listed measures.
+- Varies:
+  - Endowment size
+  - Anonymity conditions
+  - Social distance
+  - Framing (give vs. take)
+  - Group identity
+  - Role structure (both players give and receive vs. one giver)
+  - Number of recipients (several vs. one)
+  - Exit option (opt out for a fixed payoff vs. none)
+- Measures:
+  - Amount allocated to recipient
+  - Proportion of fair (50-50) splits
+  - Distribution of allocations across participants
 
-```{list-table}
-:widths: 15 85
-:header-rows: 0
+## Cognitive processes
 
-* - **Procedure**
-  - 1. Participants in the dictator role are endowed with a sum and decide how much (if any) to give to an anonymous recipient.
-    2. The recipient has no choice but to accept.
-* - **Manipulations**
-  - - Endowment size
-    - Anonymity conditions
-    - Social distance
-    - Framing (give vs. take)
-    - Group identity
-    - Role structure (both players give and receive vs. one giver)
-    - Number of recipients (several vs. one)
-    - Exit option (opt out for a fixed payoff vs. none)
-* - **Measurements**
-  - - Amount allocated to recipient
-    - Proportion of fair (50-50) splits
-    - Distribution of allocations across participants
-```
+Every variation of the task is designed to engage:
 
-## Variants
+- [Social decision making](../processes/social_cognition_and_strategic_social_choice.md#hed-social-decision-making)
+- [Valuation](../processes/value_based_decision_making_under_risk_and_uncertainty.md#hed-valuation)
+- [Perspective taking](../processes/social_cognition_and_strategic_social_choice.md#hed-perspective-taking)
+- [Reciprocity](../processes/social_cognition_and_strategic_social_choice.md#hed-reciprocity)
 
-Attested forms of the task that change the participant's job: a rule, the phases, a
-second game combined in, or a change the vocabulary cannot yet code (said in the note).
-Each states only what differs from the base form above and inherits the rest. The
-identifier is `hedvar_<task>__<variant>`.
+## Variations
+
+The forms of the task that studies use, each described in full.
 
 ```{list-table}
-:widths: 22 33 15 30
+:widths: 20 40 40
 :header-rows: 1
 
-* - Name
-  - What differs
-  - Processes added
-  - Note
-* - Double Dictator
-
-    `hedvar_dictator_game__double_dictator`
-  - move order: <a href="vocabulary.html#rule-interact-with-agent-move-order-simultaneous">simultaneous</a>
-  - -
-  - Both players are endowed and each decides at the same time how much to give the other, so every participant is both giver and recipient.
-* - N-Person Dictator
-
-    `hedvar_dictator_game__n_person_dictator`
-  - partner: <a href="vocabulary.html#rule-interact-with-agent-partner-group">group</a>
-  - -
-  - The money is divided among several recipients rather than one, possibly in different amounts.
-* - Charitable Giving Dictator
-
-    `hedvar_dictator_game__charitable_giving_dictator`
-  - named form
-  - -
-  - The recipient is a named charity rather than an anonymous person, so the other party is an organization.
-* - Exit Option
-
-    `hedvar_dictator_game__exit_option`
-  - exit option: <a href="vocabulary.html#rule-interact-with-agent-exit-option-available">available</a>
-  - -
-  - Before allocating, the participant may decline to play and keep a slightly smaller sum, and the recipient never learns that a game existed.
-```
-
-## Versions
-
-Named ways of running the base form with the same job: another sense, material or
-device, or a named instrument. Each states only what differs from the base form and
-inherits the rest; a named instrument may differ in name only. A paper's task is
-compared with the base form or a variant, never with a version.
-
-```{list-table}
-:widths: 22 33 15 30
-:header-rows: 1
-
-* - Name
-  - What differs
-  - Processes added
-  - Note
-* - Earned vs. Windfall Endowment
-
-    `hedvar_dictator_game__earned_vs_windfall_endowment`
-  - named form
-  - -
-  - The participant either earns the endowment in a prior task or is simply handed it before making the same allocation.
-* - Audience/Observation Effects
-
-    `hedvar_dictator_game__audience_observation_effects`
-  - social aspect: <a href="vocabulary.html#facet-social-aspect-social-interaction">social interaction</a>, <a href="vocabulary.html#facet-social-aspect-being-observed">being observed</a>
-  - -
+* - Variation
+  - Description
+  - Variation differences
+* - <span id="variation-audience-observation-effects"></span>Audience/Observation Effects
   - The allocation is made where the experimenter or another person can see or will learn of it instead of under full anonymity.
+  - - Move order: <a href="vocabulary.html#rule-interact-with-agent-move-order-sequential">sequential</a>
+    - Partner: <a href="vocabulary.html#rule-interact-with-agent-partner-human">human</a>
+    - Social aspect: <a href="vocabulary.html#facet-social-aspect-social-interaction">social interaction</a>, <a href="vocabulary.html#facet-social-aspect-being-observed">being observed</a>
+* - <span id="variation-charitable-giving-dictator"></span>Charitable Giving Dictator
+  - The recipient is a named charity rather than an anonymous person, so the other party is an organization.
+  - - Move order: <a href="vocabulary.html#rule-interact-with-agent-move-order-sequential">sequential</a>
+    - Partner: <a href="vocabulary.html#rule-interact-with-agent-partner-human">human</a>
+    - Social aspect: <a href="vocabulary.html#facet-social-aspect-social-interaction">social interaction</a>
+* - <span id="variation-dictator-game-task-original-form"></span>Dictator Game Task, original form
+  - Provisional record of the form the task record described before 2026-12-12; its name and description are still to be written.
+  - - Move order: <a href="vocabulary.html#rule-interact-with-agent-move-order-sequential">sequential</a>
+    - Partner: <a href="vocabulary.html#rule-interact-with-agent-partner-human">human</a>
+    - Social aspect: <a href="vocabulary.html#facet-social-aspect-social-interaction">social interaction</a>
+* - <span id="variation-double-dictator"></span>Double Dictator
+  - Both players are endowed and each decides at the same time how much to give the other, so every participant is both giver and recipient.
+  - - Move order: <a href="vocabulary.html#rule-interact-with-agent-move-order-simultaneous">simultaneous</a>
+    - Partner: <a href="vocabulary.html#rule-interact-with-agent-partner-human">human</a>
+    - Social aspect: <a href="vocabulary.html#facet-social-aspect-social-interaction">social interaction</a>
+* - <span id="variation-earned-vs-windfall-endowment"></span>Earned vs. Windfall Endowment
+  - The participant either earns the endowment in a prior task or is simply handed it before making the same allocation.
+  - - Move order: <a href="vocabulary.html#rule-interact-with-agent-move-order-sequential">sequential</a>
+    - Partner: <a href="vocabulary.html#rule-interact-with-agent-partner-human">human</a>
+    - Social aspect: <a href="vocabulary.html#facet-social-aspect-social-interaction">social interaction</a>
+* - <span id="variation-exit-option"></span>Exit Option
+  - Before allocating, the participant may decline to play and keep a slightly smaller sum, and the recipient never learns that a game existed.
+  - - Exit option: <a href="vocabulary.html#rule-interact-with-agent-exit-option-available">available</a>
+    - Move order: <a href="vocabulary.html#rule-interact-with-agent-move-order-sequential">sequential</a>
+    - Partner: <a href="vocabulary.html#rule-interact-with-agent-partner-human">human</a>
+    - Social aspect: <a href="vocabulary.html#facet-social-aspect-social-interaction">social interaction</a>
+* - <span id="variation-n-person-dictator"></span>N-Person Dictator
+  - The money is divided among several recipients rather than one, possibly in different amounts.
+  - - Move order: <a href="vocabulary.html#rule-interact-with-agent-move-order-sequential">sequential</a>
+    - Partner: <a href="vocabulary.html#rule-interact-with-agent-partner-group">group</a>
+    - Social aspect: <a href="vocabulary.html#facet-social-aspect-social-interaction">social interaction</a>
 ```
 
 ## Cognitive processes

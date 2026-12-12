@@ -1,112 +1,98 @@
 (hedtsk_operation_span)=
 # Operation Span Task
 
-**HED task ID:** `hedtsk_operation_span`
-
 **Family:** [Short-term and working memory tasks](families/working_memory_span.md)
 
-**Also known as:** OSPAN, Complex Span, Operation Span
-
-Alternating arithmetic verification and word/letter memory items; complex-span score indexes working memory capacity under processing load.
-
-## Description
+**Also known as:** OSPAN, Complex Span, Operation Span, Shortened OSPAN
 
 The Operation Span Task is a complex span measure of working memory capacity. Participants alternate between a processing task (verifying simple math equations, e.g., "Is (2 x 3) + 1 = 8?") and a memory task (remembering letters or words presented after each equation). After a set of 3-7 equation-letter pairs, participants recall the letters in order. The OSPAN score reflects the ability to maintain memory representations while engaging in concurrent processing - a hallmark of working memory capacity (WMC). OSPAN scores are strong predictors of fluid intelligence, reading comprehension, and general executive function.
 
-## Game model
+## Base form
 
-The base form of the task, the one the inclusion test defines, as a game, in the terms
-of the [game vocabulary](vocabulary.md). [The task model](../task_model.md) explains the
-parts. A variant states only what it changes.
+What every variation of the task has. The terms of the game are defined in the
+[game vocabulary](vocabulary.md).
 
-- **Game type:** <a href="vocabulary.html#game-study-then-test">Study, then be tested</a> (`study_then_test`)
-- **Game rules:** the answers that differ from the defaults of the game type
-  - *What is studied?* <a href="vocabulary.html#rule-study-then-test-studied-material-sequence-order">sequence order</a>
-  - *How long is it held?* <a href="vocabulary.html#rule-study-then-test-retention-interval-seconds">seconds</a>
-  - *What fills the interval?* <a href="vocabulary.html#rule-study-then-test-interval-filler-distraction">distraction</a>
-  - *What form does the test take?* <a href="vocabulary.html#rule-study-then-test-test-form-serial-recall">serial recall</a>
-- **Game motivators:**
-  - *Is there an incentive or motivating factor beyond being asked?* <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
-- **Game phases:** none beyond the game's own structure
-- **Game facets:**
-  - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
-  - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-math-expressions">math expressions</a>, <a href="vocabulary.html#facet-stimulus-type-letters">letters</a>
-  - Task I/O device: <a href="vocabulary.html#facet-task-io-device-mouse">mouse</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
-  - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
-  - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
-- **Settings:** <a href="vocabulary.html#setting-set-size">set size</a>
-- **Material:** Simple math equations to verify (such as (2 x 3) + 1 = 8), each followed by a letter or word to remember.
-- **Combined with:** <a href="vocabulary.html#how-interleaved">interleaved</a>, <a href="vocabulary.html#game-respond-to-rule">respond to rule</a> (An equation is verified between each item to be remembered)
+- Does: Participants alternate between processing a distractor task (verifying math equations) and remembering items (letters or words). At the end of each set, they recall items in order.
+- Game type: <a href="vocabulary.html#game-study-then-test">Study, then be tested</a>
+- Cycles: <a href="vocabulary.html#rule-study-then-test-cycles-one">one</a>
+- Interval filler: <a href="vocabulary.html#rule-study-then-test-interval-filler-distraction">distraction</a>
+- Study and test: <a href="vocabulary.html#rule-study-then-test-study-and-test-separate">separate</a>
+- Retention interval: <a href="vocabulary.html#rule-study-then-test-retention-interval-seconds">seconds</a>
+- Studied material: <a href="vocabulary.html#rule-study-then-test-studied-material-sequence-order">sequence order</a>
+- Study instruction: <a href="vocabulary.html#rule-study-then-test-study-instruction-remember-all">remember all</a>
+- Study job: <a href="vocabulary.html#rule-study-then-test-study-job-view">view</a>
+- Test form: <a href="vocabulary.html#rule-study-then-test-test-form-serial-recall">serial recall</a>
+- Incentive: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
+- Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
+- Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
+- Settings: <a href="vocabulary.html#setting-set-size">set size</a>
+- Combined with: <a href="vocabulary.html#how-interleaved">interleaved</a>, <a href="vocabulary.html#game-respond-to-rule">respond to rule</a> (An equation is verified between each item to be remembered)
+- Material: Simple math equations to verify (such as (2 x 3) + 1 = 8), each followed by a letter or word to remember.
 
-## Inclusion test
+An experiment is an instance of the task when it has the base form, varies at least
+one of the variables and records at least one of the measures below.
 
-An experiment is an instance of this task when its procedure matches, it manipulates at
-least one of the listed variables, and it records at least one of the listed measures.
+- Varies:
+  - Set size (2-7)
+  - Processing task difficulty
+  - Type of memoranda
+  - Partial-credit vs. absolute scoring
+- Measures:
+  - Operation span score (items recalled in correct position)
+  - Processing accuracy (to verify engagement with distractor task)
 
-```{list-table}
-:widths: 15 85
-:header-rows: 0
+## Cognitive processes
 
-* - **Procedure**
-  - 1. Participants alternate between processing a distractor task (verifying math equations) and remembering items (letters or words).
-    2. At the end of each set, they recall items in order.
-* - **Manipulations**
-  - - Set size (2-7)
-    - Processing task difficulty
-    - Type of memoranda
-    - Partial-credit vs. absolute scoring
-* - **Measurements**
-  - - Operation span score (items recalled in correct position)
-    - Processing accuracy (to verify engagement with distractor task)
-```
+Every variation of the task is designed to engage:
 
-## Versions
+- [Working memory](../processes/short_term_and_working_memory.md#hed-working-memory)
+- [Active maintenance](../processes/short_term_and_working_memory.md#hed-active-maintenance)
+- [Verbal working memory](../processes/short_term_and_working_memory.md#hed-verbal-working-memory)
+- [Divided attention](../processes/selective_and_sustained_attention.md#hed-divided-attention)
+- [Interference control](../processes/inhibitory_control_and_conflict_monitoring.md#hed-interference-control)
 
-Named ways of running the base form with the same job: another sense, material or
-device, or a named instrument. Each states only what differs from the base form and
-inherits the rest; a named instrument may differ in name only. A paper's task is
-compared with the base form or a variant, never with a version.
+Each variation lists the further processes it engages.
+
+## Variations
+
+The forms of the task that studies use, each described in full.
 
 ```{list-table}
-:widths: 22 33 15 30
+:widths: 20 40 40
 :header-rows: 1
 
-* - Name
-  - What differs
-  - Processes added
-  - Note
-* - Reading Span (RSPAN)
-
-    `hedvar_operation_span__reading_span_rspan`
+* - Variation
+  - Description
+  - Variation differences
+* - <span id="variation-adaptive-ospan"></span>Adaptive OSPAN
+  - Set size rises after correct recall and falls after errors so that most trials fall near the participant's limit instead of running a fixed series.
+  - - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-math-expressions">math expressions</a>, <a href="vocabulary.html#facet-stimulus-type-letters">letters</a>
+    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-mouse">mouse</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
+    - Trial structure: <a href="vocabulary.html#facet-trial-structure-adaptive-trials">adaptive trials</a>
+* - <span id="variation-counting-span"></span>Counting Span
+  - The participant counts target shapes in each display and says the total, then recalls the totals in order, so the memoranda are the answers produced by the processing task rather than items presented separately.
+  - - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>, <a href="vocabulary.html#facet-stimulus-type-numbers">numbers</a>
+    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-microphone">microphone</a>
+    - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
+* - <span id="variation-operation-span-task-original-form"></span>Operation Span Task, original form
+  - Provisional record of the form the task record described before 2026-12-12; its name and description are still to be written.
+  - - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-math-expressions">math expressions</a>, <a href="vocabulary.html#facet-stimulus-type-letters">letters</a>
+    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-mouse">mouse</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
+    - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
+* - <span id="variation-reading-span-rspan"></span>Reading Span (RSPAN)
 
     Cognitive Atlas: [reading span task](https://www.cognitiveatlas.org/task/id/trm_4c40d168898db)
-  - stimulus type: <a href="vocabulary.html#facet-stimulus-type-letters">letters</a>, <a href="vocabulary.html#facet-stimulus-type-words">words</a>, <a href="vocabulary.html#facet-stimulus-type-text">text</a>
-  - [Sentence comprehension](../processes/language_comprehension_and_production.md#hed-sentence-comprehension)
   - The interleaved processing task is judging whether a sentence makes sense instead of verifying an equation, with a word or letter to remember after each sentence.
-* - Symmetry Span (SYMSPAN)
-
-    `hedvar_operation_span__symmetry_span_symspan`
-  - stimulus type: <a href="vocabulary.html#facet-stimulus-type-abstract-patterns">abstract patterns</a>, <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>
-  - [Spatial working memory](../processes/short_term_and_working_memory.md#hed-spatial-working-memory)
+  - - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-letters">letters</a>, <a href="vocabulary.html#facet-stimulus-type-words">words</a>, <a href="vocabulary.html#facet-stimulus-type-text">text</a>
+    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-mouse">mouse</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
+    - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
+    - Also engages: [Sentence comprehension](../processes/language_comprehension_and_production.md#hed-sentence-comprehension)
+* - <span id="variation-symmetry-span-symspan"></span>Symmetry Span (SYMSPAN)
   - The processing task is a symmetry judgment and the memoranda are grid positions recalled in order, a spatial version of the same structure.
-* - Counting Span
-
-    `hedvar_operation_span__counting_span`
-  - stimulus type: <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>, <a href="vocabulary.html#facet-stimulus-type-numbers">numbers</a>; task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-microphone">microphone</a>
-  - -
-  - The participant counts target shapes in each display and says the total, then recalls the totals in order, so the memoranda are the answers produced by the processing task rather than items presented separately.
-* - Shortened OSPAN
-
-    `hedvar_operation_span__shortened_ospan`
-  - named form
-  - -
-  - A named shorter protocol with fewer sets and smaller maximum set sizes that gives similar scores in about half the time.
-* - Adaptive OSPAN
-
-    `hedvar_operation_span__adaptive_ospan`
-  - trial structure: <a href="vocabulary.html#facet-trial-structure-adaptive-trials">adaptive trials</a>
-  - -
-  - Set size rises after correct recall and falls after errors so that most trials fall near the participant's limit instead of running a fixed series.
+  - - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-abstract-patterns">abstract patterns</a>, <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>
+    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-mouse">mouse</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
+    - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
+    - Also engages: [Spatial working memory](../processes/short_term_and_working_memory.md#hed-spatial-working-memory)
 ```
 
 ## Cognitive processes

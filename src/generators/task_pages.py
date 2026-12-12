@@ -7,13 +7,20 @@ Files written:
 - docs/tasks/tasks_by_family.md        the catalog grouped by task family, one section
                                  per family; its toctree nests the family pages
 - docs/tasks/families/<id>.md    one page per family, whose toctree nests its tasks
-- docs/tasks/tasks_alphabetically.md   every task in name order; its toctree lists every
-                                 task
+- docs/tasks/tasks_alphabetically.md   every task and every variant in name order, one
+                                 sentence each; its toctree lists every task
+- docs/tasks/by_base_task.md     every task under its game type: its base game
+                                 described, then its variants linked
 - docs/tasks/hedtsk_*.md         one page per task: a "Game model" block for the
                                  base form, the inclusion test, and the variants
+                                 grouped by the game they play
 
-The vocabulary page and the by-game-type and by-facet listings under docs/tasks/ are
-written by vocabulary_pages.py; the task index's toctree lists them.
+The games are computed by paper_models.py (`catalog_games`, `game_key`): a variant's
+game is the base form's with the variant's rules, phases and combined games put in. No
+kind is stored on a variant; whether it plays the base game is computed.
+
+The vocabulary page and the by-facet listing under docs/tasks/ are written by
+vocabulary_pages.py; the task index's toctree lists them.
 
 The document tree is Tasks > Tasks by family > family > task, and Tasks >
 Tasks alphabetically > task. Each task page sits in two toctrees, which Sphinx allows
@@ -31,7 +38,9 @@ written, so this module can assume every task has exactly one known family.
 from __future__ import annotations
 
 import html
+import re
 import sys
+from collections import Counter
 from pathlib import Path
 from urllib.parse import quote
 
@@ -50,11 +59,13 @@ from generators.utils import (
     secondary_memberships,
     split_references,
     table,
+    variation_anchor,
     vocab_anchor,
     vocab_label,
     vocab_link,
     write_page,
 )
+from paper_models import Vocabulary, catalog_games, game_key
 
 ATLAS_TASK_URL = "https://www.cognitiveatlas.org/task/id/"
 # A CogPO class is readable online only on the CogPO wiki, whose TLS certificate is
@@ -72,8 +83,10 @@ def generate(
     atlas_variant_map: dict[str, list[dict]] | None = None,
     game_defs: dict | None = None,
     studies: dict[str, list[str]] | None = None,
+    vocab: Vocabulary | None = None,
+    datasets: dict[str, list[dict]] | None = None,
 ) -> int:
-    """Write the task index, the family pages, the alphabetical list and the task pages.
+    """Write the task index, the family pages, the two listings and the task pages.
 
     Parameters:
         docs_dir: The docs/source/ root.
@@ -85,10 +98,15 @@ def generate(
             with a `cogpo_wiki_title` added for the link target.
         atlas_variant_map: Rows of data/mappings/atlas_task_to_hed.tsv matched exact or
             close at the variant level, keyed by hed_variant_id.
-        game_defs: data/task_game_defs.json, for the questions the "Game model" block
-            and the Variants table ask.
+        game_defs: data/task_game_defs.json, for the game type names and the questions
+            of the "Base form" section.
         studies: hedtsk_id -> list items naming the papers modeled as the task, from
             `paper_pages.study_lines`.
+        vocab: The paper-model vocabulary over the same catalog, from which the game of
+            every base form and variant is computed.
+        datasets: hedtsk_id -> the rows of data/mappings/nemar_task_to_hed.tsv that link a
+            NEMAR dataset to the task, each with its `title` and `dataset_doi` from
+            data/mappings/nemar_datasets.tsv.
 
     Returns the number of files written.
     """
@@ -105,6 +123,7 @@ def generate(
             also_by_family[member["family_id"]].append((task, member))
     n_review = sum(1 for t in tasks for m in t["families"] if m.get("confidence") == "review")
     task_names = {t["hedtsk_id"]: t["canonical_name"] for t in tasks}
+    games = _Games(vocab, game_defs or {}, task_names)
 
     count = 0
     count += _write_task_index(tasks_dir, families, tasks_by_family, also_by_family, n_review)
@@ -112,7 +131,8 @@ def generate(
     for fam in families:
         fid = fam["family_id"]
         count += _write_family_page(tasks_dir, fam, tasks_by_family[fid], also_by_family[fid], family_by_id, processes_by_id)
-    count += _write_alphabetical(tasks_dir, sorted_tasks, family_by_id, processes_by_id)
+    count += _write_alphabetical(tasks_dir, sorted_tasks)
+    count += _write_by_base_task(tasks_dir, sorted_tasks, game_defs or {}, games)
     for task in sorted_tasks:
         fam = family_by_id[family_of[task["hedtsk_id"]]]
         count += _write_task_page(
@@ -127,6 +147,8 @@ def generate(
             game_defs or {},
             task_names,
             (studies or {}).get(task["hedtsk_id"], []),
+            games,
+            (datasets or {}).get(task["hedtsk_id"], []),
         )
     return count
 
@@ -178,7 +200,7 @@ def _entry_details(
 
     "Engages N processes. N aliases, N variants, also filed under N other families."
     Each count opens a card listing the items: processes and families as links, aliases
-    as text, variants as links to the task page's Variants section.
+    as text, variants as links to their rows on the task page.
 
     Parameters:
         task: The task record.
@@ -205,12 +227,11 @@ def _entry_details(
         if aliases
         else "no aliases"
     )
-    variants = [v for v in task.get("variants", []) if v.get("kind") == "variant"]
-    var_items = [f'<a href="{link_prefix}{tid}.html#variants">{html.escape(v["name"])}</a>' for v in variants]
+    variants = task.get("variants", [])
+    var_items = [
+        f'<a href="{link_prefix}{tid}.html#{variation_anchor(v["name"])}">{html.escape(v["name"])}</a>' for v in variants
+    ]
     var_part = pop_card(count_phrase(len(variants), "variant"), var_items) if variants else "no variants"
-    versions = [v for v in task.get("variants", []) if v.get("kind") == "version"]
-    ver_items = [f'<a href="{link_prefix}{tid}.html#versions">{html.escape(v["name"])}</a>' for v in versions]
-    ver_part = pop_card(count_phrase(len(versions), "version"), ver_items) if versions else "no versions"
     also_items = [
         f'<a href="{link_prefix}families/{m["family_id"]}.html">{html.escape(family_by_id[m["family_id"]]["name"])}</a>'
         for m in secondary_memberships(task, "families")
@@ -220,7 +241,7 @@ def _entry_details(
     if with_family:
         fam = family_by_id[primary_family(task)]
         lead = f"Filed under [{fam['name']}]({link_prefix}families/{fam['family_id']}.md). "
-    sentence = f"{lead}Engages {engages}. {alias_part[0].upper()}{alias_part[1:]}, {var_part}, {ver_part}"
+    sentence = f"{lead}Engages {engages}. {alias_part[0].upper()}{alias_part[1:]}, {var_part}"
     if also_items:
         sentence += (
             f", also filed under {pop_card(count_phrase(len(also_items), 'other family', 'other families'), also_items)}"
@@ -292,9 +313,10 @@ def _write_task_index(
         REVIEW_NOTE.format(unit="family") + "\n",
         "Ways in:\n\n",
         "- [Tasks by family](tasks_by_family.md) lists every task under its family, with the\n  family's scope statement.\n",
-        "- [Tasks alphabetically](tasks_alphabetically.md) lists every task in name order, for when you\n"
-        "  know the name and not the family.\n",
-        "- [Tasks by game type](by_game_type.md) lists the tasks under the game their base form is.\n",
+        "- [Tasks and variants alphabetically](tasks_alphabetically.md) lists every task and every\n"
+        "  variant in name order, one sentence each, for when you know the name.\n",
+        "- [Tasks by base task](by_base_task.md) lists every task under its game type, describes the\n"
+        "  game its base form plays, and links its variants.\n",
         "- [Tasks by facet](by_facet.md) lists, for each facet value, the tasks and variants that carry it.\n",
         "- The [game vocabulary](vocabulary.md) defines every game type, rule, motivator, phase and facet\n"
         "  value used on the task pages, with the settings and the ways of combining games.\n\n",
@@ -315,8 +337,8 @@ def _write_task_index(
         _toctree(
             [
                 ("Tasks by family", "tasks_by_family"),
-                ("Tasks alphabetically", "tasks_alphabetically"),
-                ("Tasks by game type", "by_game_type"),
+                ("Tasks and variants alphabetically", "tasks_alphabetically"),
+                ("Tasks by base task", "by_base_task"),
                 ("Tasks by facet", "by_facet"),
                 ("Game vocabulary", "vocabulary"),
             ],
@@ -346,7 +368,7 @@ def _write_by_family(
         f"The {len(families)} task families, each with its scope statement and the tasks filed\n"
         "under it. Every task is in exactly one family. The family pages repeat these entries\n"
         "and add the assignments marked for review. The [alphabetical list](tasks_alphabetically.md)\n"
-        "has the same tasks in name order.\n\n",
+        "has the same tasks, and their variants, in name order.\n\n",
         # The right-hand contents menu is this page's navigation: the families are always
         # listed, and a family's tasks unfold while that family is the current section.
         # Furo's scroll-spy marks the current heading's entry and its ancestors with
@@ -439,31 +461,212 @@ def _write_family_page(
     return 1
 
 
-def _write_alphabetical(
-    tasks_dir: Path,
-    sorted_tasks: list[dict],
-    family_by_id: dict[str, dict],
-    processes_by_id: dict[str, dict],
-) -> int:
-    """Write docs/tasks/tasks_alphabetically.md: one short section per task, in name order.
+# Words that end in a period without ending a sentence.
+_ABBREVIATIONS = ("e.g.", "i.e.", "vs.", "et al.", "cf.", "approx.", "etc.", "Fig.", "No.", "St.")
 
-    Like the family listings, each task is a linked heading followed by its full short
-    definition, so the right-hand contents menu lists every task under the page title.
-    Here the detail line also names the family the task is filed under.
+
+def _first_sentence(text: str) -> str:
+    """Return the first sentence of `text`, or all of it when no sentence end is found.
+
+    A sentence ends at ".", "!" or "?" followed by a space and a capital letter, an
+    opening parenthesis or a quote, unless the period closes an abbreviation or an
+    initial ("J.").
+
+    Parameters:
+        text: A definition or a note.
     """
-    parts: list[str] = [
-        "# Tasks alphabetically\n\n",
-        f"All {len(sorted_tasks)} tasks in name order, each with the task family it is filed\n"
-        "under. [Tasks by family](tasks_by_family.md) presents the same tasks grouped by\n"
-        "family.\n\n",
-    ]
+    text = " ".join(text.split())
+    for match in re.finditer(r"[.!?](?=\s+[A-Z(\"'])", text):
+        head = text[: match.end()]
+        if head.endswith(_ABBREVIATIONS) or re.search(r"\b[A-Z]\.$", head):
+            continue
+        return head
+    return text
+
+
+def _write_alphabetical(tasks_dir: Path, sorted_tasks: list[dict]) -> int:
+    """Write docs/tasks/tasks_alphabetically.md: every task and every variant in name order.
+
+    One line each, under a heading per initial letter: the linked name, for a variant the
+    task it belongs to, and one sentence (the first of the task's short definition or of
+    the variant's note). A variant links to its row on its task's page. The page keeps the
+    toctree of the task pages, so that each task page sits under it as well as under its
+    family.
+    """
+    entries: list[tuple[str, str]] = []
     for task in sorted_tasks:
-        parts.append(f"## [{_short_name(task['canonical_name'])}]({task['hedtsk_id']}.md)\n\n")
-        details = _entry_details(task, "", processes_by_id, family_by_id, with_family=True)
-        parts.append(f"{task.get('short_definition', '').strip()} {details}\n\n")
+        tid, name = task["hedtsk_id"], task["canonical_name"]
+        entries.append((name, f"- [{name}]({tid}.md): {_first_sentence(task.get('short_definition', ''))}\n"))
+        for var in task.get("variants", []):
+            link = f'<a href="{tid}.html#{variation_anchor(var["name"])}">{html.escape(var["name"])}</a>'
+            entries.append(
+                (
+                    var["name"],
+                    f"- {link}, variant of [{name}]({tid}.md): {_first_sentence(var.get('note') or var.get('description', ''))}\n",
+                )
+            )
+    entries.sort(key=lambda e: (e[0].casefold(), e[1]))
+    n_variants = len(entries) - len(sorted_tasks)
+
+    parts: list[str] = [
+        "# Tasks and variants alphabetically\n\n",
+        f"All {len(sorted_tasks)} tasks and {n_variants} variants in name order, one sentence each. A\n"
+        "variant links to its row on its task's page. [Tasks by base task](by_base_task.md) lists\n"
+        "the same variants under their task, and [Tasks by family](tasks_by_family.md) groups the\n"
+        "tasks by family.\n\n",
+    ]
+    letter = ""
+    for name, line in entries:
+        initial = name[0].upper() if name[0].isalpha() else "0-9"
+        if initial != letter:
+            if letter:
+                parts.append("\n")  # a blank line closes the previous letter's list
+            parts.append(f"## {initial}\n\n")
+            letter = initial
+        parts.append(line)
+    parts.append("\n")
     parts.append(_toctree([(_short_name(t["canonical_name"]), t["hedtsk_id"]) for t in sorted_tasks], 1))
     write_page(tasks_dir / "tasks_alphabetically.md", "".join(parts))
     return 1
+
+
+def _write_by_base_task(tasks_dir: Path, sorted_tasks: list[dict], game_defs: dict, games: _Games) -> int:
+    """Write docs/tasks/by_base_task.md: every task under its game type, with its variants.
+
+    For each task: its base game's key, the tasks that play the same base game, a
+    description of the base game built from the vocabulary (the answer of each rule that
+    is not the default, the phases and the combined games), then its variants as links,
+    each that plays another game followed by how that game differs from the base game.
+
+    Parameters:
+        sorted_tasks: The tasks in name order.
+        game_defs: data/task_game_defs.json, for the game types in order.
+        games: The computed games of the catalog.
+    """
+    parts: list[str] = [
+        "# Tasks by base task\n\n",
+        "Every task under the game type of its base form. Each task's entry describes the game\n"
+        "its base form plays, in the terms of the [game vocabulary](vocabulary.md), and lists\n"
+        "its variants. A variant that plays another game says how that game differs from the\n"
+        "base game; the others play the base game and change only how it is delivered, what\n"
+        "motivates the player, or the processes named. [The task model](../task_model.md)\n"
+        "explains the parts.\n\n",
+    ]
+    for g in game_defs.get("game_types", []):
+        gt = g["game_type"]
+        members = [t for t in sorted_tasks if t["game_type"] == gt]
+        parts.append(f"## {g['name']}\n\n")
+        link = vocab_link(gt, vocab_anchor("game", gt))
+        parts.append(f"{g['what_the_player_does']} Game type {link}; {count_phrase(len(members), 'task')}.\n\n")
+        for task in members:
+            tid = task["hedtsk_id"]
+            parts.append(f"### [{_short_name(task['canonical_name'])}]({tid}.md)\n\n")
+            parts.append(games.base_description(task) + "\n\n")
+            for var in task.get("variants", []):
+                line = f'- <a href="{tid}.html#{variation_anchor(var["name"])}">{html.escape(var["name"])}</a>'
+                changes = games.changes(var["variant_id"], tid, linked=True)
+                if changes:
+                    line += f" - another game: {'; '.join(changes)}"
+                parts.append(line + "\n")
+            if task.get("variants"):
+                parts.append("\n")
+    write_page(tasks_dir / "by_base_task.md", "".join(parts).rstrip("\n") + "\n")
+    return 1
+
+
+class _Games:
+    """The computed games of the catalog's base forms and variants, and their wording.
+
+    Parameters:
+        vocab: The paper-model vocabulary over the catalog.
+        game_defs: data/task_game_defs.json, for the questions and value definitions.
+        task_names: Task id -> canonical name, for combined games that name a task.
+    """
+
+    def __init__(self, vocab: Vocabulary | None, game_defs: dict, task_names: dict[str, str]) -> None:
+        if vocab is None:
+            raise ValueError("task_pages.generate needs the paper-model vocabulary to compute the games")
+        self.games = catalog_games(vocab)
+        self.keys = {rid: game_key(vocab, game) for rid, game in self.games.items()}
+        self.task_names = task_names
+        self.questions = {
+            (g["game_type"], r["rule"]): r["question"] for g in game_defs.get("game_types", []) for r in g.get("rules", [])
+        }
+        self.definitions = {
+            (g["game_type"], r["rule"], v["value"]): v["definition"]
+            for g in game_defs.get("game_types", [])
+            for r in g.get("rules", [])
+            for v in r.get("values", [])
+        }
+        self.defaults = {gt: {rule: d for rule, (d, _) in rules.items()} for gt, rules in vocab.rules.items()}
+        self.base_ids = {rid for rid in self.games if rid.startswith("hedtsk_")}
+        # The order of the vocabulary files, in which a page lists rules, motivators and facets.
+        self.rule_order = {gt: {r: i for i, r in enumerate(rules)} for gt, rules in vocab.rules.items()}
+        self.motivator_order = {m: i for i, m in enumerate(vocab.motivators)}
+        self.facet_order = {f: i for i, f in enumerate(vocab.facets)}
+
+    def same_base_game(self, tid: str) -> list[str]:
+        """Return the other tasks whose base form plays the same game as `tid`'s."""
+        return sorted((o for o in self.base_ids if o != tid and self.keys[o] == self.keys[tid]), key=self.task_names.get)
+
+    def _combined_name(self, what: str, linked: bool) -> str:
+        if what.startswith("hedtsk_"):
+            name = self.task_names.get(what, what)
+            return f"[{name}]({what}.md)" if linked else name
+        return vocab_link(what, vocab_anchor("game", what)) if linked else vocab_label(what)
+
+    def changes(self, rid: str, tid: str, linked: bool) -> list[str]:
+        """Return how the game of record `rid` differs from the base game of task `tid`.
+
+        One phrase per rule answer, phase list and combined game that differs; empty when
+        the record plays the base game.
+
+        Parameters:
+            rid: A variant id (or the task id itself).
+            tid: The task.
+            linked: Whether to link the values to the vocabulary page.
+        """
+        game, base = self.games[rid], self.games[tid]
+        gt = game["game_type"]
+        out = []
+        for rule in sorted(game["rules"]):
+            value, was = game["rules"][rule], base["rules"].get(rule)
+            if value == was:
+                continue
+            shown = vocab_link(value, vocab_anchor("rule", gt, rule, value)) if linked else vocab_label(value)
+            out.append(f"{vocab_label(rule)}: {shown} (base: {vocab_label(was or '')})")
+        if game["phases"] != base["phases"]:
+            shown = ", ".join(vocab_link(p, vocab_anchor("phase", p)) if linked else vocab_label(p) for p in game["phases"])
+            out.append(f"phases: {shown}" if shown else "no phases")
+        ours, theirs = Counter(game["combined_with"]), Counter(base["combined_with"])
+        for (what, how), n in (ours - theirs).items():
+            out.extend([f"combined with {self._combined_name(what, linked)} ({vocab_label(how)})"] * n)
+        for (what, how), n in (theirs - ours).items():
+            out.extend([f"without {self._combined_name(what, linked)} ({vocab_label(how)})"] * n)
+        return out
+
+    def base_description(self, task: dict) -> str:
+        """Return the paragraph that describes a task's base game on by_base_task.md."""
+        tid, gt = task["hedtsk_id"], task["game_type"]
+        game = self.games[tid]
+        sentences = [f"Base game `{self.keys[tid]}`."]
+        same = self.same_base_game(tid)
+        if same:
+            sentences.append("Same base game as " + ", ".join(f"[{self.task_names[o]}]({o}.md)" for o in same) + ".")
+        stated = [r for r in sorted(game["rules"]) if game["rules"][r] != self.defaults.get(gt, {}).get(r)]
+        for rule in stated:
+            value = game["rules"][rule]
+            definition = self.definitions.get((gt, rule, value), vocab_label(value))
+            sentences.append(f"*{self.questions.get((gt, rule), vocab_label(rule))}* {definition}")
+        if not stated and self.defaults.get(gt):
+            sentences.append("Every rule takes the default of the game type.")
+        if game["phases"]:
+            sentences.append(
+                "Played in phases: " + ", ".join(vocab_link(p, vocab_anchor("phase", p)) for p in game["phases"]) + "."
+            )
+        for c in task.get("combined_with") or []:
+            sentences.append(f"Combined with: {_combined_line(c, self.task_names)}.")
+        return " ".join(sentences)
 
 
 # ---------------------------------------------------------------------------
@@ -481,21 +684,6 @@ def _references(parts: list[str], heading: str, refs: list[dict]) -> None:
     parts.append("\n")
 
 
-def _items_cell(items: list[str] | None, ordered: bool = False) -> str:
-    """Render an inclusion-test list inside a list-table cell.
-
-    One item is a line of text; several are a nested numbered list (procedure steps are
-    ordered) or bulleted list, indented so that MyST keeps them inside the cell.
-    """
-    items = [i for i in (items or []) if i]
-    if not items:
-        return ""
-    if len(items) == 1:
-        return items[0]
-    lines = [f"{n}. {item}" if ordered else f"- {item}" for n, item in enumerate(items, 1)]
-    return "\n    ".join(lines)
-
-
 class _Questions:
     """The questions of data/task_game_defs.json, looked up by key.
 
@@ -507,9 +695,11 @@ class _Questions:
         self.rules = {
             (g["game_type"], r["rule"]): r["question"] for g in game_defs.get("game_types", []) for r in g.get("rules", [])
         }
+        self.defaults = {
+            (g["game_type"], r["rule"]): r["default"] for g in game_defs.get("game_types", []) for r in g.get("rules", [])
+        }
         self.motivators = {m["key"]: m["question"] for m in game_defs.get("motivators", [])}
         self.game_names = {g["game_type"]: g["name"] for g in game_defs.get("game_types", [])}
-        self.games_with_rules = {g["game_type"] for g in game_defs.get("game_types", []) if g.get("rules")}
 
 
 def _values(values, anchor_of) -> str:
@@ -539,84 +729,273 @@ def _combined_line(c: dict, task_names: dict[str, str]) -> str:
     return f"{how}, {other}{note}"
 
 
-def _game_model(task: dict, questions: _Questions, task_names: dict[str, str]) -> str:
-    """Return the "Game model" block: the base form in the terms of the vocabulary.
+def _capital(text: str) -> str:
+    """Return `text` with its first letter in upper case."""
+    return text[:1].upper() + text[1:]
 
-    The five parts of the model come first and are always shown, in a fixed order: game
-    type, game rules (the ones the record states, question and answer), game motivators,
-    game phases, game facets (one line per facet). Settings, material and combined games
-    follow, each only when the record has it. `candidates` are a working register and
-    are never shown.
+
+# The parts of the game model a record may state, in the order a page shows them. Each
+# part is keyed (kind, name): a rule, a motivator question, a facet, or one of the
+# list-valued parts, whose name is "".
+_LIST_PARTS = ("settings", "phases", "combined_with")
+
+
+def _stated_parts(record: dict) -> dict[tuple[str, str], object]:
+    """Return the parts of the game model a record (base form or variation) states."""
+    parts: dict[tuple[str, str], object] = {}
+    for rule, value in (record.get("rules") or {}).items():
+        parts[("rule", rule)] = value
+    for question, answer in (record.get("motivators") or {}).items():
+        parts[("motivator", question)] = answer
+    for facet, values in (record.get("task_facets") or {}).items():
+        if values:
+            parts[("facet", facet)] = values
+    for kind in _LIST_PARTS:
+        if record.get(kind):
+            parts[(kind, "")] = record[kind]
+    return parts
+
+
+def _same(a: object, b: object) -> bool:
+    """Compare two stated answers; lists of names compare as sets."""
+    if isinstance(a, list) and isinstance(b, list) and all(isinstance(x, str) for x in a + b):
+        return set(a) == set(b)
+    return a == b
+
+
+def _part_line(part: tuple[str, str], value: object, gt: str, task_names: dict[str, str]) -> str:
+    """Return one stated part as "<label>: <linked values>"."""
+    kind, name = part
+    if kind == "rule":
+        return f"{_capital(vocab_label(name))}: {vocab_link(value, vocab_anchor('rule', gt, name, value))}"
+    if kind == "motivator":
+        return f"{_capital(vocab_label(name))}: {_values(value, lambda v: vocab_anchor('motivator', name, v))}"
+    if kind == "facet":
+        return f"{facet_label(name)}: {_values(value, lambda v: vocab_anchor('facet', name, v))}"
+    if kind == "settings":
+        return f"Settings: {_values(value, lambda v: vocab_anchor('setting', v))}"
+    if kind == "phases":
+        return f"Phases: {_values(value, lambda v: vocab_anchor('phase', v))}"
+    return "Combined with: " + "; ".join(_combined_line(c, task_names) for c in value)
+
+
+def _ordered(parts, games: _Games, gt: str) -> list[tuple[str, str]]:
+    """Return part keys in page order: rules, motivators, facets, then the list parts.
+
+    Within a kind, the order of the vocabulary files.
+    """
+    rank = {"rule": 0, "motivator": 1, "facet": 2, "settings": 3, "phases": 4, "combined_with": 5}
+    within = {
+        "rule": games.rule_order.get(gt, {}),
+        "motivator": games.motivator_order,
+        "facet": games.facet_order,
+    }
+    return sorted(parts, key=lambda p: (rank[p[0]], within.get(p[0], {}).get(p[1], 99), p[1]))
+
+
+def _effective_rules(record: dict, gt: str, games: _Games) -> dict[str, str]:
+    """Return a record's value of every rule of its game type: stated, or the default."""
+    rules = dict(games.defaults.get(gt, {}))
+    rules.update(record.get("rules") or {})
+    return rules
+
+
+def _task_section(task: dict, variations: list[dict], questions: _Questions, task_names: dict[str, str], games: _Games) -> str:
+    """Return "Base form": what every variation of the task has, as "Label: value" bullets.
+
+    The bullets have the form of the "Variation differences" column of the variations
+    table. A rule takes the base form's value, or else the value every variation has
+    (stated or by default); a rule the variations answer differently, and a motivator only
+    some of them state, reads "Depends on the variation". A rule whose value is "none"
+    says nothing and is left out. The inclusion test follows: the variables an instance
+    varies and the measures it records.
+
+    Parameters:
+        task: The task record, which holds the base form.
+        variations: Its variations.
+        questions: The game type names.
+        task_names: Task id -> canonical name, for combined games that name a task.
+        games: The computed games, for the rule defaults and the order of the vocabulary.
+    """
+    gt = task["game_type"]
+    inclusion = task.get("inclusion_test") or {}
+    base = _stated_parts(task)
+    depends = "Depends on the variation"
+    lines = []
+    if inclusion.get("procedure"):
+        lines.append(f"Does: {' '.join(inclusion['procedure'])}")
+    if inclusion.get("comparison"):
+        lines.append(f"Compares: {inclusion['comparison']}")
+    name = questions.game_names.get(gt, vocab_label(gt))
+    lines.append(f'Game type: <a href="vocabulary.html#{vocab_anchor("game", gt)}">{name}</a>')
+    rule_values = [_effective_rules(v, gt, games) for v in variations] or [_effective_rules(task, gt, games)]
+    rules = {r for values in rule_values for r in values}
+    for rule in sorted(rules, key=lambda r: (games.rule_order.get(gt, {}).get(r, 99), r)):
+        if ("rule", rule) in base:
+            lines.append(_part_line(("rule", rule), base[("rule", rule)], gt, task_names))
+            continue
+        values = {values.get(rule, "none") for values in rule_values}
+        if len(values) > 1:
+            lines.append(f"{_capital(vocab_label(rule))}: {depends}")
+        elif values != {"none"}:
+            lines.append(_part_line(("rule", rule), values.pop(), gt, task_names))
+    stated = [_stated_parts(v) for v in variations]
+    motivators = {p for s in stated for p in s if p[0] == "motivator"} | {p for p in base if p[0] == "motivator"}
+    for part in _ordered(motivators, games, gt):
+        if part in base:
+            lines.append(_part_line(part, base[part], gt, task_names))
+        else:
+            lines.append(f"{_capital(vocab_label(part[1]))}: {depends}")
+    for part in _ordered(base, games, gt):
+        if part[0] not in ("rule", "motivator"):
+            lines.append(_part_line(part, base[part], gt, task_names))
+    if task.get("material"):
+        lines.append(f"Material: {task['material']}")
+    parts = [
+        "## Base form\n\n",
+        "What every variation of the task has. The terms of the game are defined in the\n"
+        "[game vocabulary](vocabulary.md).\n\n",
+        "".join(f"- {line}\n" for line in lines),
+        "\n",
+    ]
+    if inclusion.get("manipulations") or inclusion.get("measurements"):
+        parts.append("An experiment is an instance of the task when it has the base form, varies at least\n")
+        parts.append("one of the variables and records at least one of the measures below.\n\n")
+        for label, key in (("Varies", "manipulations"), ("Measures", "measurements")):
+            if inclusion.get(key):
+                parts.append(f"- {label}:\n" + "".join(f"  - {_capital(item.rstrip('.'))}\n" for item in inclusion[key]))
+        parts.append("\n")
+    return "".join(parts)
+
+
+def _variations_section(
+    task: dict,
+    variations: list[dict],
+    processes_by_id: dict[str, dict],
+    atlas_variant_map: dict[str, list[dict]],
+    task_names: dict[str, str],
+    games: _Games,
+) -> str:
+    """Return "Variations": every attested form of the task, on an equal footing.
+
+    One sentence names what every variation has beyond the base form. The table then has
+    one row per variation, in name order: its name, its description, and as bullets its
+    comparison, its value of every part that differs between the variations, and the
+    processes it engages beyond the base form's. No identifier is shown; each row's anchor
+    is made from the variation's name.
 
     Parameters:
         task: The task record.
-        questions: The rule and motivator questions, and the game type names.
+        variations: Its variations.
+        processes_by_id: Process records keyed by process_id.
+        atlas_variant_map: Variant id -> the Atlas rows matched to it.
         task_names: Task id -> canonical name, for combined games that name a task.
+        games: The computed games, for the rule defaults and the order of the vocabulary.
     """
     gt = task["game_type"]
-    name = questions.game_names.get(gt, vocab_label(gt))
-    lines = [f'- **Game type:** <a href="vocabulary.html#{vocab_anchor("game", gt)}">{name}</a> (`{gt}`)']
-    rules = task.get("rules") or {}
-    if rules:
-        lines.append("- **Game rules:** the answers that differ from the defaults of the game type")
-        for rule, value in rules.items():
-            question = questions.rules.get((gt, rule), vocab_label(rule))
-            lines.append(f"  - *{question}* {_values(value, lambda v, r=rule: vocab_anchor('rule', gt, r, v))}")
-    elif gt in questions.games_with_rules:
-        lines.append("- **Game rules:** every rule takes the default of the game type")
+    base = _stated_parts(task)
+    stated = [_stated_parts(v) for v in variations]
+    keys = set().union(*stated) - set(base)
+    common = {p for p in keys if all(p in s and _same(s[p], stated[0][p]) for s in stated)}
+    differing = _ordered(keys - common, games, gt)
+
+    parts = ["## Variations\n\n", "The forms of the task that studies use, each described in full.\n\n"]
+    if common:
+        who = "Every variation listed here" if len(variations) > 1 else "The variation"
+        parts.append(f"{who} also has, beyond the base form:\n\n")
+        parts.extend(f"- {_part_line(p, stated[0][p], gt, task_names)}\n" for p in _ordered(common, games, gt))
+        parts.append("\n")
+
+    with_diffs = len(variations) > 1
+    if with_diffs:
+        parts.append("```{list-table}\n:widths: 20 40 40\n:header-rows: 1\n\n")
+        parts.append("* - Variation\n  - Description\n  - Variation differences\n")
     else:
-        lines.append("- **Game rules:** none are defined for this game type")
-    lines.append("- **Game motivators:**")
-    for key, answer in (task.get("motivators") or {}).items():
-        question = questions.motivators.get(key, vocab_label(key))
-        lines.append(f"  - *{question}* {_values(answer, lambda v, k=key: vocab_anchor('motivator', k, v))}")
-    if task.get("phases"):
-        lines.append(f"- **Game phases:** {_values(task['phases'], lambda v: vocab_anchor('phase', v))}")
+        parts.append("```{list-table}\n:widths: 25 75\n:header-rows: 1\n\n")
+        parts.append("* - Variation\n  - Description\n")
+    for v, s in sorted(zip(variations, stated, strict=True), key=lambda x: x[0]["name"].casefold()):
+        parts.append(f'* - <span id="{variation_anchor(v["name"])}"></span>{v["name"]}\n')
+        atlas_links = [
+            f"[{r['atlas_name']}]({ATLAS_TASK_URL}{r['atlas_id']})"
+            + (f" ({r['match_type']} match)" if r["match_type"] != "exact" else "")
+            for r in atlas_variant_map.get(v["variant_id"], [])
+        ]
+        if atlas_links:
+            parts.append(f"\n    Cognitive Atlas: {', '.join(atlas_links)}\n")
+        parts.append(f"  - {v.get('description') or v.get('note', '')}\n")
+        if not with_diffs:
+            continue
+        bullets = []
+        if v.get("comparison"):
+            bullets.append(f"Compares: {v['comparison']}")
+        for part in differing:
+            if part in s:
+                bullets.append(_part_line(part, s[part], gt, task_names))
+            elif part[0] == "rule":
+                # A rule the variation does not state takes its default; "none" says nothing.
+                default = games.defaults.get(gt, {}).get(part[1])
+                if default and default != "none":
+                    bullets.append(_part_line(part, default, gt, task_names))
+        added = []
+        for pid in v.get("hed_process_ids") or []:
+            proc = processes_by_id.get(pid)
+            added.append(process_link(pid, proc["process_name"], primary_category(proc), "tasks") if proc else f"`{pid}`")
+        if added:
+            bullets.append(f"Also engages: {', '.join(added)}")
+        parts.append("  - " + ("\n    ".join(f"- {b}" for b in bullets) if bullets else "-") + "\n")
+    parts.append("```\n\n")
+    return "".join(parts)
+
+
+# How a NEMAR link was made (data/mappings/nemar_task_to_hed.tsv `basis`): from the task
+# model of the dataset's own paper, or as a label of the same battery as such a dataset; or
+# a guess not yet checked against the dataset.
+_DATASET_FROM_MODEL = ("own_paper", "same_battery")
+_DATASET_GUESSED = ("same_kind", "first_pass")
+
+
+def _dataset_line(row: dict, variation_names: dict[str, str]) -> str:
+    """Return one dataset as a list item: its title, then its DOI linked to doi.org.
+
+    A dataset without a DOI shows its NEMAR number, linked to its NEMAR page.
+    """
+    title = row.get("title") or row["dataset_id"]
+    doi = row.get("dataset_doi") or ""
+    if doi:
+        line = f"- {title}: [{doi}](https://doi.org/{doi})"
     else:
-        lines.append("- **Game phases:** none beyond the game's own structure")
-    lines.append("- **Game facets:**")
-    for facet, values in (task.get("task_facets") or {}).items():
-        lines.append(f"  - {facet_label(facet)}: {_values(values, lambda v, f=facet: vocab_anchor('facet', f, v))}")
-    if task.get("settings"):
-        lines.append(f"- **Settings:** {_values(task['settings'], lambda v: vocab_anchor('setting', v))}")
-    if task.get("material"):
-        lines.append(f"- **Material:** {task['material']}")
-    for c in task.get("combined_with") or []:
-        lines.append(f"- **Combined with:** {_combined_line(c, task_names)}")
-    return (
-        "## Game model\n\n"
-        "The base form of the task, the one the inclusion test defines, as a game, in the terms\n"
-        "of the [game vocabulary](vocabulary.md). [The task model](../task_model.md) explains the\n"
-        "parts. A variant states only what it changes.\n\n" + "\n".join(lines) + "\n\n"
-    )
+        line = f"- {title}: [{row['dataset_id']}](https://nemar.org/dataexplorer/detail?dataset_id={row['dataset_id']})"
+    name = variation_names.get(row.get("hed_variant_id") or "")
+    if name:
+        line += f" (variation [{name}](#{variation_anchor(name)}))"
+    return line + "\n"
 
 
-def _what_differs(variant: dict, game_type: str, task_names: dict[str, str]) -> str:
-    """Return the "What differs" cell of a variant: one short phrase per key it states.
+def _datasets_part(rows: list[dict], variations: list[dict]) -> str:
+    """Return the "Datasets" part of the external links: the NEMAR datasets with the task.
 
-    Built from the variant's own `task_facets`, `rules`, `motivators`, `phases` and
-    `combined_with`; an empty facet list reads "<facet>: none" (the facet does not apply
-    to this form). A variant that states none of them is a named form.
+    Datasets whose link comes from a task model come first; links that are still guesses
+    follow under their own heading. Each list is in dataset order.
 
     Parameters:
-        variant: The variant record.
-        game_type: The task's game type, for the rule anchors.
-        task_names: Task id -> canonical name, for combined games that name a task.
+        rows: The task's rows of data/mappings/nemar_task_to_hed.tsv, with title and DOI.
+        variations: The task's variations, to name the one a dataset runs.
     """
-    phrases = []
-    for facet, values in (variant.get("task_facets") or {}).items():
-        label = facet_label(facet).lower().replace("i/o", "I/O")
-        shown = _values(values, lambda v, f=facet: vocab_anchor("facet", f, v)) if values else "none"
-        phrases.append(f"{label}: {shown}")
-    for rule, value in (variant.get("rules") or {}).items():
-        phrases.append(f"{vocab_label(rule)}: {_values(value, lambda v, r=rule: vocab_anchor('rule', game_type, r, v))}")
-    for key, answer in (variant.get("motivators") or {}).items():
-        phrases.append(f"{vocab_label(key)}: {_values(answer, lambda v, k=key: vocab_anchor('motivator', k, v))}")
-    if variant.get("phases"):
-        phrases.append(f"phases: {_values(variant['phases'], lambda v: vocab_anchor('phase', v))}")
-    for c in variant.get("combined_with") or []:
-        phrases.append(f"combined with: {_combined_line(c, task_names)}")
-    return "; ".join(phrases) if phrases else "named form"
+    names = {v["variant_id"]: v["name"] for v in variations}
+    modeled = sorted((r for r in rows if r.get("basis") in _DATASET_FROM_MODEL), key=lambda r: r["dataset_id"])
+    guessed = sorted((r for r in rows if r.get("basis") in _DATASET_GUESSED), key=lambda r: r["dataset_id"])
+    if not modeled and not guessed:
+        return ""
+    parts = ["### Datasets\n\n"]
+    if modeled:
+        parts.append("Datasets on [NEMAR](https://nemar.org) that run the task, from the task models of their papers:\n\n")
+        parts.extend(_dataset_line(r, names) for r in modeled)
+        parts.append("\n")
+    if guessed:
+        parts.append("Datasets that may run the task, not yet checked:\n\n")
+        parts.extend(_dataset_line(r, names) for r in guessed)
+        parts.append("\n")
+    return "".join(parts)
 
 
 def _write_task_page(
@@ -631,13 +1010,19 @@ def _write_task_page(
     game_defs: dict | None = None,
     task_names: dict[str, str] | None = None,
     studies: list[str] | None = None,
+    games: _Games | None = None,
+    datasets: list[dict] | None = None,
 ) -> int:
-    """Write an individual task page docs/tasks/{hedtsk_id}.md."""
+    """Write an individual task page docs/tasks/{hedtsk_id}.md.
+
+    The page describes the task in general terms ("Base form": what defines
+    it), then the processes, then its variations on an equal footing. No identifier is
+    shown; the MyST label at the top is for cross-references only.
+    """
     hedtsk_id = task["hedtsk_id"]
     canonical_name = task["canonical_name"]
     aliases = task.get("aliases", [])
-    inclusion = task.get("inclusion_test", {})
-    variants = task.get("variants", [])
+    variations = task.get("variants", [])
     hed_process_ids = task.get("hed_process_ids", [])
     questions = _Questions(game_defs or {})
 
@@ -652,7 +1037,6 @@ def _write_task_page(
     parts: list[str] = []
     parts.append(f"({hedtsk_id})=\n")
     parts.append(f"# {canonical_name}\n\n")
-    parts.append(f"**HED task ID:** `{hedtsk_id}`\n\n")
     family_line = f"**Family:** [{fam['name']}](families/{fam['family_id']}.md)"
     also = [family_by_id[m["family_id"]] for m in secondary_memberships(task, "families")]
     if also:
@@ -660,69 +1044,30 @@ def _write_task_page(
     parts.append(family_line + "\n\n")
     if aliases:
         parts.append(f"**Also known as:** {', '.join(aliases)}\n\n")
-    parts.append(f"{task.get('short_definition', '')}\n\n")
-
-    parts.append("## Description\n\n")
     parts.append(f"{task.get('description', '')}\n\n")
 
-    parts.append(_game_model(task, questions, task_names or {}))
+    parts.append(_task_section(task, variations, questions, task_names or {}, games))
 
-    parts.append("## Inclusion test\n\n")
-    parts.append(
-        "An experiment is an instance of this task when its procedure matches, it manipulates at\n"
-        "least one of the listed variables, and it records at least one of the listed measures.\n\n"
-    )
-    parts.append("```{list-table}\n:widths: 15 85\n:header-rows: 0\n\n")
-    parts.append(f"* - **Procedure**\n  - {_items_cell(inclusion.get('procedure'), ordered=True)}\n")
-    parts.append(f"* - **Manipulations**\n  - {_items_cell(inclusion.get('manipulations'))}\n")
-    parts.append(f"* - **Measurements**\n  - {_items_cell(inclusion.get('measurements'))}\n")
-    parts.append("```\n\n")
+    if hed_process_ids:
+        parts.append("## Cognitive processes\n\n")
+        lead = "Every variation of the task is designed to engage:" if variations else "The task is designed to engage:"
+        parts.append(f"{lead}\n\n")
+        for pid in hed_process_ids:
+            proc = processes_by_id.get(pid)
+            if proc is None:
+                print(
+                    f"WARNING: process '{pid}' referenced by task '{hedtsk_id}' not found in process_details.json",
+                    file=sys.stderr,
+                )
+                parts.append(f"- `{pid}`\n")
+            else:
+                parts.append(f"- {process_link(pid, proc['process_name'], primary_category(proc), 'tasks')}\n")
+        parts.append("\n")
+        if any(v.get("hed_process_ids") for v in variations):
+            parts.append("Each variation lists the further processes it engages.\n\n")
 
-    sections = (
-        (
-            "Variants",
-            "variant",
-            "Attested forms of the task that change the participant's job: a rule, the phases, a\n"
-            "second game combined in, or a change the vocabulary cannot yet code (said in the note).\n"
-            "Each states only what differs from the base form above and inherits the rest. The\n"
-            "identifier is `hedvar_<task>__<variant>`.\n\n",
-        ),
-        (
-            "Versions",
-            "version",
-            "Named ways of running the base form with the same job: another sense, material or\n"
-            "device, or a named instrument. Each states only what differs from the base form and\n"
-            "inherits the rest; a named instrument may differ in name only. A paper's task is\n"
-            "compared with the base form or a variant, never with a version.\n\n",
-        ),
-    )
-    for heading, kind, intro in sections:
-        records = [v for v in variants if v.get("kind") == kind]
-        if not records:
-            continue
-        parts.append(f"## {heading}\n\n")
-        parts.append(intro)
-        parts.append("```{list-table}\n:widths: 22 33 15 30\n:header-rows: 1\n\n")
-        parts.append("* - Name\n  - What differs\n  - Processes added\n  - Note\n")
-        for var in records:
-            var_id = var["variant_id"]
-            # The id and any Atlas entries are further paragraphs in the name's cell.
-            parts.append(f"* - {var['name']}\n\n    `{var_id}`\n")
-            atlas_links = [
-                f"[{r['atlas_name']}]({ATLAS_TASK_URL}{r['atlas_id']})"
-                + (f" ({r['match_type']} match)" if r["match_type"] != "exact" else "")
-                for r in (atlas_variant_map or {}).get(var_id, [])
-            ]
-            if atlas_links:
-                parts.append(f"\n    Cognitive Atlas: {', '.join(atlas_links)}\n")
-            parts.append(f"  - {_what_differs(var, task['game_type'], task_names or {})}\n")
-            added = []
-            for pid in var.get("hed_process_ids") or []:
-                proc = processes_by_id.get(pid)
-                added.append(process_link(pid, proc["process_name"], primary_category(proc), "tasks") if proc else f"`{pid}`")
-            parts.append(f"  - {', '.join(added) if added else '-'}\n")
-            parts.append(f"  - {var.get('note', '')}\n")
-        parts.append("```\n\n")
+    if variations:
+        parts.append(_variations_section(task, variations, processes_by_id, atlas_variant_map or {}, task_names or {}, games))
 
     if studies:
         parts.append("## Studies compared with this task\n\n")
@@ -762,13 +1107,15 @@ def _write_task_page(
         qualifier = f" ({cogpo_match} match)" if cogpo_match != "exact" else ""
         cogpo_line = f"- CogPO: {target}{qualifier}\n\n"
 
-    if atlas_id or cogpo_line:
+    dataset_part = _datasets_part(datasets or [], variations)
+    if atlas_id or cogpo_line or dataset_part:
         parts.append("## External links\n\n")
     if atlas_id:
         label = atlas_name or "Cognitive Atlas entry"
         qualifier = f" ({atlas_match} match)" if atlas_match and atlas_match != "exact" else ""
         parts.append(f"- Cognitive Atlas: [{label}]({ATLAS_TASK_URL}{atlas_id}){qualifier}\n\n")
     parts.append(cogpo_line)
+    parts.append(dataset_part)
 
     write_page(tasks_dir / f"{hedtsk_id}.md", "".join(parts))
     return 1

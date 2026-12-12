@@ -1,114 +1,86 @@
 (hedtsk_dot_probe)=
 # Dot-Probe Task
 
-**HED task ID:** `hedtsk_dot_probe`
-
 **Family:** [Attentional cueing and orienting tasks](families/attentional_cueing.md)
 
 **Also known as:** Visual Probe Task, Attentional Probe
 
-A pair of cues (often threat/neutral) is followed by a probe at one cue location; RT difference by cue type indexes attentional bias.
-
-## Description
-
 The Dot-Probe Task measures attentional bias toward or away from emotionally salient stimuli. On each trial, a pair of stimuli (e.g., one threatening face and one neutral face) appears briefly (typically 500 ms), followed by a probe (dot or arrow) at the location of one stimulus. Participants respond to the probe (detect or classify it). Attentional bias is inferred from faster responses to probes replacing the emotional stimulus (vigilance toward threat) versus slower responses (avoidance). The task is a cornerstone of research on anxiety-related attentional biases and has been central to Attentional Bias Modification (ABM) treatments.
 
-## Game model
+## Base form
 
-The base form of the task, the one the inclusion test defines, as a game, in the terms
-of the [game vocabulary](vocabulary.md). [The task model](../task_model.md) explains the
-parts. A variant states only what it changes.
+What every variation of the task has. The terms of the game are defined in the
+[game vocabulary](vocabulary.md).
 
-- **Game type:** <a href="vocabulary.html#game-respond-to-rule">Respond under a rule</a> (`respond_to_rule`)
-- **Game rules:** the answers that differ from the defaults of the game type
-  - *What does the rule ask about each stimulus?* <a href="vocabulary.html#rule-respond-to-rule-rule-asks-localize">localize</a>
-  - *Does a cue come before the target?* <a href="vocabulary.html#rule-respond-to-rule-cue-location-cue">location cue</a>
-- **Game motivators:**
-  - *Is there an incentive or motivating factor beyond being asked?* <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
-- **Game phases:** none beyond the game's own structure
-- **Game facets:**
-  - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
-  - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-symbols">symbols</a>, <a href="vocabulary.html#facet-stimulus-type-faces">faces</a>
-  - Emotional aspect: <a href="vocabulary.html#facet-emotional-aspect-emotional-stimuli">emotional stimuli</a>
-  - Social aspect: <a href="vocabulary.html#facet-social-aspect-social-stimuli">social stimuli</a>
-  - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
-  - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
-  - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
-- **Material:** Pairs of stimuli, typically a threatening and a neutral face (threat, positive or neutral), followed by a dot or arrow probe at the location of one of them.
-- **Combined with:** <a href="vocabulary.html#how-throughout">throughout</a>, [Fixate Task](hedtsk_fixate.md) (Gaze is held on the fixation target while the main game is played)
+- Does: Two stimuli (e.g., a threatening face and a neutral face) appear briefly on screen. One is replaced by a probe (dot or letter) that participants locate or classify.
+- Game type: <a href="vocabulary.html#game-respond-to-rule">Respond under a rule</a>
+- Cue: <a href="vocabulary.html#rule-respond-to-rule-cue-location-cue">location cue</a>
+- Response demand: <a href="vocabulary.html#rule-respond-to-rule-response-demand-always-respond">always respond</a>
+- Rule asks: Depends on the variation
+- Rule source: <a href="vocabulary.html#rule-respond-to-rule-rule-source-instructed">instructed</a>
+- Rule stability: <a href="vocabulary.html#rule-respond-to-rule-rule-stability-fixed">fixed</a>
+- Stream: <a href="vocabulary.html#rule-respond-to-rule-stream-discrete-trials">discrete trials</a>
+- Target stimulus rate: <a href="vocabulary.html#rule-respond-to-rule-target-stimulus-rate-frequent">frequent</a>
+- Incentive: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
+- Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
+- Emotional aspect: <a href="vocabulary.html#facet-emotional-aspect-emotional-stimuli">emotional stimuli</a>
+- Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
+- Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
+- Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
+- Combined with: <a href="vocabulary.html#how-throughout">throughout</a>, [Fixate Task](hedtsk_fixate.md) (Gaze is held on the fixation target while the main game is played)
+- Material: Pairs of stimuli, typically a threatening and a neutral face (threat, positive or neutral), followed by a dot or arrow probe at the location of one of them.
 
-## Inclusion test
+An experiment is an instance of the task when it has the base form, varies at least
+one of the variables and records at least one of the measures below.
 
-An experiment is an instance of this task when its procedure matches, it manipulates at
-least one of the listed variables, and it records at least one of the listed measures.
+- Varies:
+  - Stimulus valence (threat, positive, neutral)
+  - Stimulus duration
+  - Probe location (congruent with threat vs. incongruent)
+  - Stimulus type (faces, words, scenes or objects)
+- Measures:
+  - RT difference between congruent and incongruent probe trials (attentional bias score)
+  - Vigilance vs. avoidance patterns
 
-```{list-table}
-:widths: 15 85
-:header-rows: 0
+## Cognitive processes
 
-* - **Procedure**
-  - 1. Two stimuli (e.g., a threatening face and a neutral face) appear briefly on screen.
-    2. One is replaced by a probe (dot or letter) that participants locate or classify.
-* - **Manipulations**
-  - - Stimulus valence (threat, positive, neutral)
-    - Stimulus duration
-    - Probe location (congruent with threat vs. incongruent)
-    - Stimulus type (faces, words, scenes or objects)
-* - **Measurements**
-  - - RT difference between congruent and incongruent probe trials (attentional bias score)
-    - Vigilance vs. avoidance patterns
-```
+Every variation of the task is designed to engage:
 
-## Variants
+- [Selective attention](../processes/selective_and_sustained_attention.md#hed-selective-attention)
+- [Spatial attention](../processes/selective_and_sustained_attention.md#hed-spatial-attention)
+- [Emotion recognition](../processes/emotion_perception_and_regulation.md#hed-emotion-recognition)
+- [Attentional capture](../processes/selective_and_sustained_attention.md#hed-attentional-capture)
+- [Orienting](../processes/selective_and_sustained_attention.md#hed-orienting)
 
-Attested forms of the task that change the participant's job: a rule, the phases, a
-second game combined in, or a change the vocabulary cannot yet code (said in the note).
-Each states only what differs from the base form above and inherits the rest. The
-identifier is `hedvar_<task>__<variant>`.
+## Variations
+
+The forms of the task that studies use, each described in full.
 
 ```{list-table}
-:widths: 22 33 15 30
+:widths: 20 40 40
 :header-rows: 1
 
-* - Name
-  - What differs
-  - Processes added
-  - Note
-* - Detection vs. Classification Probe
-
-    `hedvar_dot_probe__detection_vs_classification_probe`
-  - rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-detect">detect</a>
-  - -
+* - Variation
+  - Description
+  - Variation differences
+* - <span id="variation-detection-vs-classification-probe"></span>Detection vs. Classification Probe
   - The probe job is either a single press when the probe appears (detect) or a report of which of two probe forms appeared (classify), replacing the standard localization.
-```
-
-## Versions
-
-Named ways of running the base form with the same job: another sense, material or
-device, or a named instrument. Each states only what differs from the base form and
-inherits the rest; a named instrument may differ in name only. A paper's task is
-compared with the base form or a variant, never with a version.
-
-```{list-table}
-:widths: 22 33 15 30
-:header-rows: 1
-
-* - Name
-  - What differs
-  - Processes added
-  - Note
-* - Word Dot-Probe
-
-    `hedvar_dot_probe__word_dot_probe`
-  - stimulus type: <a href="vocabulary.html#facet-stimulus-type-words">words</a>, <a href="vocabulary.html#facet-stimulus-type-symbols">symbols</a>; social aspect: none
-  - -
-  - A threat word and a neutral word form the pair instead of faces.
-* - Pictorial Dot-Probe
-
-    `hedvar_dot_probe__pictorial_dot_probe`
-  - stimulus type: <a href="vocabulary.html#facet-stimulus-type-pictures">pictures</a>, <a href="vocabulary.html#facet-stimulus-type-scenes">scenes</a>, <a href="vocabulary.html#facet-stimulus-type-symbols">symbols</a>; social aspect: none
-  - -
+  - - Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-detect">detect</a>
+    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-symbols">symbols</a>, <a href="vocabulary.html#facet-stimulus-type-faces">faces</a>
+    - Social aspect: <a href="vocabulary.html#facet-social-aspect-social-stimuli">social stimuli</a>
+* - <span id="variation-dot-probe-task-original-form"></span>Dot-Probe Task, original form
+  - Provisional record of the form the task record described before 2026-12-12; its name and description are still to be written.
+  - - Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-localize">localize</a>
+    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-symbols">symbols</a>, <a href="vocabulary.html#facet-stimulus-type-faces">faces</a>
+    - Social aspect: <a href="vocabulary.html#facet-social-aspect-social-stimuli">social stimuli</a>
+* - <span id="variation-pictorial-dot-probe"></span>Pictorial Dot-Probe
   - Emotional and neutral photographs of scenes or objects form the pair instead of faces or words.
+  - - Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-localize">localize</a>
+    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-pictures">pictures</a>, <a href="vocabulary.html#facet-stimulus-type-scenes">scenes</a>, <a href="vocabulary.html#facet-stimulus-type-symbols">symbols</a>
+* - <span id="variation-word-dot-probe"></span>Word Dot-Probe
+  - A threat word and a neutral word form the pair instead of faces.
+  - - Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-localize">localize</a>
+    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-words">words</a>, <a href="vocabulary.html#facet-stimulus-type-symbols">symbols</a>
 ```
 
 ## Cognitive processes
@@ -137,4 +109,10 @@ This task is designed to engage the following processes:
 ## External links
 
 - Cognitive Atlas: [attention bias](https://www.cognitiveatlas.org/task/id/trm_50df0d8dc717b) (close match)
+
+### Datasets
+
+Datasets that may run the task, not yet checked:
+
+- Can we dissociate hypervigilance to social threats from altered perceptual decision-making processes in lonely individuals? An exploration with Drift Diffusion Modelling and event-related potentials.: [10.82901/nemar.on004626](https://doi.org/10.82901/nemar.on004626)
 

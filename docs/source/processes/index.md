@@ -5,7 +5,7 @@ A process is a mental operation hypothesized to occur during a trial, with an
 identifiable onset, an eliciting condition and a measurable signature; the
 [process selection criteria](../methods/process_criteria/index.md) say what qualifies and
 what does not. Each process has a definition, references, and links to the tasks that
-engage it. 152 of the 172 processes are engaged by at least one task in the
+engage it. 157 of the 172 processes are engaged by at least one task in the
 Catalog; the rest are kept because the Catalog may grow a task for them.
 
 Categories group processes by research tradition for browsing. They are organizational

@@ -1,113 +1,84 @@
 (hedtsk_change_detection)=
 # Change Detection Task
 
-**HED task ID:** `hedtsk_change_detection`
-
 **Family:** [Short-term and working memory tasks](families/working_memory_span.md)
 
 **Also known as:** Luck-Vogel Task, VWM Capacity Task
 
-Brief sample array followed after a blank delay by a probe array; participant reports whether any item changed. Yields visual working memory capacity (K).
-
-## Description
-
 The Change Detection Task, developed by Luck and Vogel (1997), is the standard paradigm for measuring visual working memory capacity. Participants briefly view a memory array of colored squares (typically 100-500 ms), followed by a blank retention interval (~900 ms), then a test array. On half the trials, one item changes color; participants report whether a change occurred. Performance is converted to a capacity estimate (K) using Cowan's formula: K = set size x (hit rate - false alarm rate). The task established that visual WM capacity is approximately 3-4 items in healthy adults and has been instrumental in research linking WM capacity to attention, intelligence, and neural oscillations.
 
-## Game model
+## Base form
 
-The base form of the task, the one the inclusion test defines, as a game, in the terms
-of the [game vocabulary](vocabulary.md). [The task model](../task_model.md) explains the
-parts. A variant states only what it changes.
+What every variation of the task has. The terms of the game are defined in the
+[game vocabulary](vocabulary.md).
 
-- **Game type:** <a href="vocabulary.html#game-study-then-test">Study, then be tested</a> (`study_then_test`)
-- **Game rules:** the answers that differ from the defaults of the game type
-  - *How long is it held?* <a href="vocabulary.html#rule-study-then-test-retention-interval-seconds">seconds</a>
-  - *What form does the test take?* <a href="vocabulary.html#rule-study-then-test-test-form-same-changed">same changed</a>
-- **Game motivators:**
-  - *Is there an incentive or motivating factor beyond being asked?* <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
-- **Game phases:** none beyond the game's own structure
-- **Game facets:**
-  - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
-  - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>
-  - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
-  - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
-  - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
-- **Settings:** <a href="vocabulary.html#setting-set-size">set size</a>
-- **Material:** Arrays of colored squares (or oriented bars) in which one item may change color between the memory array and the test array.
+- Does: A brief memory array of colored squares (or oriented bars) is followed by a retention interval and a test array. Participants indicate whether a change occurred.
+- Game type: <a href="vocabulary.html#game-study-then-test">Study, then be tested</a>
+- Cycles: <a href="vocabulary.html#rule-study-then-test-cycles-one">one</a>
+- Interval filler: <a href="vocabulary.html#rule-study-then-test-interval-filler-nothing">nothing</a>
+- Study and test: <a href="vocabulary.html#rule-study-then-test-study-and-test-separate">separate</a>
+- Retention interval: <a href="vocabulary.html#rule-study-then-test-retention-interval-seconds">seconds</a>
+- Studied material: <a href="vocabulary.html#rule-study-then-test-studied-material-items">items</a>
+- Study instruction: Depends on the variation
+- Study job: <a href="vocabulary.html#rule-study-then-test-study-job-view">view</a>
+- Test form: <a href="vocabulary.html#rule-study-then-test-test-form-same-changed">same changed</a>
+- Incentive: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
+- Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
+- Stimulus type: <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>
+- Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
+- Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
+- Settings: <a href="vocabulary.html#setting-set-size">set size</a>
+- Material: Arrays of colored squares (or oriented bars) in which one item may change color between the memory array and the test array.
 
-## Inclusion test
+An experiment is an instance of the task when it has the base form, varies at least
+one of the variables and records at least one of the measures below.
 
-An experiment is an instance of this task when its procedure matches, it manipulates at
-least one of the listed variables, and it records at least one of the listed measures.
+- Varies:
+  - Set size (number of items)
+  - Retention interval
+  - Number of changes
+  - Feature complexity
+  - Presentation format (sequential vs. simultaneous)
+- Measures:
+  - Accuracy converted to capacity estimate K (Cowan's K or Pashler's K)
+  - RT
 
-```{list-table}
-:widths: 15 85
-:header-rows: 0
+## Cognitive processes
 
-* - **Procedure**
-  - 1. A brief memory array of colored squares (or oriented bars) is followed by a retention interval and a test array.
-    2. Participants indicate whether a change occurred.
-* - **Manipulations**
-  - - Set size (number of items)
-    - Retention interval
-    - Number of changes
-    - Feature complexity
-    - Presentation format (sequential vs. simultaneous)
-* - **Measurements**
-  - - Accuracy converted to capacity estimate K (Cowan's K or Pashler's K)
-    - RT
-```
+Every variation of the task is designed to engage:
 
-## Variants
+- [Visual working memory](../processes/short_term_and_working_memory.md#hed-visual-working-memory)
+- [Active maintenance](../processes/short_term_and_working_memory.md#hed-active-maintenance)
+- [Selective attention](../processes/selective_and_sustained_attention.md#hed-selective-attention)
+- [Encoding](../processes/long_term_memory.md#hed-encoding)
 
-Attested forms of the task that change the participant's job: a rule, the phases, a
-second game combined in, or a change the vocabulary cannot yet code (said in the note).
-Each states only what differs from the base form above and inherits the rest. The
-identifier is `hedvar_<task>__<variant>`.
+## Variations
+
+The forms of the task that studies use, each described in full.
 
 ```{list-table}
-:widths: 22 33 15 30
+:widths: 20 40 40
 :header-rows: 1
 
-* - Name
-  - What differs
-  - Processes added
-  - Note
-* - Single-Probe Change Detection
-
-    `hedvar_change_detection__single_probe_change_detection`
-  - named form
-  - -
-  - Only one square reappears at one of the original locations and the same/different judgment is about that item alone rather than the whole array.
-* - Change Detection with Filtering
-
-    `hedvar_change_detection__change_detection_with_filtering`
-  - study instruction: <a href="vocabulary.html#rule-study-then-test-study-instruction-remember-or-forget-by-cue">remember or forget by cue</a>
-  - -
+* - Variation
+  - Description
+  - Variation differences
+* - <span id="variation-change-detection-task-original-form"></span>Change Detection Task, original form
+  - Provisional record of the form the task record described before 2026-12-12; its name and description are still to be written.
+  - - Study instruction: <a href="vocabulary.html#rule-study-then-test-study-instruction-remember-all">remember all</a>
+    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
+* - <span id="variation-change-detection-with-filtering"></span>Change Detection with Filtering
   - The array includes items the participant is told by a feature cue to ignore (remember the red bars, not the blue), so the study instruction selects a cued subset of the array.
-```
-
-## Versions
-
-Named ways of running the base form with the same job: another sense, material or
-device, or a named instrument. Each states only what differs from the base form and
-inherits the rest; a named instrument may differ in name only. A paper's task is
-compared with the base form or a variant, never with a version.
-
-```{list-table}
-:widths: 22 33 15 30
-:header-rows: 1
-
-* - Name
-  - What differs
-  - Processes added
-  - Note
-* - Continuous Report / Precision Task
-
-    `hedvar_change_detection__continuous_report_precision`
-  - task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-mouse">mouse</a>
-  - -
+  - - Study instruction: <a href="vocabulary.html#rule-study-then-test-study-instruction-remember-or-forget-by-cue">remember or forget by cue</a>
+    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
+* - <span id="variation-continuous-report-precision-task"></span>Continuous Report / Precision Task
   - One location is probed and the participant reproduces the remembered feature on a continuous scale such as a color wheel, instead of judging whether it changed; the spread of the errors measures memory precision.
+  - - Study instruction: <a href="vocabulary.html#rule-study-then-test-study-instruction-remember-all">remember all</a>
+    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-mouse">mouse</a>
+* - <span id="variation-single-probe-change-detection"></span>Single-Probe Change Detection
+  - Only one square reappears at one of the original locations and the same/different judgment is about that item alone rather than the whole array.
+  - - Study instruction: <a href="vocabulary.html#rule-study-then-test-study-instruction-remember-all">remember all</a>
+    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
 ```
 
 ## Studies compared with this task
@@ -140,4 +111,16 @@ This task is designed to engage the following processes:
 ## External links
 
 - Cognitive Atlas: [Change Detection Task](https://www.cognitiveatlas.org/task/id/trm_5154906cbead5)
+
+### Datasets
+
+Datasets on [NEMAR](https://nemar.org) that run the task, from the task models of their papers:
+
+- Social Memory cuing: [10.82901/nemar.on003702](https://doi.org/10.82901/nemar.on003702)
+
+Datasets that may run the task, not yet checked:
+
+- Effects of Forward and Backward Span Trainings on Working Memory: Evidence from a Randomized, Controlled Trial: [10.82901/nemar.on004166](https://doi.org/10.82901/nemar.on004166)
+- Color Change Detection Task: [10.82901/nemar.on005624](https://doi.org/10.82901/nemar.on005624)
+- Examining Perceptual Grouping on Stages of Processing in Visual Working Memory: An ERP Study: [10.82901/nemar.on006979](https://doi.org/10.82901/nemar.on006979)
 

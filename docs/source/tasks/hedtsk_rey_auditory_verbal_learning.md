@@ -1,117 +1,88 @@
 (hedtsk_rey_auditory_verbal_learning)=
 # Rey Auditory Verbal Learning Task
 
-**HED task ID:** `hedtsk_rey_auditory_verbal_learning`
-
 **Family:** [Recall and recognition memory tests](families/recall_and_recognition.md)
 
 **Also known as:** Rey Auditory Verbal Learning Test, RAVLT, Rey Verbal Learning
 
-Repeated presentation of a 15-word list with immediate free recall over five trials, an interference list, and delayed recall; indexes verbal learning and forgetting.
-
-## Description
-
 The RAVLT is a comprehensive measure of verbal episodic memory. A list of 15 unrelated words (List A) is read aloud five times, with free recall tested after each presentation, yielding a learning curve. After the fifth trial, an interference list (List B) is presented once and recalled, followed by immediate recall of List A without re-presentation (retroactive interference). After a 20-30 minute delay, delayed recall and recognition of List A are tested. The RAVLT provides a rich profile of memory processes including acquisition rate, learning plateau, susceptibility to interference, retention over delay, and recognition discrimination.
 
-## Game model
+## Base form
 
-The base form of the task, the one the inclusion test defines, as a game, in the terms
-of the [game vocabulary](vocabulary.md). [The task model](../task_model.md) explains the
-parts. A variant states only what it changes.
+What every variation of the task has. The terms of the game are defined in the
+[game vocabulary](vocabulary.md).
 
-- **Game type:** <a href="vocabulary.html#game-study-then-test">Study, then be tested</a> (`study_then_test`)
-- **Game rules:** the answers that differ from the defaults of the game type
-  - *What fills the interval?* <a href="vocabulary.html#rule-study-then-test-interval-filler-interference-list">interference list</a>
-  - *How many study-test rounds?* <a href="vocabulary.html#rule-study-then-test-cycles-repeated-lists">repeated lists</a>
-- **Game motivators:**
-  - *Is there an incentive or motivating factor beyond being asked?* <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
-- **Game phases:** none beyond the game's own structure
-- **Game facets:**
-  - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>
-  - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-words">words</a>
-  - Task I/O device: <a href="vocabulary.html#facet-task-io-device-examiner">examiner</a>
-  - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
-  - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
-- **Settings:** <a href="vocabulary.html#setting-number-of-repetitions">number of repetitions</a>
-- **Material:** A list of 15 unrelated words read aloud (List A), a second interference list (List B), and a recognition list mixing List A words with others.
+- Does: A 15-word list (List A) is read aloud five times with free recall after each. A single interference list (List B) is then read once and recalled. Immediate and delayed recall of List A follow, plus a recognition test. Optional: The interference list is learned before the main list instead of after it. Optional: After each free recall the examiner gives category hints for unrecalled words.
+- Game type: <a href="vocabulary.html#game-study-then-test">Study, then be tested</a>
+- Cycles: <a href="vocabulary.html#rule-study-then-test-cycles-repeated-lists">repeated lists</a>
+- Interval filler: Depends on the variation
+- Study and test: <a href="vocabulary.html#rule-study-then-test-study-and-test-separate">separate</a>
+- Retention interval: <a href="vocabulary.html#rule-study-then-test-retention-interval-minutes">minutes</a>
+- Studied material: <a href="vocabulary.html#rule-study-then-test-studied-material-items">items</a>
+- Study instruction: <a href="vocabulary.html#rule-study-then-test-study-instruction-remember-all">remember all</a>
+- Study job: <a href="vocabulary.html#rule-study-then-test-study-job-view">view</a>
+- Test form: <a href="vocabulary.html#rule-study-then-test-test-form-cued-recall">cued recall</a>
+- Incentive: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
+- Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>
+- Stimulus type: <a href="vocabulary.html#facet-stimulus-type-words">words</a>
+- Task I/O device: <a href="vocabulary.html#facet-task-io-device-examiner">examiner</a>
+- Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
+- Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
+- Settings: <a href="vocabulary.html#setting-number-of-repetitions">number of repetitions</a>
+- Material: A list of 15 unrelated words read aloud (List A), a second interference list (List B), and a recognition list mixing List A words with others.
 
-## Inclusion test
+An experiment is an instance of the task when it has the base form, varies at least
+one of the variables and records at least one of the measures below.
 
-An experiment is an instance of this task when its procedure matches, it manipulates at
-least one of the listed variables, and it records at least one of the listed measures.
+- Varies:
+  - Number of learning trials
+  - Interference list
+  - Delay before delayed recall
+  - Recognition list composition
+- Measures:
+  - Total learning (sum of trials 1-5)
+  - Retroactive interference (trial 5 - post-interference recall)
+  - Delayed recall
+  - Recognition hits and false alarms
+
+## Cognitive processes
+
+Every variation of the task is designed to engage:
+
+- [Encoding](../processes/long_term_memory.md#hed-encoding)
+- [Recall](../processes/long_term_memory.md#hed-recall)
+- [Retrieval](../processes/long_term_memory.md#hed-retrieval)
+- [Verbal memory](../processes/long_term_memory.md#hed-verbal-memory)
+- [Episodic memory](../processes/long_term_memory.md#hed-episodic-memory)
+- [Proactive interference](../processes/long_term_memory.md#hed-proactive-interference)
+- [Retroactive interference](../processes/long_term_memory.md#hed-retroactive-interference)
+
+Each variation lists the further processes it engages.
+
+## Variations
+
+The forms of the task that studies use, each described in full.
 
 ```{list-table}
-:widths: 15 85
-:header-rows: 0
-
-* - **Procedure**
-  - 1. A 15-word list (List A) is read aloud five times with free recall after each.
-    2. A single interference list (List B) is then read once and recalled.
-    3. Immediate and delayed recall of List A follow, plus a recognition test.
-    4. Optional: The interference list is learned before the main list instead of after it.
-    5. Optional: After each free recall the examiner gives category hints for unrecalled words.
-* - **Manipulations**
-  - - Number of learning trials
-    - Interference list
-    - Delay before delayed recall
-    - Recognition list composition
-* - **Measurements**
-  - - Total learning (sum of trials 1-5)
-    - Retroactive interference (trial 5 - post-interference recall)
-    - Delayed recall
-    - Recognition hits and false alarms
-```
-
-## Variants
-
-Attested forms of the task that change the participant's job: a rule, the phases, a
-second game combined in, or a change the vocabulary cannot yet code (said in the note).
-Each states only what differs from the base form above and inherits the rest. The
-identifier is `hedvar_<task>__<variant>`.
-
-```{list-table}
-:widths: 22 33 15 30
+:widths: 20 40 40
 :header-rows: 1
 
-* - Name
-  - What differs
-  - Processes added
-  - Note
-* - Recognition Trial
-
-    `hedvar_rey_auditory_verbal_learning__recognition_trial`
-  - named form
-  - [Recognition](../processes/long_term_memory.md#hed-recognition)
-  - A yes/no recognition list mixing List A, List B and new words is given after delayed recall.
-* - Proactive Interference Paradigm
-
-    `hedvar_rey_auditory_verbal_learning__proactive_interference_paradigm`
-  - interval filler: <a href="vocabulary.html#rule-study-then-test-interval-filler-nothing">nothing</a>
-  - -
+* - Variation
+  - Description
+  - Variation differences
+* - <span id="variation-proactive-interference-paradigm"></span>Proactive Interference Paradigm
   - The interference list is learned before the main list instead of after it, so earlier learning's effect on later recall is measured.
-```
-
-## Versions
-
-Named ways of running the base form with the same job: another sense, material or
-device, or a named instrument. Each states only what differs from the base form and
-inherits the rest; a named instrument may differ in name only. A paper's task is
-compared with the base form or a variant, never with a version.
-
-```{list-table}
-:widths: 22 33 15 30
-:header-rows: 1
-
-* - Name
-  - What differs
-  - Processes added
-  - Note
-* - Shortened RAVLT
-
-    `hedvar_rey_auditory_verbal_learning__shortened_ravlt`
-  - named form
-  - -
+  - - Interval filler: <a href="vocabulary.html#rule-study-then-test-interval-filler-nothing">nothing</a>
+* - <span id="variation-recognition-trial"></span>Recognition Trial
+  - A yes/no recognition list mixing List A, List B and new words is given after delayed recall.
+  - - Interval filler: <a href="vocabulary.html#rule-study-then-test-interval-filler-interference-list">interference list</a>
+    - Also engages: [Recognition](../processes/long_term_memory.md#hed-recognition)
+* - <span id="variation-rey-auditory-verbal-learning-task-original-form"></span>Rey Auditory Verbal Learning Task, original form
+  - Provisional record of the form the task record described before 2026-12-12; its name and description are still to be written.
+  - - Interval filler: <a href="vocabulary.html#rule-study-then-test-interval-filler-interference-list">interference list</a>
+* - <span id="variation-shortened-ravlt"></span>Shortened RAVLT
   - A named short form with fewer learning trials or a shorter list.
+  - - Interval filler: <a href="vocabulary.html#rule-study-then-test-interval-filler-interference-list">interference list</a>
 ```
 
 ## Cognitive processes

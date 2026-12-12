@@ -1,119 +1,86 @@
 (hedtsk_corsi_block_tapping)=
 # Corsi Block-Tapping Task
 
-**HED task ID:** `hedtsk_corsi_block_tapping`
-
 **Family:** [Short-term and working memory tasks](families/working_memory_span.md)
 
 **Also known as:** Corsi, Block Tapping, Corsi Span
 
-Experimenter taps a sequence on spatially arranged blocks; participant reproduces the sequence forward or backward. Indexes visuospatial short-term and working memory span.
-
-## Description
-
 The Corsi Block-Tapping Task measures visuospatial short-term and working memory. Nine blocks are arranged irregularly on a board (or screen). The examiner taps a sequence of blocks, and the participant reproduces the sequence. Sequence length increases from 2 blocks upward until the participant fails two consecutive sequences at a given length. The maximum reliably reproduced length defines the Corsi span, typically around 5-6 for healthy adults. The backward version requires reproducing sequences in reverse order, adding executive demands. The task is the spatial counterpart of Digit Span and is critical for understanding the visuospatial sketchpad component of working memory.
 
-## Game model
+## Base form
 
-The base form of the task, the one the inclusion test defines, as a game, in the terms
-of the [game vocabulary](vocabulary.md). [The task model](../task_model.md) explains the
-parts. A variant states only what it changes.
+What every variation of the task has. The terms of the game are defined in the
+[game vocabulary](vocabulary.md).
 
-- **Game type:** <a href="vocabulary.html#game-study-then-test">Study, then be tested</a> (`study_then_test`)
-- **Game rules:** the answers that differ from the defaults of the game type
-  - *What is studied?* <a href="vocabulary.html#rule-study-then-test-studied-material-sequence-order">sequence order</a>
-  - *How long is it held?* <a href="vocabulary.html#rule-study-then-test-retention-interval-seconds">seconds</a>
-  - *What form does the test take?* <a href="vocabulary.html#rule-study-then-test-test-form-serial-recall">serial recall</a>
-- **Game motivators:**
-  - *Is there an incentive or motivating factor beyond being asked?* <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
-- **Game phases:** none beyond the game's own structure
-- **Game facets:**
-  - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
-  - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-game-objects">game objects</a>
-  - Task I/O device: <a href="vocabulary.html#facet-task-io-device-examiner">examiner</a>
-  - Trial structure: <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self paced trials</a>
-  - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
-- **Settings:** <a href="vocabulary.html#setting-list-length">list length</a>
-- **Material:** Nine blocks arranged irregularly on a board or screen, tapped in sequences of increasing length.
+- Does: The experimenter (or computer) taps a sequence of blocks on a board. The participant reproduces the sequence in the same (or reverse) order. Sequence length increases until recall fails.
+- Game type: <a href="vocabulary.html#game-study-then-test">Study, then be tested</a>
+- Cycles: Depends on the variation
+- Interval filler: <a href="vocabulary.html#rule-study-then-test-interval-filler-nothing">nothing</a>
+- Study and test: <a href="vocabulary.html#rule-study-then-test-study-and-test-separate">separate</a>
+- Retention interval: <a href="vocabulary.html#rule-study-then-test-retention-interval-seconds">seconds</a>
+- Studied material: <a href="vocabulary.html#rule-study-then-test-studied-material-sequence-order">sequence order</a>
+- Study instruction: <a href="vocabulary.html#rule-study-then-test-study-instruction-remember-all">remember all</a>
+- Study job: <a href="vocabulary.html#rule-study-then-test-study-job-view">view</a>
+- Test form: <a href="vocabulary.html#rule-study-then-test-test-form-serial-recall">serial recall</a>
+- Incentive: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
+- Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
+- Stimulus type: <a href="vocabulary.html#facet-stimulus-type-game-objects">game objects</a>
+- Trial structure: <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self paced trials</a>
+- Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
+- Settings: <a href="vocabulary.html#setting-list-length">list length</a>
+- Material: Nine blocks arranged irregularly on a board or screen, tapped in sequences of increasing length.
 
-## Inclusion test
+An experiment is an instance of the task when it has the base form, varies at least
+one of the variables and records at least one of the measures below.
 
-An experiment is an instance of this task when its procedure matches, it manipulates at
-least one of the listed variables, and it records at least one of the listed measures.
+- Varies:
+  - Sequence length
+  - Forward vs. backward reproduction
+  - Block spatial arrangement
+- Measures:
+  - Span (longest sequence correctly recalled)
+  - Total score across trials
 
-```{list-table}
-:widths: 15 85
-:header-rows: 0
+## Cognitive processes
 
-* - **Procedure**
-  - 1. The experimenter (or computer) taps a sequence of blocks on a board.
-    2. The participant reproduces the sequence in the same (or reverse) order.
-    3. Sequence length increases until recall fails.
-* - **Manipulations**
-  - - Sequence length
-    - Forward vs. backward reproduction
-    - Block spatial arrangement
-* - **Measurements**
-  - - Span (longest sequence correctly recalled)
-    - Total score across trials
-```
+Every variation of the task is designed to engage:
 
-## Variants
+- [Spatial working memory](../processes/short_term_and_working_memory.md#hed-spatial-working-memory)
+- [Active maintenance](../processes/short_term_and_working_memory.md#hed-active-maintenance)
+- [Spatial memory](../processes/spatial_cognition_and_navigation.md#hed-spatial-memory)
+- [Manipulation](../processes/short_term_and_working_memory.md#hed-manipulation)
 
-Attested forms of the task that change the participant's job: a rule, the phases, a
-second game combined in, or a change the vocabulary cannot yet code (said in the note).
-Each states only what differs from the base form above and inherits the rest. The
-identifier is `hedvar_<task>__<variant>`.
+## Variations
+
+The forms of the task that studies use, each described in full.
 
 ```{list-table}
-:widths: 22 33 15 30
+:widths: 20 40 40
 :header-rows: 1
 
-* - Name
-  - What differs
-  - Processes added
-  - Note
-* - Supra-Span Corsi
-
-    `hedvar_corsi_block_tapping__supra_span_corsi`
-  - cycles: <a href="vocabulary.html#rule-study-then-test-cycles-learn-to-criterion">learn to criterion</a>
-  - -
-  - One sequence longer than span is presented repeatedly until it is reproduced correctly, and the number of attempts is the score.
-```
-
-## Versions
-
-Named ways of running the base form with the same job: another sense, material or
-device, or a named instrument. Each states only what differs from the base form and
-inherits the rest; a named instrument may differ in name only. A paper's task is
-compared with the base form or a variant, never with a version.
-
-```{list-table}
-:widths: 22 33 15 30
-:header-rows: 1
-
-* - Name
-  - What differs
-  - Processes added
-  - Note
-* - Computerized (eCorsi)
-
-    `hedvar_corsi_block_tapping__computerized_ecorsi`
-  - task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-touch-surface">touch surface</a>, <a href="vocabulary.html#facet-task-io-device-mouse">mouse</a>
-  - -
+* - Variation
+  - Description
+  - Variation differences
+* - <span id="variation-computerized-ecorsi"></span>Computerized (eCorsi)
   - Squares on a screen light up in sequence and are touched or clicked in order, with each touch timed.
-* - Walking Corsi (large-scale)
-
-    `hedvar_corsi_block_tapping__walking_corsi_large_scale`
-  - named form
-  - -
-  - The blocks become tiles on the floor of a room, the examiner walks a route over them and the participant walks the same route.
-* - Sequential vs. Simultaneous Presentation
-
-    `hedvar_corsi_block_tapping__sequential_vs_simultaneous_presentation`
-  - named form
-  - -
+  - - Cycles: <a href="vocabulary.html#rule-study-then-test-cycles-one">one</a>
+    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-touch-surface">touch surface</a>, <a href="vocabulary.html#facet-task-io-device-mouse">mouse</a>
+* - <span id="variation-corsi-block-tapping-task-original-form"></span>Corsi Block-Tapping Task, original form
+  - Provisional record of the form the task record described before 2026-12-12; its name and description are still to be written.
+  - - Cycles: <a href="vocabulary.html#rule-study-then-test-cycles-one">one</a>
+    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-examiner">examiner</a>
+* - <span id="variation-sequential-vs-simultaneous-presentation"></span>Sequential vs. Simultaneous Presentation
   - In the simultaneous condition all blocks of a set are highlighted at once with numbers or arrows giving the order, instead of being tapped one after another, and the participant still reproduces them in order.
+  - - Cycles: <a href="vocabulary.html#rule-study-then-test-cycles-one">one</a>
+    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-examiner">examiner</a>
+* - <span id="variation-supra-span-corsi"></span>Supra-Span Corsi
+  - One sequence longer than span is presented repeatedly until it is reproduced correctly, and the number of attempts is the score.
+  - - Cycles: <a href="vocabulary.html#rule-study-then-test-cycles-learn-to-criterion">learn to criterion</a>
+    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-examiner">examiner</a>
+* - <span id="variation-walking-corsi-large-scale"></span>Walking Corsi (large-scale)
+  - The blocks become tiles on the floor of a room, the examiner walks a route over them and the participant walks the same route.
+  - - Cycles: <a href="vocabulary.html#rule-study-then-test-cycles-one">one</a>
+    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-examiner">examiner</a>
 ```
 
 ## Studies compared with this task
@@ -143,4 +110,29 @@ This task is designed to engage the following processes:
 ## External links
 
 - Cognitive Atlas: [Corsi Blocks](https://www.cognitiveatlas.org/task/id/trm_4da881dace79c)
+
+### Datasets
+
+Datasets on [NEMAR](https://nemar.org) that run the task, from the task models of their papers:
+
+- Healthy Brain Network EEG - Not for Commercial Use: [10.82901/nemar.nm000103](https://doi.org/10.82901/nemar.nm000103)
+- Healthy Brain Network EEG - Not for Commercial Use: [10.82901/nemar.nm000103](https://doi.org/10.82901/nemar.nm000103)
+- Healthy Brain Network (HBN) EEG - Release 1: [10.82901/nemar.on005505](https://doi.org/10.82901/nemar.on005505)
+- Healthy Brain Network (HBN) EEG - Release 1: [10.82901/nemar.on005505](https://doi.org/10.82901/nemar.on005505)
+- Healthy Brain Network (HBN) EEG - Release 2: [10.82901/nemar.on005506](https://doi.org/10.82901/nemar.on005506)
+- Healthy Brain Network (HBN) EEG - Release 2: [10.82901/nemar.on005506](https://doi.org/10.82901/nemar.on005506)
+- Healthy Brain Network (HBN) EEG - Release 3: [10.82901/nemar.on005507](https://doi.org/10.82901/nemar.on005507)
+- Healthy Brain Network (HBN) EEG - Release 3: [10.82901/nemar.on005507](https://doi.org/10.82901/nemar.on005507)
+- Healthy Brain Network (HBN) EEG - Release 4: [10.82901/nemar.on005508](https://doi.org/10.82901/nemar.on005508)
+- Healthy Brain Network (HBN) EEG - Release 4: [10.82901/nemar.on005508](https://doi.org/10.82901/nemar.on005508)
+- Healthy Brain Network (HBN) EEG - Release 5: [10.82901/nemar.on005509](https://doi.org/10.82901/nemar.on005509)
+- Healthy Brain Network (HBN) EEG - Release 5: [10.82901/nemar.on005509](https://doi.org/10.82901/nemar.on005509)
+- Healthy Brain Network (HBN) EEG - Release 6: [10.82901/nemar.on005510](https://doi.org/10.82901/nemar.on005510)
+- Healthy Brain Network (HBN) EEG - Release 6: [10.82901/nemar.on005510](https://doi.org/10.82901/nemar.on005510)
+- Healthy Brain Network (HBN) EEG - Release 7: [10.82901/nemar.on005511](https://doi.org/10.82901/nemar.on005511)
+- Healthy Brain Network (HBN) EEG - Release 7: [10.82901/nemar.on005511](https://doi.org/10.82901/nemar.on005511)
+- Healthy Brain Network (HBN) EEG - Release 8: [10.82901/nemar.on005512](https://doi.org/10.82901/nemar.on005512)
+- Healthy Brain Network (HBN) EEG - Release 8: [10.82901/nemar.on005512](https://doi.org/10.82901/nemar.on005512)
+- Healthy Brain Network (HBN) EEG - Release 9: [10.82901/nemar.on005514](https://doi.org/10.82901/nemar.on005514)
+- Healthy Brain Network (HBN) EEG - Release 9: [10.82901/nemar.on005514](https://doi.org/10.82901/nemar.on005514)
 

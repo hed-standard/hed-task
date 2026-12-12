@@ -1,113 +1,109 @@
 (hedtsk_n_back)=
 # N-Back Task
 
-**HED task ID:** `hedtsk_n_back`
-
 **Family:** [Short-term and working memory tasks](families/working_memory_span.md)
 
 **Also known as:** N-Back
 
-Continuous stream in which each item must be compared to the one n items back; accuracy and RT index working memory updating and monitoring.
-
-## Description
-
 The N-Back task is a continuous performance paradigm in which participants view a sequence of stimuli (letters, numbers, or spatial locations) and judge whether each current stimulus matches the one presented n trials earlier. Difficulty scales parametrically with n (1-back, 2-back, 3-back). The task engages working memory maintenance, updating, and comparison processes. Performance typically shows decreased accuracy and increased RT with higher n values. The N-back is the most widely used working memory paradigm in neuroimaging, consistently activating dorsolateral prefrontal cortex and parietal regions.
 
-## Game model
+## Base form
 
-The base form of the task, the one the inclusion test defines, as a game, in the terms
-of the [game vocabulary](vocabulary.md). [The task model](../task_model.md) explains the
-parts. A variant states only what it changes.
+What every variation of the task has. The terms of the game are defined in the
+[game vocabulary](vocabulary.md).
 
-- **Game type:** <a href="vocabulary.html#game-respond-to-rule">Respond under a rule</a> (`respond_to_rule`)
-- **Game rules:** the answers that differ from the defaults of the game type
-  - *What does the rule ask about each stimulus?* <a href="vocabulary.html#rule-respond-to-rule-rule-asks-compare">compare</a>
-  - *Must the player ever hold back?* <a href="vocabulary.html#rule-respond-to-rule-response-demand-withhold-on-some">withhold on some</a>
-  - *How often does the target stimulus, the stimulus that calls for the main response, occur?* <a href="vocabulary.html#rule-respond-to-rule-target-stimulus-rate-rare">rare</a>
-  - *Is something held in mind to compare against?* <a href="vocabulary.html#rule-respond-to-rule-reference-held-in-mind">held in mind</a>
-- **Game motivators:**
-  - *Is there an incentive or motivating factor beyond being asked?* <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
-- **Game phases:** none beyond the game's own structure
-- **Game facets:**
-  - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
-  - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
-- **Material:** A stream of letters (or numbers, spatial locations or sounds), some of which match the item n back.
+- Does: A continuous stream of stimuli is presented. Participants indicate when the current item matches the one presented N items back.
+- Game type: <a href="vocabulary.html#game-respond-to-rule">Respond under a rule</a>
+- Reference: <a href="vocabulary.html#rule-respond-to-rule-reference-held-in-mind">held in mind</a>
+- Response demand: <a href="vocabulary.html#rule-respond-to-rule-response-demand-withhold-on-some">withhold on some</a>
+- Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-compare">compare</a>
+- Rule source: <a href="vocabulary.html#rule-respond-to-rule-rule-source-instructed">instructed</a>
+- Rule stability: <a href="vocabulary.html#rule-respond-to-rule-rule-stability-fixed">fixed</a>
+- Stream: <a href="vocabulary.html#rule-respond-to-rule-stream-discrete-trials">discrete trials</a>
+- Target stimulus rate: <a href="vocabulary.html#rule-respond-to-rule-target-stimulus-rate-rare">rare</a>
+- Incentive: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
+- Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
+- Material: A stream of letters (or numbers, spatial locations or sounds), some of which match the item n back.
 
-## Inclusion test
+An experiment is an instance of the task when it has the base form, varies at least
+one of the variables and records at least one of the measures below.
 
-An experiment is an instance of this task when its procedure matches, it manipulates at
-least one of the listed variables, and it records at least one of the listed measures.
+- Varies:
+  - Load level (N = 0, 1, 2, 3)
+  - Stimulus type (letters, locations, faces)
+  - Lure trials (N+/-1 matches)
+- Measures:
+  - Hit rate
+  - False alarm rate
+  - D-prime
+  - RT
+  - Load-dependent accuracy decline
 
-```{list-table}
-:widths: 15 85
-:header-rows: 0
+## Cognitive processes
 
-* - **Procedure**
-  - 1. A continuous stream of stimuli is presented.
-    2. Participants indicate when the current item matches the one presented N items back.
-* - **Manipulations**
-  - - Load level (N = 0, 1, 2, 3)
-    - Stimulus type (letters, locations, faces)
-    - Lure trials (N+/-1 matches)
-* - **Measurements**
-  - - Hit rate
-    - False alarm rate
-    - d-prime
-    - RT
-    - Load-dependent accuracy decline
-```
+Every variation of the task is designed to engage:
 
-## Versions
+- [Working memory updating](../processes/short_term_and_working_memory.md#hed-working-memory-updating)
+- [Active maintenance](../processes/short_term_and_working_memory.md#hed-active-maintenance)
+- [Working memory](../processes/short_term_and_working_memory.md#hed-working-memory)
+- [Interference control](../processes/inhibitory_control_and_conflict_monitoring.md#hed-interference-control)
+- [Response selection](../processes/motor_preparation_timing_and_execution.md#hed-response-selection)
 
-Named ways of running the base form with the same job: another sense, material or
-device, or a named instrument. Each states only what differs from the base form and
-inherits the rest; a named instrument may differ in name only. A paper's task is
-compared with the base form or a variant, never with a version.
+Each variation lists the further processes it engages.
+
+## Variations
+
+The forms of the task that studies use, each described in full.
 
 ```{list-table}
-:widths: 22 33 15 30
+:widths: 20 40 40
 :header-rows: 1
 
-* - Name
-  - What differs
-  - Processes added
-  - Note
-* - Spatial N-Back
-
-    `hedvar_n_back__spatial_n_back`
-
-    Cognitive Atlas: [spatial n-back task](https://www.cognitiveatlas.org/task/id/tsk_4a57abb949df1)
-  - stimulus type: <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>; stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>; task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
-  - [Spatial working memory](../processes/short_term_and_working_memory.md#hed-spatial-working-memory)
-  - A square appears at grid positions and the match is on position n back rather than identity.
-* - Emotional N-Back
-
-    `hedvar_n_back__emotional_n_back`
-  - stimulus type: <a href="vocabulary.html#facet-stimulus-type-faces">faces</a>, <a href="vocabulary.html#facet-stimulus-type-words">words</a>; emotional aspect: <a href="vocabulary.html#facet-emotional-aspect-emotional-stimuli">emotional stimuli</a>; social aspect: <a href="vocabulary.html#facet-social-aspect-social-stimuli">social stimuli</a>; stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>; task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
-  - [Emotion recognition](../processes/emotion_perception_and_regulation.md#hed-emotion-recognition)
-  - The items are emotional faces or words and the match n back is on identity or on expression.
-* - Fractal/Object N-Back
-
-    `hedvar_n_back__fractal_object_n_back`
-
-    Cognitive Atlas: [object n-back](https://www.cognitiveatlas.org/task/id/trm_4ebd477ab5a11)
-  - stimulus type: <a href="vocabulary.html#facet-stimulus-type-abstract-patterns">abstract patterns</a>; stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>; task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
-  - [Visual working memory](../processes/short_term_and_working_memory.md#hed-visual-working-memory)
-  - The items are unnameable patterns so they cannot be rehearsed verbally.
-* - Adaptive N-Back
-
-    `hedvar_n_back__adaptive_n_back`
+* - Variation
+  - Description
+  - Variation differences
+* - <span id="variation-adaptive-n-back"></span>Adaptive N-Back
 
     Cognitive Atlas: [adaptive n-back task](https://www.cognitiveatlas.org/task/id/trm_56674133b666c)
-  - trial structure: <a href="vocabulary.html#facet-trial-structure-adaptive-trials">adaptive trials</a>
-  - -
   - The level n rises or falls between blocks to hold each participant near a target accuracy.
-* - Auditory N-Back
-
-    `hedvar_n_back__auditory_n_back`
-  - stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>; stimulus type: <a href="vocabulary.html#facet-stimulus-type-tones">tones</a>, <a href="vocabulary.html#facet-stimulus-type-letters">letters</a>; task I/O device: <a href="vocabulary.html#facet-task-io-device-headphones">headphones</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>
-  - [Auditory perception](../processes/auditory_and_pre_attentive_deviance_processing.md#hed-auditory-perception), [Speech perception](../processes/language_comprehension_and_production.md#hed-speech-perception)
+  - - Trial structure: <a href="vocabulary.html#facet-trial-structure-adaptive-trials">adaptive trials</a>
+* - <span id="variation-auditory-n-back"></span>Auditory N-Back
   - The items are heard (tones or spoken letters) rather than seen.
+  - - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>
+    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-tones">tones</a>, <a href="vocabulary.html#facet-stimulus-type-letters">letters</a>
+    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-headphones">headphones</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>
+    - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
+    - Also engages: [Auditory perception](../processes/auditory_and_pre_attentive_deviance_processing.md#hed-auditory-perception), [Speech perception](../processes/language_comprehension_and_production.md#hed-speech-perception)
+* - <span id="variation-emotional-n-back"></span>Emotional N-Back
+  - The items are emotional faces or words and the match n back is on identity or on expression.
+  - - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
+    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-faces">faces</a>, <a href="vocabulary.html#facet-stimulus-type-words">words</a>
+    - Emotional aspect: <a href="vocabulary.html#facet-emotional-aspect-emotional-stimuli">emotional stimuli</a>
+    - Social aspect: <a href="vocabulary.html#facet-social-aspect-social-stimuli">social stimuli</a>
+    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
+    - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
+    - Also engages: [Emotion recognition](../processes/emotion_perception_and_regulation.md#hed-emotion-recognition)
+* - <span id="variation-fractal-object-n-back"></span>Fractal/Object N-Back
+
+    Cognitive Atlas: [object n-back](https://www.cognitiveatlas.org/task/id/trm_4ebd477ab5a11)
+  - The items are unnameable patterns so they cannot be rehearsed verbally.
+  - - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
+    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-abstract-patterns">abstract patterns</a>
+    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
+    - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
+    - Also engages: [Visual working memory](../processes/short_term_and_working_memory.md#hed-visual-working-memory)
+* - <span id="variation-n-back-task-original-form"></span>N-Back Task, original form
+  - Provisional record of the form the task record described before 2026-12-12; its name and description are still to be written.
+  - - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
+* - <span id="variation-spatial-n-back"></span>Spatial N-Back
+
+    Cognitive Atlas: [spatial n-back task](https://www.cognitiveatlas.org/task/id/tsk_4a57abb949df1)
+  - A square appears at grid positions and the match is on position n back rather than identity.
+  - - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
+    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>
+    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
+    - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
+    - Also engages: [Spatial working memory](../processes/short_term_and_working_memory.md#hed-spatial-working-memory)
 ```
 
 ## Studies compared with this task
@@ -143,4 +139,24 @@ This task is designed to engage the following processes:
 - Cognitive Atlas: [n-back task](https://www.cognitiveatlas.org/task/id/tsk_4a57abb949bcd)
 
 - CogPO: [n-back Paradigm](http://www.wiki.cogpo.org/index.php?title=N-back_Paradigm)
+
+### Datasets
+
+Datasets on [NEMAR](https://nemar.org) that run the task, from the task models of their papers:
+
+- Executive Functionning Study for Assessing the Effect of Neurofeedback: [10.82901/nemar.on004350](https://doi.org/10.82901/nemar.on004350)
+- Executive Functionning Study for Assessing the Effect of Neurofeedback: [10.82901/nemar.on004350](https://doi.org/10.82901/nemar.on004350)
+- Executive Functionning Study for Assessing the Effect of Neurofeedback: [10.82901/nemar.on004350](https://doi.org/10.82901/nemar.on004350)
+
+Datasets that may run the task, not yet checked:
+
+- ANDI: [10.82901/nemar.on004661](https://doi.org/10.82901/nemar.on004661)
+- STRONG: [10.82901/nemar.on004849](https://doi.org/10.82901/nemar.on004849)
+- ODE: [10.82901/nemar.on004850](https://doi.org/10.82901/nemar.on004850)
+- InsurgentCivilian: [10.82901/nemar.on004852](https://doi.org/10.82901/nemar.on004852)
+- TX17: [10.82901/nemar.on004853](https://doi.org/10.82901/nemar.on004853)
+- TX18: [10.82901/nemar.on004854](https://doi.org/10.82901/nemar.on004854)
+- FT: [10.82901/nemar.on004855](https://doi.org/10.82901/nemar.on004855)
+- Multimodal Cognitive Workload n-back Task, 4 Difficulties: [10.82901/nemar.on007169](https://doi.org/10.82901/nemar.on007169)
+- Multimodal dataset from the CMx7-MM Experiment: [10.82901/nemar.on007554](https://doi.org/10.82901/nemar.on007554)
 

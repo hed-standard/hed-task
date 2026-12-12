@@ -1,126 +1,106 @@
 (hedtsk_mismatch_negativity)=
 # Mismatch Negativity Task
 
-**HED task ID:** `hedtsk_mismatch_negativity`
-
 **Family:** [Oddball, vigilance and continuous performance tasks](families/oddball_and_vigilance.md)
 
 **Also known as:** MMN, Mismatch Negativity Paradigm, Mismatch Negativity
 
-Passive auditory oddball in which rare deviant sounds elicit a negative ERP around 150-250 ms, indexing pre-attentive auditory change detection.
-
-## Description
-
 Participants are passively exposed to repetitive acoustic stimuli (standard tones, 80%) occasionally interrupted by deviant tones (20%) differing in pitch, duration, or location. The MMN can be elicited without active attention. Recorded via EEG, the MMN appears as a negative deflection peaking at 100-250 ms after deviance onset at frontocentral sites. It reflects automatic, pre-attentive comparison between incoming input and a neural representation of the standard stimulus stored in sensory (echoic) memory. MMN is used as a biomarker of auditory processing capacity and has clinical applications in schizophrenia, coma prognosis, and language development research.
 
-## Game model
+## Base form
 
-The base form of the task, the one the inclusion test defines, as a game, in the terms
-of the [game vocabulary](vocabulary.md). [The task model](../task_model.md) explains the
-parts. A variant states only what it changes.
+What every variation of the task has. The terms of the game are defined in the
+[game vocabulary](vocabulary.md).
 
-- **Game type:** <a href="vocabulary.html#game-experience-passively">Experience passively</a> (`experience_passively`)
-- **Game rules:** the answers that differ from the defaults of the game type
-  - *What is the player told to do while it runs?* <a href="vocabulary.html#rule-experience-passively-instruction-none">none</a>
-  - *Is anything asked afterwards?* <a href="vocabulary.html#rule-experience-passively-report-after-none">none</a>
-- **Game motivators:**
-  - *Is there an incentive or motivating factor beyond being asked?* <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
-- **Game phases:** none beyond the game's own structure
-- **Game facets:**
-  - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>
-  - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-tones">tones</a>
-  - Task I/O device: <a href="vocabulary.html#facet-task-io-device-headphones">headphones</a>
-  - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
-  - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
-- **Settings:** <a href="vocabulary.html#setting-stimulus-similarity">stimulus similarity</a>, <a href="vocabulary.html#setting-target-probability">target probability</a>
-- **Material:** A repeated standard tone occasionally replaced by a deviant tone differing in pitch, duration, intensity or location.
-- **Combined with:** <a href="vocabulary.html#how-throughout">throughout</a>, <a href="vocabulary.html#game-experience-passively">experience passively</a> (The participant reads or watches a silent video while the sounds are ignored)
+- Does: A repetitive standard tone is occasionally replaced by a deviant tone differing in frequency, duration, or intensity. Participants typically ignore the sounds while reading or watching a silent video.
+- Game type: <a href="vocabulary.html#game-experience-passively">Experience passively</a>
+- Instruction: <a href="vocabulary.html#rule-experience-passively-instruction-none">none</a>
+- Report after: <a href="vocabulary.html#rule-experience-passively-report-after-none">none</a>
+- Incentive: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
+- Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
+- Settings: <a href="vocabulary.html#setting-stimulus-similarity">stimulus similarity</a>, <a href="vocabulary.html#setting-target-probability">target probability</a>
+- Material: A repeated standard tone occasionally replaced by a deviant tone differing in pitch, duration, intensity or location.
 
-## Inclusion test
+An experiment is an instance of the task when it has the base form, varies at least
+one of the variables and records at least one of the measures below.
 
-An experiment is an instance of this task when its procedure matches, it manipulates at
-least one of the listed variables, and it records at least one of the listed measures.
+- Varies:
+  - Deviant type (frequency, duration, intensity, phoneme, location; one or several per stream)
+  - Deviant probability
+  - Magnitude of deviance
+  - ISI
+  - Standard tone sequence (roving vs. fixed standard)
+- Measures:
+  - MMN amplitude and latency (deviant-minus-standard difference wave, peaking 100-250 ms)
+  - Scalp topography
 
-```{list-table}
-:widths: 15 85
-:header-rows: 0
+## Cognitive processes
 
-* - **Procedure**
-  - 1. A repetitive standard tone is occasionally replaced by a deviant tone differing in frequency, duration, or intensity.
-    2. Participants typically ignore the sounds while reading or watching a silent video.
-* - **Manipulations**
-  - - Deviant type (frequency, duration, intensity, phoneme, location; one or several per stream)
-    - Deviant probability
-    - Magnitude of deviance
-    - ISI
-    - Standard tone sequence (roving vs. fixed standard)
-* - **Measurements**
-  - - MMN amplitude and latency (deviant-minus-standard difference wave, peaking 100-250 ms)
-    - Scalp topography
-```
+Every variation of the task is designed to engage:
 
-## Variants
+- [Auditory perception](../processes/auditory_and_pre_attentive_deviance_processing.md#hed-auditory-perception)
+- [Auditory tone discrimination](../processes/auditory_and_pre_attentive_deviance_processing.md#hed-auditory-tone-discrimination)
+- [Pitch perception](../processes/auditory_and_pre_attentive_deviance_processing.md#hed-pitch-perception)
+- [Acoustic processing](../processes/auditory_and_pre_attentive_deviance_processing.md#hed-acoustic-processing)
 
-Attested forms of the task that change the participant's job: a rule, the phases, a
-second game combined in, or a change the vocabulary cannot yet code (said in the note).
-Each states only what differs from the base form above and inherits the rest. The
-identifier is `hedvar_<task>__<variant>`.
+Each variation lists the further processes it engages.
+
+## Variations
+
+The forms of the task that studies use, each described in full.
 
 ```{list-table}
-:widths: 22 33 15 30
+:widths: 20 40 40
 :header-rows: 1
 
-* - Name
-  - What differs
-  - Processes added
-  - Note
-* - Visual MMN (vMMN)
-
-    `hedvar_mismatch_negativity__visual_mmn_vmmn`
-  - stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>; stimulus type: <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>, <a href="vocabulary.html#facet-stimulus-type-faces">faces</a>; social aspect: <a href="vocabulary.html#facet-social-aspect-social-stimuli">social stimuli</a>; task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>; combined with: <a href="vocabulary.html#how-throughout">throughout</a>, <a href="vocabulary.html#game-respond-to-rule">respond to rule</a> (An unrelated central task occupies the participant while the visual stream is ignored)
-  - [Visual perception](../processes/face_and_object_perception.md#hed-visual-perception)
-  - The ignored stream is visual, shown at the edge of the screen while an unrelated central task occupies the participant.
-```
-
-## Versions
-
-Named ways of running the base form with the same job: another sense, material or
-device, or a named instrument. Each states only what differs from the base form and
-inherits the rest; a named instrument may differ in name only. A paper's task is
-compared with the base form or a variant, never with a version.
-
-```{list-table}
-:widths: 22 33 15 30
-:header-rows: 1
-
-* - Name
-  - What differs
-  - Processes added
-  - Note
-* - Location/Spatial MMN
-
-    `hedvar_mismatch_negativity__location_spatial_mmn`
-  - task I/O device: <a href="vocabulary.html#facet-task-io-device-headphones">headphones</a>, <a href="vocabulary.html#facet-task-io-device-loudspeaker">loudspeaker</a>
-  - -
-  - The deviant comes from a different direction, which may mean loudspeakers instead of headphones.
-* - Complex Pattern MMN
-
-    `hedvar_mismatch_negativity__complex_pattern_mmn`
-  - named form
-  - -
+* - Variation
+  - Description
+  - Variation differences
+* - <span id="variation-complex-pattern-mmn"></span>Complex Pattern MMN
   - The regularity is a multi-tone pattern (alternation, rising pair) and the deviant breaks the pattern although every individual tone is familiar.
-* - Multi-Feature MMN (Optimum)
-
-    `hedvar_mismatch_negativity__multi_feature_mmn_optimum`
-  - trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>, <a href="vocabulary.html#facet-trial-structure-interleaved-trials">interleaved trials</a>
-  - -
+  - - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>
+    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-tones">tones</a>
+    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-headphones">headphones</a>
+    - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
+    - Combined with: <a href="vocabulary.html#how-throughout">throughout</a>, <a href="vocabulary.html#game-experience-passively">experience passively</a> (The participant reads or watches a silent video while the sounds are ignored)
+* - <span id="variation-location-spatial-mmn"></span>Location/Spatial MMN
+  - The deviant comes from a different direction, which may mean loudspeakers instead of headphones.
+  - - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>
+    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-tones">tones</a>
+    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-headphones">headphones</a>, <a href="vocabulary.html#facet-task-io-device-loudspeaker">loudspeaker</a>
+    - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
+    - Combined with: <a href="vocabulary.html#how-throughout">throughout</a>, <a href="vocabulary.html#game-experience-passively">experience passively</a> (The participant reads or watches a silent video while the sounds are ignored)
+* - <span id="variation-mismatch-negativity-task-original-form"></span>Mismatch Negativity Task, original form
+  - Provisional record of the form the task record described before 2026-12-12; its name and description are still to be written.
+  - - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>
+    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-tones">tones</a>
+    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-headphones">headphones</a>
+    - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
+    - Combined with: <a href="vocabulary.html#how-throughout">throughout</a>, <a href="vocabulary.html#game-experience-passively">experience passively</a> (The participant reads or watches a silent video while the sounds are ignored)
+* - <span id="variation-multi-feature-mmn-optimum"></span>Multi-Feature MMN (Optimum)
   - Several deviant types alternate with the standard in one sequence so that all are collected in one short run.
-* - Phoneme/Speech MMN
-
-    `hedvar_mismatch_negativity__phoneme_speech_mmn`
-  - stimulus type: <a href="vocabulary.html#facet-stimulus-type-syllables">syllables</a>
-  - [Speech perception](../processes/language_comprehension_and_production.md#hed-speech-perception)
+  - - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>
+    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-tones">tones</a>
+    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-headphones">headphones</a>
+    - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>, <a href="vocabulary.html#facet-trial-structure-interleaved-trials">interleaved trials</a>
+    - Combined with: <a href="vocabulary.html#how-throughout">throughout</a>, <a href="vocabulary.html#game-experience-passively">experience passively</a> (The participant reads or watches a silent video while the sounds are ignored)
+* - <span id="variation-phoneme-speech-mmn"></span>Phoneme/Speech MMN
   - The standard and deviant are speech syllables rather than tones.
+  - - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>
+    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-syllables">syllables</a>
+    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-headphones">headphones</a>
+    - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
+    - Combined with: <a href="vocabulary.html#how-throughout">throughout</a>, <a href="vocabulary.html#game-experience-passively">experience passively</a> (The participant reads or watches a silent video while the sounds are ignored)
+    - Also engages: [Speech perception](../processes/language_comprehension_and_production.md#hed-speech-perception)
+* - <span id="variation-visual-mmn-vmmn"></span>Visual MMN (vMMN)
+  - The ignored stream is visual, shown at the edge of the screen while an unrelated central task occupies the participant.
+  - - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
+    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>, <a href="vocabulary.html#facet-stimulus-type-faces">faces</a>
+    - Social aspect: <a href="vocabulary.html#facet-social-aspect-social-stimuli">social stimuli</a>
+    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>
+    - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
+    - Combined with: <a href="vocabulary.html#how-throughout">throughout</a>, <a href="vocabulary.html#game-respond-to-rule">respond to rule</a> (An unrelated central task occupies the participant while the visual stream is ignored)
+    - Also engages: [Visual perception](../processes/face_and_object_perception.md#hed-visual-perception)
 ```
 
 ## Studies compared with this task
@@ -156,4 +136,17 @@ This task is designed to engage the following processes:
 ## External links
 
 - CogPO: Auditory Oddball Paradigm (close match)
+
+### Datasets
+
+Datasets on [NEMAR](https://nemar.org) that run the task, from the task models of their papers:
+
+- ERP CORE: [10.82901/nemar.nm000132](https://doi.org/10.82901/nemar.nm000132)
+- Cognitive Electrophysiology in Socioeconomic Context in Adulthood: [10.82901/nemar.on005863](https://doi.org/10.82901/nemar.on005863)
+- Cognitive Electrophysiology in Socioeconomic Context in Adulthood: An EEG dataset: [10.82901/nemar.on006018](https://doi.org/10.82901/nemar.on006018)
+- PURSUE MMN Auditory Oddball: [10.82901/nemar.on007069](https://doi.org/10.82901/nemar.on007069)
+
+Datasets that may run the task, not yet checked:
+
+- Magnetoencephalographic (MEG) Pitch and Duration Mismatch Negativity (MMN) in First-Episode Psychosis: [10.82901/nemar.on004837](https://doi.org/10.82901/nemar.on004837)
 

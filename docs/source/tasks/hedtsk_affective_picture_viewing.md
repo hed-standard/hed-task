@@ -1,84 +1,72 @@
 (hedtsk_affective_picture_viewing)=
 # Affective Picture Viewing Task
 
-**HED task ID:** `hedtsk_affective_picture_viewing`
-
 **Family:** [Emotion elicitation and regulation tasks](families/emotion.md)
 
 **Also known as:** IAPS Viewing, Passive Viewing Task
 
-Passive or instructed viewing of emotionally valenced images (IAPS, GAPED, NAPS, OASIS) while physiological, neural, or rating responses to valence and arousal are recorded.
-
-## Description
-
 Participants passively view color photographs from the International Affective Picture System (IAPS), a validated database of 1,182 images varying in emotional valence (pleasant, unpleasant, neutral) and arousal (calm to exciting). Images are presented for 3-5 seconds each without requiring an overt response. Post-viewing, participants rate valence and arousal on 9-point scales. The task serves as a standardized emotion elicitation tool in neuroimaging, consistently activating amygdala (for high-arousal images), visual cortex (enhanced processing of emotional stimuli), and prefrontal regions.
 
-## Game model
+## Base form
 
-The base form of the task, the one the inclusion test defines, as a game, in the terms
-of the [game vocabulary](vocabulary.md). [The task model](../task_model.md) explains the
-parts. A variant states only what it changes.
+What every variation of the task has. The terms of the game are defined in the
+[game vocabulary](vocabulary.md).
 
-- **Game type:** <a href="vocabulary.html#game-experience-passively">Experience passively</a> (`experience_passively`)
-- **Game rules:** every rule takes the default of the game type
-- **Game motivators:**
-  - *Is there an incentive or motivating factor beyond being asked?* <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
-- **Game phases:** none beyond the game's own structure
-- **Game facets:**
-  - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
-  - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-pictures">pictures</a>
-  - Emotional aspect: <a href="vocabulary.html#facet-emotional-aspect-explicit-emotion-task">explicit emotion task</a>, <a href="vocabulary.html#facet-emotional-aspect-emotional-stimuli">emotional stimuli</a>
-  - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
-  - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
-  - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
-- **Material:** Color photographs from a validated set such as the International Affective Picture System, varying in emotional valence (pleasant, unpleasant, neutral) and arousal.
+- Does: Participants view emotionally valenced images (e.g., IAPS) presented for several seconds each. Participants may rate valence and arousal or simply view while physiological signals are recorded.
+- Game type: <a href="vocabulary.html#game-experience-passively">Experience passively</a>
+- Instruction: <a href="vocabulary.html#rule-experience-passively-instruction-attend">attend</a>
+- Report after: <a href="vocabulary.html#rule-experience-passively-report-after-rating">rating</a>
+- Incentive: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
+- Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
+- Stimulus type: <a href="vocabulary.html#facet-stimulus-type-pictures">pictures</a>
+- Emotional aspect: <a href="vocabulary.html#facet-emotional-aspect-explicit-emotion-task">explicit emotion task</a>, <a href="vocabulary.html#facet-emotional-aspect-emotional-stimuli">emotional stimuli</a>
+- Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
+- Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
+- Material: Color photographs from a validated set such as the International Affective Picture System, varying in emotional valence (pleasant, unpleasant, neutral) and arousal.
 
-## Inclusion test
+An experiment is an instance of the task when it has the base form, varies at least
+one of the variables and records at least one of the measures below.
 
-An experiment is an instance of this task when its procedure matches, it manipulates at
-least one of the listed variables, and it records at least one of the listed measures.
+- Varies:
+  - Emotional valence (positive, negative, neutral) and arousal level of the images
+  - Viewing instructions (passive, reappraise, suppress)
+  - Picture selection (single discrete emotion per block vs. mixed valence and arousal)
+- Measures:
+  - Subjective valence and arousal ratings (SAM)
+  - Skin conductance
+  - Startle reflex magnitude
+  - Corrugator and zygomatic EMG
+  - ERP components (LPP)
+  - FMRI amygdala/PFC activation
 
-```{list-table}
-:widths: 15 85
-:header-rows: 0
+## Cognitive processes
 
-* - **Procedure**
-  - 1. Participants view emotionally valenced images (e.g., IAPS) presented for several seconds each.
-    2. Participants may rate valence and arousal or simply view while physiological signals are recorded.
-* - **Manipulations**
-  - - Emotional valence (positive, negative, neutral) and arousal level of the images
-    - Viewing instructions (passive, reappraise, suppress)
-    - Picture selection (single discrete emotion per block vs. mixed valence and arousal)
-* - **Measurements**
-  - - Subjective valence and arousal ratings (SAM)
-    - Skin conductance
-    - Startle reflex magnitude
-    - Corrugator and zygomatic EMG
-    - ERP components (LPP)
-    - fMRI amygdala/PFC activation
-```
+Every variation of the task is designed to engage:
 
-## Versions
+- [Emotion recognition](../processes/emotion_perception_and_regulation.md#hed-emotion-recognition)
+- [Emotion regulation](../processes/emotion_perception_and_regulation.md#hed-emotion-regulation)
+- [Visual perception](../processes/face_and_object_perception.md#hed-visual-perception)
+- [Selective attention](../processes/selective_and_sustained_attention.md#hed-selective-attention)
+- [Approach motivation](../processes/reward_anticipation_and_motivation.md#hed-approach-motivation)
+- [Avoidance motivation](../processes/reward_anticipation_and_motivation.md#hed-avoidance-motivation)
 
-Named ways of running the base form with the same job: another sense, material or
-device, or a named instrument. Each states only what differs from the base form and
-inherits the rest; a named instrument may differ in name only. A paper's task is
-compared with the base form or a variant, never with a version.
+## Variations
+
+The forms of the task that studies use, each described in full.
 
 ```{list-table}
-:widths: 22 33 15 30
+:widths: 20 40 40
 :header-rows: 1
 
-* - Name
-  - What differs
-  - Processes added
-  - Note
-* - Category-Specific Selection
-
-    `hedvar_affective_picture_viewing__category_specific_selection`
-  - trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>, <a href="vocabulary.html#facet-trial-structure-blocked-trials">blocked trials</a>
-  - -
+* - Variation
+  - Description
+  - Variation differences
+* - <span id="variation-affective-picture-viewing-task-original-form"></span>Affective Picture Viewing Task, original form
+  - Provisional record of the form the task record described before 2026-12-12; its name and description are still to be written.
+  - - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
+* - <span id="variation-category-specific-selection"></span>Category-Specific Selection
   - Pictures are chosen to evoke one discrete emotion at a time and shown in blocks of a single emotion instead of a mixed valence-by-arousal set.
+  - - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>, <a href="vocabulary.html#facet-trial-structure-blocked-trials">blocked trials</a>
 ```
 
 ## Studies compared with this task

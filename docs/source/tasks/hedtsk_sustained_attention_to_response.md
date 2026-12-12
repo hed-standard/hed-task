@@ -1,130 +1,128 @@
 (hedtsk_sustained_attention_to_response)=
 # Sustained Attention to Response Task
 
-**HED task ID:** `hedtsk_sustained_attention_to_response`
-
 **Family:** [Response inhibition and stopping tasks](families/response_inhibition.md) (also [Oddball, vigilance and continuous performance tasks](families/oddball_and_vigilance.md), [Spontaneous thought tasks](families/spontaneous_thought.md))
 
 **Also known as:** SART, Sustained Attention to Response
 
-Speeded responses to frequent non-targets with withholding on rare targets; commission errors and RT variability index sustained attention lapses.
-
-## Description
-
 The Sustained Attention to Response Task is a Go/No-Go variant specifically designed to measure sustained attention failures and mind-wandering. Participants respond (button press) to every digit presented (1-9) except for one designated target digit (typically "3"), to which they must withhold their response. Digits are presented at a fixed rate (e.g., every 1150 ms), and the high frequency of Go responses (89%) creates a monotonous, routinized response pattern that promotes attentional lapses. Errors of commission (responding to the No-Go target) serve as the primary index of attention failure. The SART has become the standard behavioral measure for studying mind-wandering, task-unrelated thought, and attentional lapses.
 
-## Game model
+## Base form
 
-The base form of the task, the one the inclusion test defines, as a game, in the terms
-of the [game vocabulary](vocabulary.md). [The task model](../task_model.md) explains the
-parts. A variant states only what it changes.
+What every variation of the task has. The terms of the game are defined in the
+[game vocabulary](vocabulary.md).
 
-- **Game type:** <a href="vocabulary.html#game-respond-to-rule">Respond under a rule</a> (`respond_to_rule`)
-- **Game rules:** the answers that differ from the defaults of the game type
-  - *Must the player ever hold back?* <a href="vocabulary.html#rule-respond-to-rule-response-demand-withhold-on-some">withhold on some</a>
-- **Game motivators:**
-  - *Is there an incentive or motivating factor beyond being asked?* <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
-- **Game phases:** none beyond the game's own structure
-- **Game facets:**
-  - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
-  - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-numbers">numbers</a>
-  - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
-  - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
-  - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
-- **Settings:** <a href="vocabulary.html#setting-number-of-targets">number of targets</a>, <a href="vocabulary.html#setting-session-duration">session duration</a>
-- **Material:** Single digits 1-9 shown one at a time at a fixed rate, one of them (typically 3) the no-go target.
+- Does: Single digits (1-9) are presented one at a time. Participants respond to every digit except a designated target (typically 3). The high go-probability induces a prepotent response tendency.
+- Game type: <a href="vocabulary.html#game-respond-to-rule">Respond under a rule</a>
+- Response demand: Depends on the variation
+- Rule asks: Depends on the variation
+- Rule source: <a href="vocabulary.html#rule-respond-to-rule-rule-source-instructed">instructed</a>
+- Rule stability: Depends on the variation
+- Stream: Depends on the variation
+- Target stimulus rate: <a href="vocabulary.html#rule-respond-to-rule-target-stimulus-rate-frequent">frequent</a>
+- Incentive: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
+- Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
+- Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
+- Settings: <a href="vocabulary.html#setting-number-of-targets">number of targets</a>, <a href="vocabulary.html#setting-session-duration">session duration</a>
+- Material: Single digits 1-9 shown one at a time at a fixed rate, one of them (typically 3) the no-go target.
 
-## Inclusion test
+An experiment is an instance of the task when it has the base form, varies at least
+one of the variables and records at least one of the measures below.
 
-An experiment is an instance of this task when its procedure matches, it manipulates at
-least one of the listed variables, and it records at least one of the listed measures.
+- Varies:
+  - Target digit identity
+  - Fixed vs. random digit sequences
+  - ISI
+  - Session duration
+  - Added thought probes during the task
+  - Stimulus type (shapes, colors or oriented lines vs. digits)
+  - Response rule (switching during the run vs. fixed)
+  - Number of withhold items (multiple targets vs. one)
+- Measures:
+  - Commission errors (responses to the no-go target)
+  - Omission errors
+  - RT variability
+  - Thought-probe responses (mind wandering frequency)
 
-```{list-table}
-:widths: 15 85
-:header-rows: 0
+## Cognitive processes
 
-* - **Procedure**
-  - 1. Single digits (1-9) are presented one at a time.
-    2. Participants respond to every digit except a designated target (typically 3).
-    3. The high go-probability induces a prepotent response tendency.
-* - **Manipulations**
-  - - Target digit identity
-    - Fixed vs. random digit sequences
-    - ISI
-    - Session duration
-    - Added thought probes during the task
-    - Stimulus type (shapes, colors or oriented lines vs. digits)
-    - Response rule (switching during the run vs. fixed)
-    - Number of withhold items (multiple targets vs. one)
-* - **Measurements**
-  - - Commission errors (responses to the no-go target)
-    - Omission errors
-    - RT variability
-    - Thought-probe responses (mind wandering frequency)
-```
+Every variation of the task is designed to engage:
 
-## Variants
+- [Sustained attention](../processes/selective_and_sustained_attention.md#hed-sustained-attention)
+- [Response inhibition](../processes/inhibitory_control_and_conflict_monitoring.md#hed-response-inhibition)
+- [Spontaneous thought](../processes/awareness_agency_and_metacognition.md#hed-mind-wandering)
+- [Self-monitoring](../processes/awareness_agency_and_metacognition.md#hed-self-monitoring)
+- [Metacognitive monitoring](../processes/awareness_agency_and_metacognition.md#hed-metacognitive-monitoring)
 
-Attested forms of the task that change the participant's job: a rule, the phases, a
-second game combined in, or a change the vocabulary cannot yet code (said in the note).
-Each states only what differs from the base form above and inherits the rest. The
-identifier is `hedvar_<task>__<variant>`.
+Each variation lists the further processes it engages.
+
+## Variations
+
+The forms of the task that studies use, each described in full.
 
 ```{list-table}
-:widths: 22 33 15 30
+:widths: 20 40 40
 :header-rows: 1
 
-* - Name
-  - What differs
-  - Processes added
-  - Note
-* - SART with Thought Probes
-
-    `hedvar_sustained_attention_to_response__sart_with_thought_probes`
-  - combined with: <a href="vocabulary.html#how-inserted">inserted</a>, <a href="vocabulary.html#game-report-on-self">report on self</a> (A thought probe interrupts the stream)
-  - -
-  - At unpredictable points the stream pauses and the participant reports what they were just thinking, inserting a self-report into the ongoing task.
-* - Sustained Attention Task with Response Switching
-
-    `hedvar_sustained_attention_to_response__sustained_attention_task_with_response_switching`
-  - rule stability: <a href="vocabulary.html#rule-respond-to-rule-rule-stability-switches-on-cue">switches on cue</a>
-  - [Set shifting](../processes/cognitive_flexibility_and_higher_order_executive_function.md#hed-set-shifting)
-  - The key-press rule changes periodically during the run, so the participant tracks the current rule while still withholding on the rare item.
-* - Sustained Attention with Clock Task
-
-    `hedvar_sustained_attention_to_response__sustained_attention_with_clock`
-  - stimulus type: <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>; trial structure: <a href="vocabulary.html#facet-trial-structure-continuous-recording">continuous recording</a>; rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-detect">detect</a>; response demand: <a href="vocabulary.html#rule-respond-to-rule-response-demand-always-respond">always respond</a>; stream: <a href="vocabulary.html#rule-respond-to-rule-stream-continuous">continuous</a>
-  - -
-  - A clock hand advances in regular jumps and the participant presses only when it double-jumps, a continuous detection task with a rare target rather than a go/no-go stream (this is the Mackworth Clock, arguably a different task listed as a variation).
-```
-
-## Versions
-
-Named ways of running the base form with the same job: another sense, material or
-device, or a named instrument. Each states only what differs from the base form and
-inherits the rest; a named instrument may differ in name only. A paper's task is
-compared with the base form or a variant, never with a version.
-
-```{list-table}
-:widths: 22 33 15 30
-:header-rows: 1
-
-* - Name
-  - What differs
-  - Processes added
-  - Note
-* - Perceptual SART
-
-    `hedvar_sustained_attention_to_response__perceptual_sart`
-  - stimulus type: <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>
-  - -
-  - Shapes, colors or oriented lines replace the digits, with one of them as the withhold item.
-* - Child-Adapted SART
-
-    `hedvar_sustained_attention_to_response__child_adapted_sart`
-  - stimulus type: <a href="vocabulary.html#facet-stimulus-type-pictures">pictures</a>; population: <a href="vocabulary.html#facet-population-children">children</a>
-  - -
+* - Variation
+  - Description
+  - Variation differences
+* - <span id="variation-child-adapted-sart"></span>Child-Adapted SART
   - Pictures of animals or objects replace the digits and the pace is slowed for children.
+  - - Response demand: <a href="vocabulary.html#rule-respond-to-rule-response-demand-withhold-on-some">withhold on some</a>
+    - Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-classify">classify</a>
+    - Rule stability: <a href="vocabulary.html#rule-respond-to-rule-rule-stability-fixed">fixed</a>
+    - Stream: <a href="vocabulary.html#rule-respond-to-rule-stream-discrete-trials">discrete trials</a>
+    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-pictures">pictures</a>
+    - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
+    - Population: <a href="vocabulary.html#facet-population-children">children</a>
+* - <span id="variation-perceptual-sart"></span>Perceptual SART
+  - Shapes, colors or oriented lines replace the digits, with one of them as the withhold item.
+  - - Response demand: <a href="vocabulary.html#rule-respond-to-rule-response-demand-withhold-on-some">withhold on some</a>
+    - Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-classify">classify</a>
+    - Rule stability: <a href="vocabulary.html#rule-respond-to-rule-rule-stability-fixed">fixed</a>
+    - Stream: <a href="vocabulary.html#rule-respond-to-rule-stream-discrete-trials">discrete trials</a>
+    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>
+    - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
+    - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
+* - <span id="variation-sart-with-thought-probes"></span>SART with Thought Probes
+  - At unpredictable points the stream pauses and the participant reports what they were just thinking, inserting a self-report into the ongoing task.
+  - - Response demand: <a href="vocabulary.html#rule-respond-to-rule-response-demand-withhold-on-some">withhold on some</a>
+    - Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-classify">classify</a>
+    - Rule stability: <a href="vocabulary.html#rule-respond-to-rule-rule-stability-fixed">fixed</a>
+    - Stream: <a href="vocabulary.html#rule-respond-to-rule-stream-discrete-trials">discrete trials</a>
+    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-numbers">numbers</a>
+    - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
+    - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
+    - Combined with: <a href="vocabulary.html#how-inserted">inserted</a>, <a href="vocabulary.html#game-report-on-self">report on self</a> (A thought probe interrupts the stream)
+* - <span id="variation-sustained-attention-task-with-response-switching"></span>Sustained Attention Task with Response Switching
+  - The key-press rule changes periodically during the run, so the participant tracks the current rule while still withholding on the rare item.
+  - - Response demand: <a href="vocabulary.html#rule-respond-to-rule-response-demand-withhold-on-some">withhold on some</a>
+    - Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-classify">classify</a>
+    - Rule stability: <a href="vocabulary.html#rule-respond-to-rule-rule-stability-switches-on-cue">switches on cue</a>
+    - Stream: <a href="vocabulary.html#rule-respond-to-rule-stream-discrete-trials">discrete trials</a>
+    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-numbers">numbers</a>
+    - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
+    - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
+    - Also engages: [Set shifting](../processes/cognitive_flexibility_and_higher_order_executive_function.md#hed-set-shifting)
+* - <span id="variation-sustained-attention-to-response-task-original-form"></span>Sustained Attention to Response Task, original form
+  - Provisional record of the form the task record described before 2026-12-12; its name and description are still to be written.
+  - - Response demand: <a href="vocabulary.html#rule-respond-to-rule-response-demand-withhold-on-some">withhold on some</a>
+    - Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-classify">classify</a>
+    - Rule stability: <a href="vocabulary.html#rule-respond-to-rule-rule-stability-fixed">fixed</a>
+    - Stream: <a href="vocabulary.html#rule-respond-to-rule-stream-discrete-trials">discrete trials</a>
+    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-numbers">numbers</a>
+    - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
+    - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
+* - <span id="variation-sustained-attention-with-clock-task"></span>Sustained Attention with Clock Task
+  - A clock hand advances in regular jumps and the participant presses only when it double-jumps, a continuous detection task with a rare target rather than a go/no-go stream (this is the Mackworth Clock, arguably a different task listed as a variation).
+  - - Response demand: <a href="vocabulary.html#rule-respond-to-rule-response-demand-always-respond">always respond</a>
+    - Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-detect">detect</a>
+    - Rule stability: <a href="vocabulary.html#rule-respond-to-rule-rule-stability-fixed">fixed</a>
+    - Stream: <a href="vocabulary.html#rule-respond-to-rule-stream-continuous">continuous</a>
+    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>
+    - Trial structure: <a href="vocabulary.html#facet-trial-structure-continuous-recording">continuous recording</a>
+    - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
 ```
 
 ## Studies compared with this task
@@ -162,4 +160,10 @@ This task is designed to engage the following processes:
 - Cognitive Atlas: [sustained attention to response task](https://www.cognitiveatlas.org/task/id/trm_4da86cfe8cf1b)
 
 - CogPO: [Go/No-Go Paradigm](http://www.wiki.cogpo.org/index.php?title=Go%2FNo-Go_Paradigm) (close match)
+
+### Datasets
+
+Datasets on [NEMAR](https://nemar.org) that run the task, from the task models of their papers:
+
+- Executive Functionning Study for Assessing the Effect of Neurofeedback: [10.82901/nemar.on004350](https://doi.org/10.82901/nemar.on004350)
 

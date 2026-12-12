@@ -1,88 +1,69 @@
 (hedtsk_remote_associates)=
 # Remote Associates Task
 
-**HED task ID:** `hedtsk_remote_associates`
-
 **Family:** [Rule use, planning and reasoning tasks](families/executive_and_reasoning.md) (also [Language comprehension and production tasks](families/language.md))
 
 **Also known as:** Remote Associates Test, RAT, Remote Associates
 
-Three cue words linked to a single fourth word; solution rate and solution time index semantic search and insight.
-
-## Description
-
 The Remote Associates Test measures creative thinking through convergent semantic association. On each trial, participants are given three seemingly unrelated words (e.g., "cottage," "Swiss," "cake") and must find a single word that connects all three (answer: "cheese"). The task requires searching semantic memory broadly, suppressing dominant but incorrect associations, and recognizing the linking concept. RAT performance correlates with measures of creativity, insight problem-solving, and divergent thinking. The task has also been used to study the "Aha!" moment - the subjective experience of sudden insight - and its neural correlates in the right anterior superior temporal gyrus.
 
-## Game model
+## Base form
 
-The base form of the task, the one the inclusion test defines, as a game, in the terms
-of the [game vocabulary](vocabulary.md). [The task model](../task_model.md) explains the
-parts. A variant states only what it changes.
+What every variation of the task has. The terms of the game are defined in the
+[game vocabulary](vocabulary.md).
 
-- **Game type:** <a href="vocabulary.html#game-solve-problem">Solve a puzzle</a> (`solve_problem`)
-- **Game rules:** none are defined for this game type
-- **Game motivators:**
-  - *Is there an incentive or motivating factor beyond being asked?* <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
-- **Game phases:** none beyond the game's own structure
-- **Game facets:**
-  - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
-  - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-words">words</a>
-  - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
-  - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>, <a href="vocabulary.html#facet-trial-structure-deadline-trials">deadline trials</a>
-  - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
-- **Settings:** <a href="vocabulary.html#setting-number-of-trials">number of trials</a>
-- **Material:** Sets of three words (such as cottage, Swiss, cake) that each form a compound or phrase with one solution word, of varying associative strength.
+- Does: Three seemingly unrelated words are presented (e.g., PINE, CRAB, SAUCE). Participants find a single word that forms a compound or common phrase with each (APPLE).
+- Game type: <a href="vocabulary.html#game-solve-problem">Solve a puzzle</a>
+- Incentive: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
+- Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
+- Stimulus type: <a href="vocabulary.html#facet-stimulus-type-words">words</a>
+- Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
+- Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
+- Settings: <a href="vocabulary.html#setting-number-of-trials">number of trials</a>
+- Material: Sets of three words (such as cottage, Swiss, cake) that each form a compound or phrase with one solution word, of varying associative strength.
 
-## Inclusion test
+An experiment is an instance of the task when it has the base form, varies at least
+one of the variables and records at least one of the measures below.
 
-An experiment is an instance of this task when its procedure matches, it manipulates at
-least one of the listed variables, and it records at least one of the listed measures.
+- Varies:
+  - Item difficulty (associative strength of solution to each cue)
+  - Number of items
+  - Time limit
+  - Hint or masked prime before the item
+- Measures:
+  - Number correct
+  - RT to solution
+  - Solution probability as a function of associative strength
 
-```{list-table}
-:widths: 15 85
-:header-rows: 0
+## Cognitive processes
 
-* - **Procedure**
-  - 1. Three seemingly unrelated words are presented (e.g., PINE, CRAB, SAUCE).
-    2. Participants find a single word that forms a compound or common phrase with each (APPLE).
-* - **Manipulations**
-  - - Item difficulty (associative strength of solution to each cue)
-    - Number of items
-    - Time limit
-    - Hint or masked prime before the item
-* - **Measurements**
-  - - Number correct
-    - RT to solution
-    - Solution probability as a function of associative strength
-```
+Every variation of the task is designed to engage:
 
-## Versions
+- [Insight](../processes/reasoning_and_problem_solving.md#hed-insight)
+- [Semantic processing](../processes/language_comprehension_and_production.md#hed-semantic-processing)
+- [Semantic knowledge](../processes/language_comprehension_and_production.md#hed-semantic-knowledge)
+- [Lexical access](../processes/language_comprehension_and_production.md#hed-lexical-access)
 
-Named ways of running the base form with the same job: another sense, material or
-device, or a named instrument. Each states only what differs from the base form and
-inherits the rest; a named instrument may differ in name only. A paper's task is
-compared with the base form or a variant, never with a version.
+## Variations
+
+The forms of the task that studies use, each described in full.
 
 ```{list-table}
-:widths: 22 33 15 30
+:widths: 20 40 40
 :header-rows: 1
 
-* - Name
-  - What differs
-  - Processes added
-  - Note
-* - Compound RAT (CRAT)
-
-    `hedvar_remote_associates__compound_rat_crat`
-  - named form
-  - -
+* - Variation
+  - Description
+  - Variation differences
+* - <span id="variation-compound-rat-crat"></span>Compound RAT (CRAT)
   - Items are restricted to those whose answer forms a compound word or phrase with each cue, rather than being related by meaning alone.
-* - Timed vs. Untimed RAT
-
-    `hedvar_remote_associates__timed_vs_untimed_rat`
-  - trial structure: <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self paced trials</a>
-  - -
+  - - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>, <a href="vocabulary.html#facet-trial-structure-deadline-trials">deadline trials</a>
+* - <span id="variation-remote-associates-task-original-form"></span>Remote Associates Task, original form
+  - Provisional record of the form the task record described before 2026-12-12; its name and description are still to be written.
+  - - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>, <a href="vocabulary.html#facet-trial-structure-deadline-trials">deadline trials</a>
+* - <span id="variation-timed-vs-untimed-rat"></span>Timed vs. Untimed RAT
   - Items are given with no time limit in one arm, sometimes with a break before unsolved items are retried, so the time-limit constraint is removed.
+  - - Trial structure: <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self paced trials</a>
 ```
 
 ## Cognitive processes

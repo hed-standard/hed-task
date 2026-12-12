@@ -12,8 +12,8 @@ its **versions**, which run the same job another way. Each states only how it di
 from the base form. Everything else about how studies vary a task goes
 into the inclusion test as a manipulation or as an optional procedure step. This page
 gives the rules for each, the rule for when a form becomes a task of its own, and the
-policies for the borderline cases. The task catalog has {{ n_variants }} variants and
-{{ n_versions }} versions over {{ n_tasks }} tasks. Every value named below is defined on the generated
+policies for the borderline cases. The task catalog has {{ n_variants }} variants over
+{{ n_tasks }} tasks. Every value named below is defined on the generated
 [game vocabulary](../../tasks/vocabulary.md) page, and each task page shows its
 base form under "Game model".
 
@@ -26,7 +26,7 @@ settings studies choose, describes the material in a sentence, and lists any gam
 task is combined with. [The task model](../../task_model.md) defines each part and
 works through examples; this section used to hold that account.
 
-The [Stroop Color-Word Task](../../tasks/hedtsk_stroop_color_word.md) is a game of
+The [Stroop Color-Word Task](../../tasks/hedtsk_stroop.md) is a game of
 responding under a rule. It states one rule, that an irrelevant dimension competes with
 the correct response; its motivator is instructions only; it names no phase; its facets
 are a visual stimulus made of words, on a computer screen with a microphone, in
@@ -37,16 +37,16 @@ material is "Color words (RED, BLUE) printed in ink of a matching or a different
 ## 4.2 What a variant and a version are
 
 A **variant** or a **version** is an attested form of a task that a whole study uses,
-and that either differs from the base form in something the record can state or is a
-named published instrument. The record can state a different facet value, a different
+and that differs from the base form in something the record can state. The record can
+state a different facet value, a different
 rule answer, a different motivator, a phase, a combined game, or a cognitive process the
 form engages in addition to the base form's. Each record says which it is in its
 `kind`:
 
 - a **variant** changes the participant's job: a rule answer, a motivator, the phases,
   a combined game, or a change of job the vocabulary cannot yet code, said in the note;
-- a **version** keeps the job and changes only the delivery (the facets), or is a named
-  instrument. A version states no rule, motivator, phase or combined game.
+- a **version** keeps the job and changes only the delivery (the facets). A version
+  states no rule, motivator, phase or combined game.
 
 The base form leaves a facet open when the same job is standard in more than one
 sense or with more than one kind of material, as the oddball, n-back, continuous
@@ -79,9 +79,9 @@ its variant Prosaccade (Control Condition) states the default answer, that the
 participant responds on every trial in the ordinary way: "The same display but the
 participant looks toward the cue, so the opposite-response demand is dropped."
 
-A named instrument is a version even when it changes nothing the record can state. Its
-note says what it is, as for the Short Form WCST (64 Cards): "A named instrument using
-only the first 64 cards with the same rules and scoring."
+A named edition of a task, a published package that differs from the base form only in
+its items, length or norms, such as the Short Form WCST (64 Cards), is not a form. Its
+name is one of the task's aliases.
 
 (task-criteria-4-3)=
 ## 4.3 What is not a variant
@@ -160,11 +160,11 @@ chooses, which is what a setting records.
 (task-criteria-4-5-3)=
 ### 4.5.3 Child and developmental versions
 
-A version for children is a variant when its procedure or its stimuli change, or when
-it is a named published instrument. It states the population facet together with
-whatever else changes. Child ANT is an example: "Cartoon fish replace the arrows,
-trials are slower, feedback is given and the task is framed as feeding the fish." The
-RMET Child Version is kept as a named instrument. Testing children with an unchanged
+A version for children is a variant when its procedure or its stimuli change. It
+states the population facet together with whatever else changes. Child ANT is an
+example: "Cartoon fish replace the arrows, trials are slower, feedback is given and the
+task is framed as feeding the fish." A named edition for children, such as the RMET
+Child Version, is an alias of the task. Testing children with an unchanged
 task is not a variant, and a stimulus set swapped only for age-appropriateness, with
 the procedure unchanged, is not one either.
 

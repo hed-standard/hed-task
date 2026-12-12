@@ -1,149 +1,168 @@
 (hedtsk_go_no_go)=
 # Go/No-Go Task
 
-**HED task ID:** `hedtsk_go_no_go`
-
 **Family:** [Response inhibition and stopping tasks](families/response_inhibition.md)
 
 **Also known as:** GNG, Go No-Go, Go/No-Go
 
-Responses required to frequent "go" stimuli must be withheld on rare "no-go" stimuli; commission errors and N2/P3 ERPs index response inhibition.
-
-## Description
-
 The Go/No-Go Task measures response inhibition by requiring participants to respond quickly to frequent "go" stimuli while withholding responses to infrequent "no-go" stimuli. The typical ratio is 70-80% go and 20-30% no-go trials, creating a strong prepotent tendency to respond. Performance is measured by go-trial RT (engagement), go-trial accuracy (compliance), and no-go accuracy / false alarm rate (inhibitory control). The task is simpler than the Stop-Signal task as it measures the ability to withhold (rather than cancel) a response.
 
-## Game model
+## Base form
 
-The base form of the task, the one the inclusion test defines, as a game, in the terms
-of the [game vocabulary](vocabulary.md). [The task model](../task_model.md) explains the
-parts. A variant states only what it changes.
+What every variation of the task has. The terms of the game are defined in the
+[game vocabulary](vocabulary.md).
 
-- **Game type:** <a href="vocabulary.html#game-respond-to-rule">Respond under a rule</a> (`respond_to_rule`)
-- **Game rules:** the answers that differ from the defaults of the game type
-  - *Must the player ever hold back?* <a href="vocabulary.html#rule-respond-to-rule-response-demand-withhold-on-some">withhold on some</a>
-- **Game motivators:**
-  - *Is there an incentive or motivating factor beyond being asked?* <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
-- **Game phases:** none beyond the game's own structure
-- **Game facets:**
-  - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
-  - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-letters">letters</a>
-  - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
-  - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>, <a href="vocabulary.html#facet-trial-structure-deadline-trials">deadline trials</a>
-  - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
-- **Settings:** <a href="vocabulary.html#setting-target-probability">target probability</a>
-- **Material:** A series of single stimuli, typically letters, of which 70-80% are go items and the rest no-go items.
+- Does: Items appear one at a time. The participant responds quickly to go items and withholds the response to no-go items, which are less frequent.
+- Compares: Trials on which the participant must hold back (no-go) against trials on which they respond (go).
+- Game type: <a href="vocabulary.html#game-respond-to-rule">Respond under a rule</a>
+- Competitor: Depends on the variation
+- Cue: Depends on the variation
+- Response demand: <a href="vocabulary.html#rule-respond-to-rule-response-demand-withhold-on-some">withhold on some</a>
+- Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-classify">classify</a>
+- Rule source: <a href="vocabulary.html#rule-respond-to-rule-rule-source-instructed">instructed</a>
+- Rule stability: Depends on the variation
+- Stream: <a href="vocabulary.html#rule-respond-to-rule-stream-discrete-trials">discrete trials</a>
+- Target stimulus rate: <a href="vocabulary.html#rule-respond-to-rule-target-stimulus-rate-frequent">frequent</a>
+- Incentive: Depends on the variation
+- Sign: Depends on the variation
+- Earned by: Depends on the variation
+- What: Depends on the variation
+- Real: Depends on the variation
+- Settings: <a href="vocabulary.html#setting-target-probability">target probability</a>
 
-## Inclusion test
+An experiment is an instance of the task when it has the base form, varies at least
+one of the variables and records at least one of the measures below.
 
-An experiment is an instance of this task when its procedure matches, it manipulates at
-least one of the listed variables, and it records at least one of the listed measures.
+- Varies:
+  - Go/No-Go ratio (typically 70:30 or 80:20)
+  - ISI
+  - Stimulus type
+  - Response deadline
+  - Incentive cue and outcome (win vs. avoid loss, by action)
+  - Cue before each stimulus (predicting go or no-go)
+  - Flankers around the go or no-go item
+  - Reversal of go and no-go roles (signaled vs. unsignaled)
+  - Number of go and no-go stimuli (mapping size)
+- Measures:
+  - Commission errors (false alarms to No-Go)
+  - Omission errors
+  - Go RT
+  - No-Go N2 and P3 ERP components
+
+## Cognitive processes
+
+Every variation of the task is designed to engage:
+
+- [Response inhibition](../processes/inhibitory_control_and_conflict_monitoring.md#hed-response-inhibition)
+- [Selective attention](../processes/selective_and_sustained_attention.md#hed-selective-attention)
+- [Sustained attention](../processes/selective_and_sustained_attention.md#hed-sustained-attention)
+- [Conflict monitoring](../processes/inhibitory_control_and_conflict_monitoring.md#hed-conflict-monitoring)
+- [Response selection](../processes/motor_preparation_timing_and_execution.md#hed-response-selection)
+
+Each variation lists the further processes it engages.
+
+## Variations
+
+The forms of the task that studies use, each described in full.
+
+Every variation listed here also has, beyond the base form:
+
+- Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
+- Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
 
 ```{list-table}
-:widths: 15 85
-:header-rows: 0
-
-* - **Procedure**
-  - 1. Stimuli appear one at a time.
-    2. Participants respond (Go) to frequent targets and withhold (No-Go) responses to infrequent non-targets.
-* - **Manipulations**
-  - - Go/No-Go ratio (typically 70:30 or 80:20)
-    - ISI
-    - Stimulus type
-    - Response deadline
-    - Incentive cue and outcome (win vs. avoid loss, by action)
-    - Cue before each stimulus (predicting go or no-go)
-    - Flankers around the go or no-go item
-    - Reversal of go and no-go roles (signaled vs. unsignaled)
-    - Number of go and no-go stimuli (mapping size)
-* - **Measurements**
-  - - Commission errors (false alarms to No-Go)
-    - Omission errors
-    - Go RT
-    - No-Go N2 and P3 ERP components
-```
-
-## Variants
-
-Attested forms of the task that change the participant's job: a rule, the phases, a
-second game combined in, or a change the vocabulary cannot yet code (said in the note).
-Each states only what differs from the base form above and inherits the rest. The
-identifier is `hedvar_<task>__<variant>`.
-
-```{list-table}
-:widths: 22 33 15 30
+:widths: 20 40 40
 :header-rows: 1
 
-* - Name
-  - What differs
-  - Processes added
-  - Note
-* - Emotional Go/No-Go
-
-    `hedvar_go_no_go__emotional_go_no_go`
-  - stimulus type: <a href="vocabulary.html#facet-stimulus-type-faces">faces</a>, <a href="vocabulary.html#facet-stimulus-type-words">words</a>; rule stability: <a href="vocabulary.html#rule-respond-to-rule-rule-stability-changes-by-block">changes by block</a>
-  - [Emotion recognition](../processes/emotion_perception_and_regulation.md#hed-emotion-recognition)
-  - Go and no-go are defined by facial expression or emotional word, with the assignment reversed in other blocks; the structure is unchanged.
-* - Reward/Punishment Go/No-Go
-
-    `hedvar_go_no_go__reward_punishment_go_no_go`
-  - feedback: <a href="vocabulary.html#facet-feedback-trial-feedback">trial feedback</a>; cue: <a href="vocabulary.html#rule-respond-to-rule-cue-incentive-cue">incentive cue</a>; incentive: <a href="vocabulary.html#motivator-incentive-outcome">outcome</a>; sign: <a href="vocabulary.html#motivator-sign-both">both</a>; earned by: <a href="vocabulary.html#motivator-earned-by-performance">performance</a>; what: <a href="vocabulary.html#motivator-what-money">money</a>; real: <a href="vocabulary.html#motivator-real-paid">paid</a>
-  - [Reward anticipation](../processes/reward_anticipation_and_motivation.md#hed-reward-anticipation), [Avoidance motivation](../processes/reward_anticipation_and_motivation.md#hed-avoidance-motivation)
-  - Each stimulus signals which of four action-by-outcome cells applies (go or no-go, to win or to avoid loss), so the stimulus carries an incentive cue and outcomes are paid per trial.
-* - Cued Go/No-Go
-
-    `hedvar_go_no_go__cued_go_no_go`
-  - cue: <a href="vocabulary.html#rule-respond-to-rule-cue-demand-probability-cue">demand probability cue</a>
-  - [Proactive control](../processes/inhibitory_control_and_conflict_monitoring.md#hed-proactive-control)
-  - A cue before each stimulus says whether a go or a no-go stimulus is likely.
-* - Flanked Go/No-Go
-
-    `hedvar_go_no_go__flanked_go_no_go`
-  - competitor: <a href="vocabulary.html#rule-respond-to-rule-competitor-neighbouring-items">neighbouring items</a>
-  - [Interference control](../processes/inhibitory_control_and_conflict_monitoring.md#hed-interference-control)
-  - The go or no-go item is surrounded by congruent or incongruent flankers, adding neighbouring items as a competitor.
-* - Reversal Go/No-Go
-
-    `hedvar_go_no_go__reversal_go_no_go`
-  - rule stability: <a href="vocabulary.html#rule-respond-to-rule-rule-stability-shifts-unsignalled">shifts unsignalled</a>
-  - [Reversal learning](../processes/associative_learning_and_reinforcement.md#hed-reversal-learning)
-  - Partway through, go and no-go stimuli swap roles, with or without warning; coded as an unsignalled shift, but switches_on_cue applies when the swap is announced.
-```
-
-## Versions
-
-Named ways of running the base form with the same job: another sense, material or
-device, or a named instrument. Each states only what differs from the base form and
-inherits the rest; a named instrument may differ in name only. A paper's task is
-compared with the base form or a variant, never with a version.
-
-```{list-table}
-:widths: 22 33 15 30
-:header-rows: 1
-
-* - Name
-  - What differs
-  - Processes added
-  - Note
-* - Probabilistic Go/No-Go
-
-    `hedvar_go_no_go__probabilistic_go_no_go`
-  - trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>, <a href="vocabulary.html#facet-trial-structure-blocked-trials">blocked trials</a>
-  - -
-  - The go proportion is set per block from 50 to 90 percent; this is the ratio manipulation run in blocks.
-* - Saccadic Go/No-Go
-
-    `hedvar_go_no_go__saccadic_go_no_go`
-  - task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-eye-tracker">eye tracker</a>
-  - [Saccade](../processes/motor_preparation_timing_and_execution.md#hed-saccade)
-  - The go response is an eye movement to the target and no-go means holding fixation; only the effector and recording device change.
+* - Variation
+  - Description
+  - Variation differences
+* - <span id="variation-cued-go-no-go"></span>Cued Go/No-Go
+  - Before each letter a cue says whether a go or a no-go item is likely; the participant then presses for go items and holds back for no-go items.
+  - - Compares: No-go against go trials, after a cue that predicted them and after one that did not.
+    - Cue: <a href="vocabulary.html#rule-respond-to-rule-cue-demand-probability-cue">demand probability cue</a>
+    - Rule stability: <a href="vocabulary.html#rule-respond-to-rule-rule-stability-fixed">fixed</a>
+    - Incentive: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
+    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-letters">letters</a>
+    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
+    - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>, <a href="vocabulary.html#facet-trial-structure-deadline-trials">deadline trials</a>
+    - Also engages: [Proactive control](../processes/inhibitory_control_and_conflict_monitoring.md#hed-proactive-control)
+* - <span id="variation-emotional-go-no-go"></span>Emotional Go/No-Go
+  - Faces or emotional words appear one at a time; the participant presses for items of one emotion and holds back for items of another, and the assignment is reversed in other blocks.
+  - - Compares: No-go against go trials, for each emotion.
+    - Rule stability: <a href="vocabulary.html#rule-respond-to-rule-rule-stability-changes-by-block">changes by block</a>
+    - Incentive: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
+    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-faces">faces</a>, <a href="vocabulary.html#facet-stimulus-type-words">words</a>
+    - Emotional aspect: <a href="vocabulary.html#facet-emotional-aspect-emotional-stimuli">emotional stimuli</a>, <a href="vocabulary.html#facet-emotional-aspect-explicit-emotion-task">explicit emotion task</a>
+    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
+    - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>, <a href="vocabulary.html#facet-trial-structure-deadline-trials">deadline trials</a>
+    - Also engages: [Emotion recognition](../processes/emotion_perception_and_regulation.md#hed-emotion-recognition)
+* - <span id="variation-flanked-go-no-go"></span>Flanked Go/No-Go
+  - The go or no-go letter is surrounded by flanking letters that agree or disagree with it; the participant responds to the central letter or holds back.
+  - - Compares: No-go against go trials, with agreeing against disagreeing flankers.
+    - Competitor: <a href="vocabulary.html#rule-respond-to-rule-competitor-neighbouring-items">neighbouring items</a>
+    - Rule stability: <a href="vocabulary.html#rule-respond-to-rule-rule-stability-fixed">fixed</a>
+    - Incentive: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
+    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-letters">letters</a>
+    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
+    - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>, <a href="vocabulary.html#facet-trial-structure-deadline-trials">deadline trials</a>
+    - Also engages: [Interference control](../processes/inhibitory_control_and_conflict_monitoring.md#hed-interference-control)
+* - <span id="variation-letter-go-no-go"></span>Letter Go/No-Go
+  - Letters appear one at a time; the participant presses a key quickly for every letter except one rarer letter, the no-go item, for which they hold back. Go items are typically 70 to 80 percent of trials.
+  - - Compares: No-go trials against go trials.
+    - Rule stability: <a href="vocabulary.html#rule-respond-to-rule-rule-stability-fixed">fixed</a>
+    - Incentive: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
+    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-letters">letters</a>
+    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
+    - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>, <a href="vocabulary.html#facet-trial-structure-deadline-trials">deadline trials</a>
+* - <span id="variation-probabilistic-go-no-go"></span>Probabilistic Go/No-Go
+  - Letters appear one at a time; the participant presses for go items and holds back for no-go items, and the proportion of go items is set per block, from 50 to 90 percent.
+  - - Compares: No-go against go trials, across blocks with different proportions of go items.
+    - Rule stability: <a href="vocabulary.html#rule-respond-to-rule-rule-stability-fixed">fixed</a>
+    - Incentive: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
+    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-letters">letters</a>
+    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
+    - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>, <a href="vocabulary.html#facet-trial-structure-blocked-trials">blocked trials</a>
+* - <span id="variation-reversal-go-no-go"></span>Reversal Go/No-Go
+  - Partway through the task the go and no-go items swap roles, with or without a warning; the participant must switch the items they hold back for.
+  - - Compares: No-go against go trials, before and after the swap.
+    - Rule stability: <a href="vocabulary.html#rule-respond-to-rule-rule-stability-shifts-unsignalled">shifts unsignalled</a>
+    - Incentive: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
+    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-letters">letters</a>
+    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
+    - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>, <a href="vocabulary.html#facet-trial-structure-deadline-trials">deadline trials</a>
+    - Also engages: [Reversal learning](../processes/associative_learning_and_reinforcement.md#hed-reversal-learning)
+* - <span id="variation-reward-punishment-go-no-go"></span>Reward/Punishment Go/No-Go
+  - Each image signals one of four conditions: press to win, press to avoid losing, hold back to win, or hold back to avoid losing. The participant responds or holds back and is paid by the outcome of each trial.
+  - - Compares: Go against no-go trials, when the action wins money against when it avoids a loss.
+    - Cue: <a href="vocabulary.html#rule-respond-to-rule-cue-incentive-cue">incentive cue</a>
+    - Rule stability: <a href="vocabulary.html#rule-respond-to-rule-rule-stability-fixed">fixed</a>
+    - Incentive: <a href="vocabulary.html#motivator-incentive-outcome">outcome</a>
+    - Sign: <a href="vocabulary.html#motivator-sign-both">both</a>
+    - Earned by: <a href="vocabulary.html#motivator-earned-by-performance">performance</a>
+    - What: <a href="vocabulary.html#motivator-what-money">money</a>
+    - Real: <a href="vocabulary.html#motivator-real-paid">paid</a>
+    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-pictures">pictures</a>
+    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
+    - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>, <a href="vocabulary.html#facet-trial-structure-deadline-trials">deadline trials</a>
+    - Feedback: <a href="vocabulary.html#facet-feedback-trial-feedback">trial feedback</a>
+    - Also engages: [Reward anticipation](../processes/reward_anticipation_and_motivation.md#hed-reward-anticipation), [Avoidance motivation](../processes/reward_anticipation_and_motivation.md#hed-avoidance-motivation)
+* - <span id="variation-saccadic-go-no-go"></span>Saccadic Go/No-Go
+  - A target appears; the participant moves their eyes to it on go trials and keeps looking at the fixation point on no-go trials.
+  - - Compares: No-go against go trials.
+    - Rule stability: <a href="vocabulary.html#rule-respond-to-rule-rule-stability-fixed">fixed</a>
+    - Incentive: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
+    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-letters">letters</a>
+    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-eye-tracker">eye tracker</a>
+    - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>, <a href="vocabulary.html#facet-trial-structure-deadline-trials">deadline trials</a>
+    - Also engages: [Saccade](../processes/motor_preparation_timing_and_execution.md#hed-saccade)
 ```
 
 ## Studies compared with this task
 
 - [Amodio et al. (2007)](../papers/amodio_2007_neurocognitive_correlates_liberalism.md), Go/No-Go task: base form; 3 differences (draft model)
 - [Amodio et al. (2008)](../papers/amodio_2008_neurocognitive_components_behavioral.md), Go/No-Go task: base form; 3 differences (draft model)
-- [Chae et al. (2026)](../papers/chae_2025_open_dataset_human.md), Food go/no-go task: the variant "Emotional Go/No-Go"; 2 differences (draft model)
+- [Chae et al. (2026)](../papers/chae_2025_open_dataset_human.md), Food go/no-go task: the variant "Emotional Go/No-Go"; 3 differences (draft model)
 - [Clayson et al. (2025)](../papers/clayson_2023_registered_replication_report.md), Go/no-go task: base form; 3 differences (draft model)
 - [Donkers and van Boxtel (2004)](../papers/donkers_2004_n2_go_nogo.md), Go/no-go task (white go arrows, red no-go arrows): new variant; 3 differences (draft model)
 - [Donkers and van Boxtel (2004)](../papers/donkers_2004_n2_go_nogo.md), Go/GO task (white go arrows, green GO arrows answered with maximal force): new task, compared with the base form; 4 differences (draft model)
@@ -180,4 +199,17 @@ This task is designed to engage the following processes:
 - Cognitive Atlas: [go/no-go task](https://www.cognitiveatlas.org/task/id/tsk_4a57abb949a93)
 
 - CogPO: [Go/No-Go Paradigm](http://www.wiki.cogpo.org/index.php?title=Go%2FNo-Go_Paradigm)
+
+### Datasets
+
+Datasets on [NEMAR](https://nemar.org) that run the task, from the task models of their papers:
+
+- Registered Replication Report of ERN/Pe Psychometrics: [10.82901/nemar.on004602](https://doi.org/10.82901/nemar.on004602)
+- The NIMH Healthy Research Volunteer Dataset: [10.82901/nemar.on005752](https://doi.org/10.82901/nemar.on005752)
+- FOODEEG: An open dataset of human electroencephalographic and behavioural responses to food images: [10.82901/nemar.on007012](https://doi.org/10.82901/nemar.on007012) (variation [Emotional Go/No-Go](#variation-emotional-go-no-go))
+
+Datasets that may run the task, not yet checked:
+
+- Go-nogo categorization and detection task: [10.82901/nemar.on002680](https://doi.org/10.82901/nemar.on002680)
+- EEG, ECG and pupil data from young and older adults: rest and auditory cued reaction time tasks: [10.82901/nemar.on003690](https://doi.org/10.82901/nemar.on003690)
 

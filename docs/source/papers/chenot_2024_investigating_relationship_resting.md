@@ -44,7 +44,7 @@ Chenot, Q., Hamery, C., Truninger, M., Langer, N., De boissezon, X., &amp; Scann
 | 3 | color-shape switching | not modeled here; catalog task [Task Switching Task](../tasks/hedtsk_task_switching.md) | Not modeled. The dataset README (line 17) lists it as an available task, but the dataset's metadata holds no task label for it. |
 | 4 | 5-min break | not modeled here | - |
 | 5 | number-letter switching | not modeled here; catalog task [Task Switching Task](../tasks/hedtsk_task_switching.md) | Not modeled. The dataset README (line 17) lists it as an available task, but the dataset's metadata holds no task label for it. |
-| 6 | Stroop with keyboard responses | not modeled here; catalog task [Stroop Color-Word Task](../tasks/hedtsk_stroop_color_word.md) | Not modeled. The dataset README (line 17) lists it as an available task, but the dataset's metadata holds no task label for it. |
+| 6 | Stroop with keyboard responses | not modeled here; catalog task [Stroop Task](../tasks/hedtsk_stroop.md) | Not modeled. The dataset README (line 17) lists it as an available task, but the dataset's metadata holds no task label for it. |
 | 7 | keep track (update the last word of each of several categories) | not modeled here | Not modeled. The dataset README (line 17) lists it as an available task, but the dataset's metadata holds no task label for it. |
 | 8 | 5-min break | not modeled here | - |
 | 9 | dual 2-back (square positions and spoken letters) | not modeled here; catalog task [Dual N-Back Task](../tasks/hedtsk_dual_n_back.md) | Not modeled. The dataset README (line 17) lists it as an available task, but the dataset's metadata holds no task label for it. |

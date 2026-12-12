@@ -1,140 +1,125 @@
 (hedtsk_ultimatum_game)=
 # Ultimatum Game Task
 
-**HED task ID:** `hedtsk_ultimatum_game`
-
 **Family:** [Social cognition and social choice tasks](families/social_cognition_and_games.md)
 
 **Also known as:** Ultimatum Game, UG
 
-Proposer offers a division of an endowment; responder accepts or rejects. Rejection of unfair offers indexes inequity aversion and strategic punishment.
-
-## Description
-
 Two players divide a sum of money. The proposer suggests a division; the responder accepts (both get the proposed split) or rejects (both get nothing). Typically played with computer-controlled offers varying from fair (50-50) to unfair (90-10). Unfair offers activate the anterior insula (negative emotion, inequity aversion) and are rejected at high rates, even at personal cost. The task demonstrates the interplay between emotional reactions and rational economic considerations in social decision-making.
 
-## Game model
+## Base form
 
-The base form of the task, the one the inclusion test defines, as a game, in the terms
-of the [game vocabulary](vocabulary.md). [The task model](../task_model.md) explains the
-parts. A variant states only what it changes.
+What every variation of the task has. The terms of the game are defined in the
+[game vocabulary](vocabulary.md).
 
-- **Game type:** <a href="vocabulary.html#game-interact-with-agent">Play against another player</a> (`interact_with_agent`)
-- **Game rules:** every rule takes the default of the game type
-- **Game motivators:**
-  - *Is there an incentive or motivating factor beyond being asked?* <a href="vocabulary.html#motivator-incentive-outcome">outcome</a>
-  - *Can the player gain, lose, or both?* <a href="vocabulary.html#motivator-sign-gain">gain</a>
-  - *What earns the outcome, as the task is presented to the player?* <a href="vocabulary.html#motivator-earned-by-joint-moves">joint moves</a>
-  - *What is the outcome?* <a href="vocabulary.html#motivator-what-money">money</a>
-  - *Is the outcome real?* <a href="vocabulary.html#motivator-real-paid">paid</a>, <a href="vocabulary.html#motivator-real-hypothetical">hypothetical</a>
-- **Game phases:** none beyond the game's own structure
-- **Game facets:**
-  - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
-  - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-value-amounts">value amounts</a>
-  - Social aspect: <a href="vocabulary.html#facet-social-aspect-social-interaction">social interaction</a>
-  - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
-  - Trial structure: <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self paced trials</a>
-  - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
-- **Settings:** <a href="vocabulary.html#setting-number-of-trials">number of trials</a>, <a href="vocabulary.html#setting-reward-magnitude">reward magnitude</a>
-- **Material:** A proposed split of a sum of money, from fair (50-50) to unfair (90-10).
+- Does: A proposer splits a sum of money. The responder can accept (both keep their shares) or reject (neither gets anything).
+- Game type: <a href="vocabulary.html#game-interact-with-agent">Play against another player</a>
+- Move order: Depends on the variation
+- Partner: <a href="vocabulary.html#rule-interact-with-agent-partner-human">human</a>
+- Players acting: Depends on the variation
+- Repetition: Depends on the variation
+- Incentive: <a href="vocabulary.html#motivator-incentive-outcome">outcome</a>
+- Sign: Depends on the variation
+- Earned by: <a href="vocabulary.html#motivator-earned-by-joint-moves">joint moves</a>
+- What: <a href="vocabulary.html#motivator-what-money">money</a>
+- Real: <a href="vocabulary.html#motivator-real-paid">paid</a>, <a href="vocabulary.html#motivator-real-hypothetical">hypothetical</a>
+- Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
+- Stimulus type: <a href="vocabulary.html#facet-stimulus-type-value-amounts">value amounts</a>
+- Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
+- Trial structure: <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self paced trials</a>
+- Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
+- Settings: <a href="vocabulary.html#setting-number-of-trials">number of trials</a>, <a href="vocabulary.html#setting-reward-magnitude">reward magnitude</a>
+- Material: A proposed split of a sum of money, from fair (50-50) to unfair (90-10).
 
-## Inclusion test
+An experiment is an instance of the task when it has the base form, varies at least
+one of the variables and records at least one of the measures below.
 
-An experiment is an instance of this task when its procedure matches, it manipulates at
-least one of the listed variables, and it records at least one of the listed measures.
+- Varies:
+  - Offer fairness (proportion offered)
+  - Endowment size
+  - Proposer identity (human, computer)
+  - Cultural context
+  - Response method (strategy method vs. direct response)
+  - Number of rounds (repeated play vs. one shot)
+  - Punishment by a third party (observer pays to reduce earnings)
+  - Number of proposers (competing offers)
+  - Information about the sum (asymmetric vs. shared)
+- Measures:
+  - Rejection rate as function of offer
+  - Minimum acceptable offer
+  - Proposer strategy (modal offer)
+  - FMRI anterior insula activation to unfair offers
 
-```{list-table}
-:widths: 15 85
-:header-rows: 0
+## Cognitive processes
 
-* - **Procedure**
-  - 1. A proposer splits a sum of money.
-    2. The responder can accept (both keep their shares) or reject (neither gets anything).
-* - **Manipulations**
-  - - Offer fairness (proportion offered)
-    - Endowment size
-    - Proposer identity (human, computer)
-    - Cultural context
-    - Response method (strategy method vs. direct response)
-    - Number of rounds (repeated play vs. one shot)
-    - Punishment by a third party (observer pays to reduce earnings)
-    - Number of proposers (competing offers)
-    - Information about the sum (asymmetric vs. shared)
-* - **Measurements**
-  - - Rejection rate as function of offer
-    - Minimum acceptable offer
-    - Proposer strategy (modal offer)
-    - fMRI anterior insula activation to unfair offers
-```
+Every variation of the task is designed to engage:
 
-## Variants
+- [Social decision making](../processes/social_cognition_and_strategic_social_choice.md#hed-social-decision-making)
+- [Reciprocity](../processes/social_cognition_and_strategic_social_choice.md#hed-reciprocity)
+- [Emotion regulation](../processes/emotion_perception_and_regulation.md#hed-emotion-regulation)
+- [Valuation](../processes/value_based_decision_making_under_risk_and_uncertainty.md#hed-valuation)
 
-Attested forms of the task that change the participant's job: a rule, the phases, a
-second game combined in, or a change the vocabulary cannot yet code (said in the note).
-Each states only what differs from the base form above and inherits the rest. The
-identifier is `hedvar_<task>__<variant>`.
+## Variations
+
+The forms of the task that studies use, each described in full.
 
 ```{list-table}
-:widths: 22 33 15 30
+:widths: 20 40 40
 :header-rows: 1
 
-* - Name
-  - What differs
-  - Processes added
-  - Note
-* - Strategy Method
-
-    `hedvar_ultimatum_game__strategy_method`
-  - move order: <a href="vocabulary.html#rule-interact-with-agent-move-order-simultaneous">simultaneous</a>
-  - -
-  - The responder commits to a minimum acceptable offer, or an accept/reject answer for every possible offer, before seeing the actual offer, so the two moves are effectively made without knowledge of each other.
-* - Multi-Round Ultimatum
-
-    `hedvar_ultimatum_game__multi_round_ultimatum`
-  - feedback: <a href="vocabulary.html#facet-feedback-trial-feedback">trial feedback</a>; repetition: <a href="vocabulary.html#rule-interact-with-agent-repetition-iterated">iterated</a>
-  - -
-  - The same two players repeat the game over several rounds with outcomes shown, possibly swapping roles.
-* - Third-Party Punishment
-
-    `hedvar_ultimatum_game__third_party_punishment`
-  - players acting: <a href="vocabulary.html#rule-interact-with-agent-players-acting-several">several</a>; sign: <a href="vocabulary.html#motivator-sign-both">both</a>
-  - -
-  - A third player who is not part of the split can pay from their own money to reduce the proposer's earnings after an unfair offer; this observer is usually the participant of interest.
-* - Proposer Competition
-
-    `hedvar_ultimatum_game__proposer_competition`
-  - players acting: <a href="vocabulary.html#rule-interact-with-agent-players-acting-several">several</a>
-  - -
-  - Several proposers each make an offer to one responder, who may accept at most one.
-```
-
-## Versions
-
-Named ways of running the base form with the same job: another sense, material or
-device, or a named instrument. Each states only what differs from the base form and
-inherits the rest; a named instrument may differ in name only. A paper's task is
-compared with the base form or a variant, never with a version.
-
-```{list-table}
-:widths: 22 33 15 30
-:header-rows: 1
-
-* - Name
-  - What differs
-  - Processes added
-  - Note
-* - Anonymous vs. Identified Partners
-
-    `hedvar_ultimatum_game__anonymous_vs_identified_partners`
-  - social aspect: <a href="vocabulary.html#facet-social-aspect-social-interaction">social interaction</a>, <a href="vocabulary.html#facet-social-aspect-social-stimuli">social stimuli</a>
-  - -
+* - Variation
+  - Description
+  - Variation differences
+* - <span id="variation-anonymous-vs-identified-partners"></span>Anonymous vs. Identified Partners
   - Players either stay anonymous or learn who the partner is, see a photo or meet them before playing.
-* - Ultimatum with Earned vs. Windfall Endowment
-
-    `hedvar_ultimatum_game__ultimatum_with_earned_vs_windfall_endowment`
-  - named form
-  - -
+  - - Move order: <a href="vocabulary.html#rule-interact-with-agent-move-order-sequential">sequential</a>
+    - Players acting: <a href="vocabulary.html#rule-interact-with-agent-players-acting-both">both</a>
+    - Repetition: <a href="vocabulary.html#rule-interact-with-agent-repetition-one-shot">one shot</a>
+    - Sign: <a href="vocabulary.html#motivator-sign-gain">gain</a>
+    - Social aspect: <a href="vocabulary.html#facet-social-aspect-social-interaction">social interaction</a>, <a href="vocabulary.html#facet-social-aspect-social-stimuli">social stimuli</a>
+* - <span id="variation-multi-round-ultimatum"></span>Multi-Round Ultimatum
+  - The same two players repeat the game over several rounds with outcomes shown, possibly swapping roles.
+  - - Move order: <a href="vocabulary.html#rule-interact-with-agent-move-order-sequential">sequential</a>
+    - Players acting: <a href="vocabulary.html#rule-interact-with-agent-players-acting-both">both</a>
+    - Repetition: <a href="vocabulary.html#rule-interact-with-agent-repetition-iterated">iterated</a>
+    - Sign: <a href="vocabulary.html#motivator-sign-gain">gain</a>
+    - Social aspect: <a href="vocabulary.html#facet-social-aspect-social-interaction">social interaction</a>
+    - Feedback: <a href="vocabulary.html#facet-feedback-trial-feedback">trial feedback</a>
+* - <span id="variation-proposer-competition"></span>Proposer Competition
+  - Several proposers each make an offer to one responder, who may accept at most one.
+  - - Move order: <a href="vocabulary.html#rule-interact-with-agent-move-order-sequential">sequential</a>
+    - Players acting: <a href="vocabulary.html#rule-interact-with-agent-players-acting-several">several</a>
+    - Repetition: <a href="vocabulary.html#rule-interact-with-agent-repetition-one-shot">one shot</a>
+    - Sign: <a href="vocabulary.html#motivator-sign-gain">gain</a>
+    - Social aspect: <a href="vocabulary.html#facet-social-aspect-social-interaction">social interaction</a>
+* - <span id="variation-strategy-method"></span>Strategy Method
+  - The responder commits to a minimum acceptable offer, or an accept/reject answer for every possible offer, before seeing the actual offer, so the two moves are effectively made without knowledge of each other.
+  - - Move order: <a href="vocabulary.html#rule-interact-with-agent-move-order-simultaneous">simultaneous</a>
+    - Players acting: <a href="vocabulary.html#rule-interact-with-agent-players-acting-both">both</a>
+    - Repetition: <a href="vocabulary.html#rule-interact-with-agent-repetition-one-shot">one shot</a>
+    - Sign: <a href="vocabulary.html#motivator-sign-gain">gain</a>
+    - Social aspect: <a href="vocabulary.html#facet-social-aspect-social-interaction">social interaction</a>
+* - <span id="variation-third-party-punishment"></span>Third-Party Punishment
+  - A third player who is not part of the split can pay from their own money to reduce the proposer's earnings after an unfair offer; this observer is usually the participant of interest.
+  - - Move order: <a href="vocabulary.html#rule-interact-with-agent-move-order-sequential">sequential</a>
+    - Players acting: <a href="vocabulary.html#rule-interact-with-agent-players-acting-several">several</a>
+    - Repetition: <a href="vocabulary.html#rule-interact-with-agent-repetition-one-shot">one shot</a>
+    - Sign: <a href="vocabulary.html#motivator-sign-both">both</a>
+    - Social aspect: <a href="vocabulary.html#facet-social-aspect-social-interaction">social interaction</a>
+* - <span id="variation-ultimatum-game-task-original-form"></span>Ultimatum Game Task, original form
+  - Provisional record of the form the task record described before 2026-12-12; its name and description are still to be written.
+  - - Move order: <a href="vocabulary.html#rule-interact-with-agent-move-order-sequential">sequential</a>
+    - Players acting: <a href="vocabulary.html#rule-interact-with-agent-players-acting-both">both</a>
+    - Repetition: <a href="vocabulary.html#rule-interact-with-agent-repetition-one-shot">one shot</a>
+    - Sign: <a href="vocabulary.html#motivator-sign-gain">gain</a>
+    - Social aspect: <a href="vocabulary.html#facet-social-aspect-social-interaction">social interaction</a>
+* - <span id="variation-ultimatum-with-earned-vs-windfall-endowment"></span>Ultimatum with Earned vs. Windfall Endowment
   - The proposer either earns the sum in a prior task or is simply given it before the same game is played.
+  - - Move order: <a href="vocabulary.html#rule-interact-with-agent-move-order-sequential">sequential</a>
+    - Players acting: <a href="vocabulary.html#rule-interact-with-agent-players-acting-both">both</a>
+    - Repetition: <a href="vocabulary.html#rule-interact-with-agent-repetition-one-shot">one shot</a>
+    - Sign: <a href="vocabulary.html#motivator-sign-gain">gain</a>
+    - Social aspect: <a href="vocabulary.html#facet-social-aspect-social-interaction">social interaction</a>
 ```
 
 ## Cognitive processes
@@ -160,4 +145,11 @@ This task is designed to engage the following processes:
 ## External links
 
 - Cognitive Atlas: [Ultimatum Game (UG)](https://www.cognitiveatlas.org/task/id/trm_553e8882e3cb6)
+
+### Datasets
+
+Datasets that may run the task, not yet checked:
+
+- Intraoperative microelectrode recordings in human substantia nigra and globus pallidus during a social ultimatum game: [10.82901/nemar.nm000477](https://doi.org/10.82901/nemar.nm000477)
+- Fribourg Ultimatum Game in Schizophrenia Study: [10.82901/nemar.on004000](https://doi.org/10.82901/nemar.on004000)
 

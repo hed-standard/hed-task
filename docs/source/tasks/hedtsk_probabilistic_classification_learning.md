@@ -1,122 +1,92 @@
 (hedtsk_probabilistic_classification_learning)=
 # Probabilistic Classification Learning Task
 
-**HED task ID:** `hedtsk_probabilistic_classification_learning`
-
 **Family:** [Conditioning, reinforcement and implicit learning tasks](families/conditioning_and_reinforcement.md)
 
 **Also known as:** Weather Prediction, Probabilistic Classification Learning, Weather Prediction Task, WPT
 
-Multi-cue probabilistic prediction of a binary outcome with trial-by-trial feedback; learning curves index gradual procedural category learning.
-
-## Description
-
 The Weather Prediction Task presents 1-3 cues from a set of 4 possible cards; participants predict a binary outcome (rain/sunshine). Each cue is probabilistically associated with outcomes (e.g., 75%/25%), requiring participants to learn from statistical patterns. Feedback is provided after each prediction. Critically, amnesic patients with medial temporal lobe damage show intact learning despite impaired conscious awareness of the task structure, implicating basal ganglia and striatal systems in implicit probabilistic learning.
 
-## Game model
+## Base form
 
-The base form of the task, the one the inclusion test defines, as a game, in the terms
-of the [game vocabulary](vocabulary.md). [The task model](../task_model.md) explains the
-parts. A variant states only what it changes.
+What every variation of the task has. The terms of the game are defined in the
+[game vocabulary](vocabulary.md).
 
-- **Game type:** <a href="vocabulary.html#game-respond-to-rule">Respond under a rule</a> (`respond_to_rule`)
-- **Game rules:** the answers that differ from the defaults of the game type
-  - *Where does the rule come from?* <a href="vocabulary.html#rule-respond-to-rule-rule-source-learned-from-feedback">learned from feedback</a>
-- **Game motivators:**
-  - *Is there an incentive or motivating factor beyond being asked?* <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
-- **Game phases:** none beyond the game's own structure
-- **Game facets:**
-  - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
-  - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-game-objects">game objects</a>
-  - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
-  - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
-  - Feedback: <a href="vocabulary.html#facet-feedback-trial-feedback">trial feedback</a>
-  - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
-- **Settings:** <a href="vocabulary.html#setting-feedback-reliability">feedback reliability</a>, <a href="vocabulary.html#setting-set-size">set size</a>
-- **Material:** Four cue cards, one to three shown per trial, each linked with a fixed probability to rain or sunshine.
+- Does: Participants predict an outcome (e.g., rain/sun) based on combinations of cues (cards), where each cue is probabilistically (not deterministically) related to outcomes. Learning is incremental across hundreds of trials. Optional: After learning a test phase uses novel card combinations or reversed outcome links.
+- Game type: <a href="vocabulary.html#game-respond-to-rule">Respond under a rule</a>
+- Response demand: <a href="vocabulary.html#rule-respond-to-rule-response-demand-always-respond">always respond</a>
+- Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-classify">classify</a>
+- Rule source: <a href="vocabulary.html#rule-respond-to-rule-rule-source-learned-from-feedback">learned from feedback</a>
+- Rule stability: <a href="vocabulary.html#rule-respond-to-rule-rule-stability-fixed">fixed</a>
+- Stream: <a href="vocabulary.html#rule-respond-to-rule-stream-discrete-trials">discrete trials</a>
+- Target stimulus rate: <a href="vocabulary.html#rule-respond-to-rule-target-stimulus-rate-frequent">frequent</a>
+- Incentive: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
+- Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
+- Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
+- Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
+- Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
+- Settings: <a href="vocabulary.html#setting-feedback-reliability">feedback reliability</a>, <a href="vocabulary.html#setting-set-size">set size</a>
+- Material: Four cue cards, one to three shown per trial, each linked with a fixed probability to rain or sunshine.
 
-## Inclusion test
+An experiment is an instance of the task when it has the base form, varies at least
+one of the variables and records at least one of the measures below.
 
-An experiment is an instance of this task when its procedure matches, it manipulates at
-least one of the listed variables, and it records at least one of the listed measures.
+- Varies:
+  - Cue-outcome probability structure
+  - Number of cues per trial
+  - Feedback type (corrective, observational)
+  - Concurrent vs. single task
+  - Category structure (rule-based vs. information-integration)
+- Measures:
+  - Accuracy learning curve
+  - Optimal response rate
+  - Strategy analysis (multi-cue vs. single-cue)
+  - Comparison to Parkinson patients (basal ganglia involvement)
 
-```{list-table}
-:widths: 15 85
-:header-rows: 0
+## Cognitive processes
 
-* - **Procedure**
-  - 1. Participants predict an outcome (e.g., rain/sun) based on combinations of cues (cards), where each cue is probabilistically (not deterministically) related to outcomes.
-    2. Learning is incremental across hundreds of trials.
-    3. Optional: After learning a test phase uses novel card combinations or reversed outcome links.
-* - **Manipulations**
-  - - Cue-outcome probability structure
-    - Number of cues per trial
-    - Feedback type (corrective, observational)
-    - Concurrent vs. single task
-    - Category structure (rule-based vs. information-integration)
-* - **Measurements**
-  - - Accuracy learning curve
-    - Optimal response rate
-    - Strategy analysis (multi-cue vs. single-cue)
-    - Comparison to Parkinson patients (basal ganglia involvement)
-```
+Every variation of the task is designed to engage:
 
-## Variants
+- [Reinforcement learning](../processes/associative_learning_and_reinforcement.md#hed-reinforcement-learning)
+- [Associative learning](../processes/associative_learning_and_reinforcement.md#hed-associative-learning)
+- [Categorization](../processes/reasoning_and_problem_solving.md#hed-categorization)
+- [Strategy use](../processes/cognitive_flexibility_and_higher_order_executive_function.md#hed-strategy-use)
+- [Procedural memory](../processes/implicit_and_statistical_learning.md#hed-procedural-memory)
 
-Attested forms of the task that change the participant's job: a rule, the phases, a
-second game combined in, or a change the vocabulary cannot yet code (said in the note).
-Each states only what differs from the base form above and inherits the rest. The
-identifier is `hedvar_<task>__<variant>`.
+Each variation lists the further processes it engages.
+
+## Variations
+
+The forms of the task that studies use, each described in full.
 
 ```{list-table}
-:widths: 22 33 15 30
+:widths: 20 40 40
 :header-rows: 1
 
-* - Name
-  - What differs
-  - Processes added
-  - Note
-* - Transfer Test Variants
-
-    `hedvar_probabilistic_classification_learning__transfer_test_variants`
-  - phases: <a href="vocabulary.html#phase-acquisition">acquisition</a>, <a href="vocabulary.html#phase-transfer">transfer</a>
-  - -
-  - After learning, a test phase uses card combinations never seen in training, or the trained cards with their outcome links reversed.
-```
-
-## Versions
-
-Named ways of running the base form with the same job: another sense, material or
-device, or a named instrument. Each states only what differs from the base form and
-inherits the rest; a named instrument may differ in name only. A paper's task is
-compared with the base form or a variant, never with a version.
-
-```{list-table}
-:widths: 22 33 15 30
-:header-rows: 1
-
-* - Name
-  - What differs
-  - Processes added
-  - Note
-* - Information-Integration Category Learning
-
-    `hedvar_probabilistic_classification_learning__information_integration_category_learning`
-  - stimulus type: <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>
-  - -
-  - The stimuli become shapes varying continuously on two or more dimensions and the category depends on combining the dimensions in a way that cannot be stated as a rule.
-* - Rule-Based Category Learning (comparison)
-
-    `hedvar_probabilistic_classification_learning__rule_based_category_learning_comparison`
-  - stimulus type: <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>
-  - [Hypothesis testing](../processes/reasoning_and_problem_solving.md#hed-hypothesis-testing)
-  - The stimuli become shapes varying on several continuous dimensions, with the category fixed by one dimension alone so the rule can be found by hypothesis testing.
-* - Feedback vs. Observation Learning
-
-    `hedvar_probabilistic_classification_learning__feedback_vs_observation_learning`
-  - feedback: none
-  - -
+* - Variation
+  - Description
+  - Variation differences
+* - <span id="variation-feedback-vs-observation-learning"></span>Feedback vs. Observation Learning
   - In the observation version each card set is shown with its outcome and the participant only watches; both versions are then tested without feedback.
+  - - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-game-objects">game objects</a>
+* - <span id="variation-information-integration-category-learning"></span>Information-Integration Category Learning
+  - The stimuli become shapes varying continuously on two or more dimensions and the category depends on combining the dimensions in a way that cannot be stated as a rule.
+  - - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>
+    - Feedback: <a href="vocabulary.html#facet-feedback-trial-feedback">trial feedback</a>
+* - <span id="variation-probabilistic-classification-learning-task-original-form"></span>Probabilistic Classification Learning Task, original form
+  - Provisional record of the form the task record described before 2026-12-12; its name and description are still to be written.
+  - - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-game-objects">game objects</a>
+    - Feedback: <a href="vocabulary.html#facet-feedback-trial-feedback">trial feedback</a>
+* - <span id="variation-rule-based-category-learning-comparison"></span>Rule-Based Category Learning (comparison)
+  - The stimuli become shapes varying on several continuous dimensions, with the category fixed by one dimension alone so the rule can be found by hypothesis testing.
+  - - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>
+    - Feedback: <a href="vocabulary.html#facet-feedback-trial-feedback">trial feedback</a>
+    - Also engages: [Hypothesis testing](../processes/reasoning_and_problem_solving.md#hed-hypothesis-testing)
+* - <span id="variation-transfer-test-variants"></span>Transfer Test Variants
+  - After learning, a test phase uses card combinations never seen in training, or the trained cards with their outcome links reversed.
+  - - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-game-objects">game objects</a>
+    - Feedback: <a href="vocabulary.html#facet-feedback-trial-feedback">trial feedback</a>
+    - Phases: <a href="vocabulary.html#phase-acquisition">acquisition</a>, <a href="vocabulary.html#phase-transfer">transfer</a>
 ```
 
 ## Cognitive processes

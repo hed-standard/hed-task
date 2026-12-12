@@ -1,121 +1,78 @@
 (hedtsk_meditation)=
 # Meditation Task
 
-**HED task ID:** `hedtsk_meditation`
-
 **Family:** [Spontaneous thought tasks](families/spontaneous_thought.md) (also [Metacognition, agency and interoception tasks](families/metacognition_and_interoception.md))
 
 **Also known as:** Focused Attention Meditation, Breath Awareness Meditation, Mindfulness Meditation, Meditation Block
 
-Participant sits still, usually with eyes closed, and keeps attention on the breath for a block of several minutes, bringing it back whenever it wanders; nothing is presented and nothing is reported during the block.
-
-## Description
-
 The participant is asked to sit quietly, usually with eyes closed, and to keep attention on the sensations of breathing. When they notice that the mind has wandered they are to bring attention back to the breath without judging the lapse. The block lasts from a few minutes to half an hour, and no stimulus is presented and no response is required while it runs. The task is used to study the state itself, to compare people with long practice against novices, and to compare meditation against rest or instructed mind wandering in the same people. Other practices replace the breath with another object or with none: a silently repeated phrase, open awareness of whatever arises, or feelings of goodwill toward others. What happened during the block can be asked afterwards, for example how deep the meditation was or how often the mind wandered. When the participant must press a button on each breath, or whenever they catch the mind wandering, there is a response to score and the task is no longer only holding a state.
 
-## Game model
+## Base form
 
-The base form of the task, the one the inclusion test defines, as a game, in the terms
-of the [game vocabulary](vocabulary.md). [The task model](../task_model.md) explains the
-parts. A variant states only what it changes.
+What every variation of the task has. The terms of the game are defined in the
+[game vocabulary](vocabulary.md).
 
-- **Game type:** <a href="vocabulary.html#game-hold-state">Hold a state</a> (`hold_state`)
-- **Game rules:** none are defined for this game type
-- **Game motivators:**
-  - *Is there an incentive or motivating factor beyond being asked?* <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
-- **Game phases:** none beyond the game's own structure
-- **Game facets:**
-  - Trial structure: <a href="vocabulary.html#facet-trial-structure-continuous-recording">continuous recording</a>
-  - Population: <a href="vocabulary.html#facet-population-adults">adults</a>
-- **Settings:** <a href="vocabulary.html#setting-block-duration">block duration</a>
+- Does: Participant sits still, usually with eyes closed, for a block of several minutes with no stimulus to process and no response to make. The instruction is to keep attention on a chosen object, usually the breath, and to return to it whenever attention wanders.
+- Game type: <a href="vocabulary.html#game-hold-state">Hold a state</a>
+- Incentive: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
+- Trial structure: <a href="vocabulary.html#facet-trial-structure-continuous-recording">continuous recording</a>
+- Population: <a href="vocabulary.html#facet-population-adults">adults</a>
+- Settings: <a href="vocabulary.html#setting-block-duration">block duration</a>
 
-## Inclusion test
+An experiment is an instance of the task when it has the base form, varies at least
+one of the variables and records at least one of the measures below.
 
-An experiment is an instance of this task when its procedure matches, it manipulates at
-least one of the listed variables, and it records at least one of the listed measures.
+- Varies:
+  - Kind of practice (focused attention, open monitoring, mantra, loving-kindness)
+  - Experience of the participant (long-term practitioner or novice)
+  - Comparison state (rest, instructed mind wandering)
+  - Block duration
+  - Eye state (open or closed)
+- Measures:
+  - Spontaneous EEG or MEG spectra during the block
+  - FMRI activity and connectivity during the block
+  - Heart rate and respiration
+  - Ratings after the block (depth of meditation, mind wandering, drowsiness)
 
-```{list-table}
-:widths: 15 85
-:header-rows: 0
+## Cognitive processes
 
-* - **Procedure**
-  - 1. Participant sits still, usually with eyes closed, for a block of several minutes with no stimulus to process and no response to make.
-    2. The instruction is to keep attention on a chosen object, usually the breath, and to return to it whenever attention wanders.
-* - **Manipulations**
-  - - Kind of practice (focused attention, open monitoring, mantra, loving-kindness)
-    - Experience of the participant (long-term practitioner or novice)
-    - Comparison state (rest, instructed mind wandering)
-    - Block duration
-    - Eye state (open or closed)
-* - **Measurements**
-  - - Spontaneous EEG or MEG spectra during the block
-    - fMRI activity and connectivity during the block
-    - Heart rate and respiration
-    - Ratings after the block (depth of meditation, mind wandering, drowsiness)
-```
+Every variation of the task is designed to engage:
 
-## Variants
+- [Sustained attention](../processes/selective_and_sustained_attention.md#hed-sustained-attention)
+- [Interoceptive awareness](../processes/awareness_agency_and_metacognition.md#hed-interoceptive-awareness)
+- [Spontaneous thought](../processes/awareness_agency_and_metacognition.md#hed-mind-wandering)
+- [Metacognitive control](../processes/awareness_agency_and_metacognition.md#hed-metacognitive-control)
 
-Attested forms of the task that change the participant's job: a rule, the phases, a
-second game combined in, or a change the vocabulary cannot yet code (said in the note).
-Each states only what differs from the base form above and inherits the rest. The
-identifier is `hedvar_<task>__<variant>`.
+## Variations
+
+The forms of the task that studies use, each described in full.
 
 ```{list-table}
-:widths: 22 33 15 30
+:widths: 20 40 40
 :header-rows: 1
 
-* - Name
-  - What differs
-  - Processes added
-  - Note
-* - Open Monitoring Meditation
-
-    `hedvar_meditation__open_monitoring`
-  - named form
-  - -
-  - There is no single object of attention; the participant stays aware of whatever thoughts, sounds or sensations arise, without following any of them.
-* - Mantra Meditation
-
-    `hedvar_meditation__mantra`
-  - named form
-  - -
-  - The participant silently repeats a word or phrase and returns to it when attention wanders, instead of attending to the breath.
-* - Practitioner's Own Practice
-
-    `hedvar_meditation__own_practice`
-  - named form
-  - -
-  - Long-term practitioners are asked to do the practice of their own tradition, so what is done in the block differs between groups.
-```
-
-## Versions
-
-Named ways of running the base form with the same job: another sense, material or
-device, or a named instrument. Each states only what differs from the base form and
-inherits the rest; a named instrument may differ in name only. A paper's task is
-compared with the base form or a variant, never with a version.
-
-```{list-table}
-:widths: 22 33 15 30
-:header-rows: 1
-
-* - Name
-  - What differs
-  - Processes added
-  - Note
-* - Loving-Kindness Meditation
-
-    `hedvar_meditation__loving_kindness`
-  - emotional aspect: <a href="vocabulary.html#facet-emotional-aspect-emotion-induction">emotion induction</a>
-  - -
-  - The participant brings to mind feelings of goodwill and compassion toward themselves and other people, instead of attending to the breath.
-* - Guided Meditation
-
-    `hedvar_meditation__guided`
-  - stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>; task I/O device: <a href="vocabulary.html#facet-task-io-device-headphones">headphones</a>
-  - -
+* - Variation
+  - Description
+  - Variation differences
+* - <span id="variation-guided-meditation"></span>Guided Meditation
   - Recorded spoken instructions lead the participant through the block, instead of a single instruction given before it.
+  - - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>
+    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-headphones">headphones</a>
+* - <span id="variation-loving-kindness-meditation"></span>Loving-Kindness Meditation
+  - The participant brings to mind feelings of goodwill and compassion toward themselves and other people, instead of attending to the breath.
+  - - Emotional aspect: <a href="vocabulary.html#facet-emotional-aspect-emotion-induction">emotion induction</a>
+* - <span id="variation-mantra-meditation"></span>Mantra Meditation
+  - The participant silently repeats a word or phrase and returns to it when attention wanders, instead of attending to the breath.
+  - -
+* - <span id="variation-meditation-task-original-form"></span>Meditation Task, original form
+  - Provisional record of the form the task record described before 2026-12-12; its name and description are still to be written.
+  - -
+* - <span id="variation-open-monitoring-meditation"></span>Open Monitoring Meditation
+  - There is no single object of attention; the participant stays aware of whatever thoughts, sounds or sensations arise, without following any of them.
+  - -
+* - <span id="variation-practitioner-s-own-practice"></span>Practitioner's Own Practice
+  - Long-term practitioners are asked to do the practice of their own tradition, so what is done in the block differs between groups.
+  - -
 ```
 
 ## Studies compared with this task

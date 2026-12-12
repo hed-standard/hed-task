@@ -52,7 +52,7 @@ Each mapping row therefore records whether it resolves to a task or to a variant
 
 Variants are addressed by a stable identifier of the form
 `hedvar_<parent slug>__<variant slug>`, for example
-`hedvar_stroop_color_word__counting_stroop`. The prefix types the identifier the same
+`hedvar_stroop__counting_stroop`. The prefix types the identifier the same
 way `hedtsk_` marks a task and `hed_` marks a process. The identifier is what makes a
 variant referenceable: without one, a reference would have to name the variant, and
 would break silently if that name were edited. The generator fails if a mapping row

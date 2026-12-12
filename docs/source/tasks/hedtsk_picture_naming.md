@@ -1,127 +1,113 @@
 (hedtsk_picture_naming)=
 # Picture Naming Task
 
-**HED task ID:** `hedtsk_picture_naming`
-
 **Family:** [Language comprehension and production tasks](families/language.md)
 
 **Also known as:** Object Naming, Confrontation Naming
 
-Naming of pictured objects; RT and errors index lexical retrieval and are sensitive to name agreement, frequency, and age of acquisition.
-
-## Description
-
 Participants view photographs or line drawings of common objects, animals, or scenes and name each item aloud as quickly and accurately as possible. Naming latency (RT from stimulus onset to vocal response onset) is the primary measure. The task engages multiple stages of language production: conceptual identification, lemma retrieval, phonological encoding, and articulation. fMRI reveals activation in left inferior frontal regions (Broca's area) and temporal cortex. The task is widely used in aphasia research and studies of language production.
 
-## Game model
+## Base form
 
-The base form of the task, the one the inclusion test defines, as a game, in the terms
-of the [game vocabulary](vocabulary.md). [The task model](../task_model.md) explains the
-parts. A variant states only what it changes.
+What every variation of the task has. The terms of the game are defined in the
+[game vocabulary](vocabulary.md).
 
-- **Game type:** <a href="vocabulary.html#game-respond-to-rule">Respond under a rule</a> (`respond_to_rule`)
-- **Game rules:** the answers that differ from the defaults of the game type
-  - *What does the rule ask about each stimulus?* <a href="vocabulary.html#rule-respond-to-rule-rule-asks-identify">identify</a>
-- **Game motivators:**
-  - *Is there an incentive or motivating factor beyond being asked?* <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
-- **Game phases:** none beyond the game's own structure
-- **Game facets:**
-  - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
-  - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-pictures">pictures</a>
-  - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-microphone">microphone</a>
-  - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
-  - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
-- **Material:** Line drawings or photographs of common objects and animals, varying in object frequency, name agreement and visual complexity.
+- Does: Line drawings or photographs of objects are presented one at a time. Participants name each object as quickly as possible.
+- Game type: <a href="vocabulary.html#game-respond-to-rule">Respond under a rule</a>
+- Cue: Depends on the variation
+- Response demand: <a href="vocabulary.html#rule-respond-to-rule-response-demand-always-respond">always respond</a>
+- Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-identify">identify</a>
+- Rule source: <a href="vocabulary.html#rule-respond-to-rule-rule-source-instructed">instructed</a>
+- Rule stability: Depends on the variation
+- Stream: <a href="vocabulary.html#rule-respond-to-rule-stream-discrete-trials">discrete trials</a>
+- Target stimulus rate: <a href="vocabulary.html#rule-respond-to-rule-target-stimulus-rate-frequent">frequent</a>
+- Incentive: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
+- Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
+- Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-microphone">microphone</a>
+- Material: Line drawings or photographs of common objects and animals, varying in object frequency, name agreement and visual complexity.
 
-## Inclusion test
+An experiment is an instance of the task when it has the base form, varies at least
+one of the variables and records at least one of the measures below.
 
-An experiment is an instance of this task when its procedure matches, it manipulates at
-least one of the listed variables, and it records at least one of the listed measures.
+- Varies:
+  - Object frequency
+  - Name agreement
+  - Visual complexity
+  - Phonological or semantic context (blocked naming)
+  - Response release (delayed go signal vs. immediate naming)
+  - Naming language (cued per trial; switch vs. repeat)
+  - Retrieval report (know, tip-of-the-tongue, do not know) with partial information
+  - Hint after failed naming (first sound or meaning)
+- Measures:
+  - Naming latency
+  - Error type (semantic, phonological)
+  - Frequency and agreement effects
+
+## Cognitive processes
+
+Every variation of the task is designed to engage:
+
+- [Naming](../processes/language_comprehension_and_production.md#hed-naming)
+- [Lexical access](../processes/language_comprehension_and_production.md#hed-lexical-access)
+- [Language production](../processes/language_comprehension_and_production.md#hed-language-production)
+- [Visual object recognition](../processes/face_and_object_perception.md#hed-visual-object-recognition)
+- [Semantic processing](../processes/language_comprehension_and_production.md#hed-semantic-processing)
+- [Speech production](../processes/language_comprehension_and_production.md#hed-speech-production)
+
+Each variation lists the further processes it engages.
+
+## Variations
+
+The forms of the task that studies use, each described in full.
 
 ```{list-table}
-:widths: 15 85
-:header-rows: 0
-
-* - **Procedure**
-  - 1. Line drawings or photographs of objects are presented one at a time.
-    2. Participants name each object as quickly as possible.
-* - **Manipulations**
-  - - Object frequency
-    - Name agreement
-    - Visual complexity
-    - Phonological or semantic context (blocked naming)
-    - Response release (delayed go signal vs. immediate naming)
-    - Naming language (cued per trial; switch vs. repeat)
-    - Retrieval report (know, tip-of-the-tongue, do not know) with partial information
-    - Hint after failed naming (first sound or meaning)
-* - **Measurements**
-  - - Naming latency
-    - Error type (semantic, phonological)
-    - Frequency and agreement effects
-```
-
-## Variants
-
-Attested forms of the task that change the participant's job: a rule, the phases, a
-second game combined in, or a change the vocabulary cannot yet code (said in the note).
-Each states only what differs from the base form above and inherits the rest. The
-identifier is `hedvar_<task>__<variant>`.
-
-```{list-table}
-:widths: 22 33 15 30
+:widths: 20 40 40
 :header-rows: 1
 
-* - Name
-  - What differs
-  - Processes added
-  - Note
-* - Bilingual Picture Naming
-
-    `hedvar_picture_naming__bilingual_picture_naming`
-  - population: <a href="vocabulary.html#facet-population-bilinguals">bilinguals</a>; cue: <a href="vocabulary.html#rule-respond-to-rule-cue-rule-cue">rule cue</a>; rule stability: <a href="vocabulary.html#rule-respond-to-rule-rule-stability-switches-on-cue">switches on cue</a>
-  - [Set shifting](../processes/cognitive_flexibility_and_higher_order_executive_function.md#hed-set-shifting)
+* - Variation
+  - Description
+  - Variation differences
+* - <span id="variation-bilingual-picture-naming"></span>Bilingual Picture Naming
   - A cue on each trial tells a bilingual participant which language to name the picture in, and trials where the language switches are compared with repeats.
-* - Tip-of-the-Tongue (TOT) Paradigm
-
-    `hedvar_picture_naming__tip_of_the_tongue_tot_paradigm`
-  - stimulus type: <a href="vocabulary.html#facet-stimulus-type-pictures">pictures</a>, <a href="vocabulary.html#facet-stimulus-type-faces">faces</a>; combined with: <a href="vocabulary.html#how-inserted">inserted</a>, <a href="vocabulary.html#game-report-on-self">report on self</a> (When naming fails, the player reports their retrieval state and what they partly know)
-  - [Feeling of knowing](../processes/awareness_agency_and_metacognition.md#hed-feeling-of-knowing), [Metacognitive monitoring](../processes/awareness_agency_and_metacognition.md#hed-metacognitive-monitoring)
-  - Rarely named items and famous faces provoke states where the name is known but cannot be produced, and the participant reports know / tip-of-the-tongue / do not know plus any partial information, adding a report on their own retrieval state to the naming job.
-* - Naming with Phonological/Semantic Cues
-
-    `hedvar_picture_naming__naming_with_phonological_semantic_cues`
-  - cue: <a href="vocabulary.html#rule-respond-to-rule-cue-feature-cue">feature cue</a>
-  - -
-  - When naming fails a hint is given (the first sound, or a description of the meaning), and whether the hint brings out the name is recorded.
-```
-
-## Versions
-
-Named ways of running the base form with the same job: another sense, material or
-device, or a named instrument. Each states only what differs from the base form and
-inherits the rest; a named instrument may differ in name only. A paper's task is
-compared with the base form or a variant, never with a version.
-
-```{list-table}
-:widths: 22 33 15 30
-:header-rows: 1
-
-* - Name
-  - What differs
-  - Processes added
-  - Note
-* - Blocked-Cyclic Naming
-
-    `hedvar_picture_naming__blocked_cyclic_naming`
-  - trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>, <a href="vocabulary.html#facet-trial-structure-blocked-trials">blocked trials</a>
-  - -
+  - - Cue: <a href="vocabulary.html#rule-respond-to-rule-cue-rule-cue">rule cue</a>
+    - Rule stability: <a href="vocabulary.html#rule-respond-to-rule-rule-stability-switches-on-cue">switches on cue</a>
+    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-pictures">pictures</a>
+    - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
+    - Population: <a href="vocabulary.html#facet-population-bilinguals">bilinguals</a>
+    - Also engages: [Set shifting](../processes/cognitive_flexibility_and_higher_order_executive_function.md#hed-set-shifting)
+* - <span id="variation-blocked-cyclic-naming"></span>Blocked-Cyclic Naming
   - A small picture set is named repeatedly in cycles, in blocks that are all one category or mixed, so that related names compete across trials.
-* - Object + Action Naming
-
-    `hedvar_picture_naming__object_action_naming`
-  - named form
-  - -
+  - - Rule stability: <a href="vocabulary.html#rule-respond-to-rule-rule-stability-fixed">fixed</a>
+    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-pictures">pictures</a>
+    - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>, <a href="vocabulary.html#facet-trial-structure-blocked-trials">blocked trials</a>
+    - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
+* - <span id="variation-naming-with-phonological-semantic-cues"></span>Naming with Phonological/Semantic Cues
+  - When naming fails a hint is given (the first sound, or a description of the meaning), and whether the hint brings out the name is recorded.
+  - - Cue: <a href="vocabulary.html#rule-respond-to-rule-cue-feature-cue">feature cue</a>
+    - Rule stability: <a href="vocabulary.html#rule-respond-to-rule-rule-stability-fixed">fixed</a>
+    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-pictures">pictures</a>
+    - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
+    - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
+* - <span id="variation-object-action-naming"></span>Object + Action Naming
   - Pictures of actions are added and the participant names the action with a verb or the object with a noun, in separate or mixed blocks.
+  - - Rule stability: <a href="vocabulary.html#rule-respond-to-rule-rule-stability-fixed">fixed</a>
+    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-pictures">pictures</a>
+    - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
+    - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
+* - <span id="variation-picture-naming-task-original-form"></span>Picture Naming Task, original form
+  - Provisional record of the form the task record described before 2026-12-12; its name and description are still to be written.
+  - - Rule stability: <a href="vocabulary.html#rule-respond-to-rule-rule-stability-fixed">fixed</a>
+    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-pictures">pictures</a>
+    - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
+    - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
+* - <span id="variation-tip-of-the-tongue-tot-paradigm"></span>Tip-of-the-Tongue (TOT) Paradigm
+  - Rarely named items and famous faces provoke states where the name is known but cannot be produced, and the participant reports know / tip-of-the-tongue / do not know plus any partial information, adding a report on their own retrieval state to the naming job.
+  - - Rule stability: <a href="vocabulary.html#rule-respond-to-rule-rule-stability-fixed">fixed</a>
+    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-pictures">pictures</a>, <a href="vocabulary.html#facet-stimulus-type-faces">faces</a>
+    - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
+    - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
+    - Combined with: <a href="vocabulary.html#how-inserted">inserted</a>, <a href="vocabulary.html#game-report-on-self">report on self</a> (When naming fails, the player reports their retrieval state and what they partly know)
+    - Also engages: [Feeling of knowing](../processes/awareness_agency_and_metacognition.md#hed-feeling-of-knowing), [Metacognitive monitoring](../processes/awareness_agency_and_metacognition.md#hed-metacognitive-monitoring)
 ```
 
 ## Studies compared with this task
@@ -163,4 +149,23 @@ This task is designed to engage the following processes:
 - Cognitive Atlas: [picture naming task](https://www.cognitiveatlas.org/task/id/tsk_4a57abb949cfb)
 
 - CogPO: [Naming (Overt) Paradigm](http://www.wiki.cogpo.org/index.php?title=Naming_%28Overt%29_Paradigm)
+
+### Datasets
+
+Datasets on [NEMAR](https://nemar.org) that run the task, from the task models of their papers:
+
+- planmemreplay: [10.82901/nemar.on004398](https://doi.org/10.82901/nemar.on004398)
+- Forced Picture Naming Task: [10.82901/nemar.on004554](https://doi.org/10.82901/nemar.on004554)
+- Auditory naming: [10.82901/nemar.on005545](https://doi.org/10.82901/nemar.on005545)
+- Picture naming: [10.82901/nemar.on006233](https://doi.org/10.82901/nemar.on006233)
+- Auditory Naming EC: [10.82901/nemar.on006910](https://doi.org/10.82901/nemar.on006910)
+- Visual Naming EC: [10.82901/nemar.on006914](https://doi.org/10.82901/nemar.on006914)
+
+Datasets that may run the task, not yet checked:
+
+- DataSet2: [10.82901/nemar.on002833](https://doi.org/10.82901/nemar.on002833)
+- HD-EEGtask(Dataset 1): [10.82901/nemar.on003420](https://doi.org/10.82901/nemar.on003420)
+- HD-EEGtask(Dataset 2): [10.82901/nemar.on003421](https://doi.org/10.82901/nemar.on003421)
+- tACS for Patients with Post-Stroke Anomia: [10.82901/nemar.on007314](https://doi.org/10.82901/nemar.on007314)
+- tACS for Patients with Post-Stroke Anomia: [10.82901/nemar.on007315](https://doi.org/10.82901/nemar.on007315)
 
