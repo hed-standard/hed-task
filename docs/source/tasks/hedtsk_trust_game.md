@@ -1,125 +1,96 @@
 (hedtsk_trust_game)=
 # Trust Game Task
 
-**HED task ID:** `hedtsk_trust_game`
-
 **Family:** [Social cognition and social choice tasks](families/social_cognition_and_games.md)
 
 **Also known as:** Trust Game, TG, Investment Game
 
-Two-stage exchange in which an investor transfers a fraction of an endowment (multiplied on receipt), and a trustee returns some fraction; amounts transferred index trust and reciprocity.
-
-## Description
-
 A sequential two-player game in which the investor decides how much of an endowment to send to the trustee; the sent amount is multiplied (typically 3x), and the trustee decides how much to return. The investor faces a dilemma: trusting yields potentially higher mutual payoffs but risks exploitation. fMRI reveals that trust decisions engage theory-of-mind regions (medial PFC, temporoparietal junction) and reward regions (ventral striatum) that track mutual cooperation and reciprocity.
 
-## Game model
+## Base form
 
-The base form of the task, the one the inclusion test defines, as a game, in the terms
-of the [game vocabulary](vocabulary.md). [The task model](../task_model.md) explains the
-parts. A variant states only what it changes.
+What every variation of the task has. The terms of the game are defined in the
+[game vocabulary](vocabulary.md).
 
-- **Game type:** <a href="vocabulary.html#game-interact-with-agent">Play against another player</a> (`interact_with_agent`)
-- **Game rules:** the answers that differ from the defaults of the game type
-  - *Is what is sent changed on the way?* <a href="vocabulary.html#rule-interact-with-agent-transfer-transformation-multiplied">multiplied</a>
-- **Game motivators:**
-  - *Is there an incentive or motivating factor beyond being asked?* <a href="vocabulary.html#motivator-incentive-outcome">outcome</a>
-  - *Can the player gain, lose, or both?* <a href="vocabulary.html#motivator-sign-gain">gain</a>
-  - *What earns the outcome, as the task is presented to the player?* <a href="vocabulary.html#motivator-earned-by-joint-moves">joint moves</a>
-  - *What is the outcome?* <a href="vocabulary.html#motivator-what-money">money</a>
-  - *Is the outcome real?* <a href="vocabulary.html#motivator-real-paid">paid</a>, <a href="vocabulary.html#motivator-real-hypothetical">hypothetical</a>
-- **Game phases:** none beyond the game's own structure
-- **Game facets:**
-  - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
-  - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-value-amounts">value amounts</a>
-  - Social aspect: <a href="vocabulary.html#facet-social-aspect-social-interaction">social interaction</a>
-  - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
-  - Trial structure: <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self paced trials</a>
-  - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
-- **Settings:** <a href="vocabulary.html#setting-reward-magnitude">reward magnitude</a>
-- **Material:** An endowment of money, the amount sent (multiplied, typically tripled) and the amount returned.
+- Does: An investor receives an endowment and chooses how much to send to a trustee. The amount is multiplied (typically tripled). The trustee decides how much to return to the investor.
+- Game type: <a href="vocabulary.html#game-interact-with-agent">Play against another player</a>
+- Move order: <a href="vocabulary.html#rule-interact-with-agent-move-order-sequential">sequential</a>
+- Partner: <a href="vocabulary.html#rule-interact-with-agent-partner-human">human</a>
+- Players acting: <a href="vocabulary.html#rule-interact-with-agent-players-acting-both">both</a>
+- Repetition: Depends on the variation
+- Transfer transformation: <a href="vocabulary.html#rule-interact-with-agent-transfer-transformation-multiplied">multiplied</a>
+- Incentive: <a href="vocabulary.html#motivator-incentive-outcome">outcome</a>
+- Sign: <a href="vocabulary.html#motivator-sign-gain">gain</a>
+- Earned by: <a href="vocabulary.html#motivator-earned-by-joint-moves">joint moves</a>
+- What: <a href="vocabulary.html#motivator-what-money">money</a>
+- Real: <a href="vocabulary.html#motivator-real-paid">paid</a>, <a href="vocabulary.html#motivator-real-hypothetical">hypothetical</a>
+- Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
+- Stimulus type: <a href="vocabulary.html#facet-stimulus-type-value-amounts">value amounts</a>
+- Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
+- Trial structure: <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self paced trials</a>
+- Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
+- Settings: <a href="vocabulary.html#setting-reward-magnitude">reward magnitude</a>
+- Material: An endowment of money, the amount sent (multiplied, typically tripled) and the amount returned.
 
-## Inclusion test
+An experiment is an instance of the task when it has the base form, varies at least
+one of the variables and records at least one of the measures below.
 
-An experiment is an instance of this task when its procedure matches, it manipulates at
-least one of the listed variables, and it records at least one of the listed measures.
+- Varies:
+  - Multiplication factor
+  - Endowment size
+  - Partner identity
+  - Reputation information
+  - One-shot vs. repeated
+- Measures:
+  - Amount invested (trust)
+  - Amount returned (trustworthiness)
+  - Investment and return ratios
 
-```{list-table}
-:widths: 15 85
-:header-rows: 0
+## Cognitive processes
 
-* - **Procedure**
-  - 1. An investor receives an endowment and chooses how much to send to a trustee.
-    2. The amount is multiplied (typically tripled).
-    3. The trustee decides how much to return to the investor.
-* - **Manipulations**
-  - - Multiplication factor
-    - Endowment size
-    - Partner identity
-    - Reputation information
-    - One-shot vs. repeated
-* - **Measurements**
-  - - Amount invested (trust)
-    - Amount returned (trustworthiness)
-    - Investment and return ratios
-```
+Every variation of the task is designed to engage:
 
-## Variants
+- [Social decision making](../processes/social_cognition_and_strategic_social_choice.md#hed-social-decision-making)
+- [Reciprocity](../processes/social_cognition_and_strategic_social_choice.md#hed-reciprocity)
+- [Perspective taking](../processes/social_cognition_and_strategic_social_choice.md#hed-perspective-taking)
+- [Risk processing](../processes/value_based_decision_making_under_risk_and_uncertainty.md#hed-risk-processing)
+- [Cooperation](../processes/social_cognition_and_strategic_social_choice.md#hed-cooperation)
 
-Attested forms of the task that change the participant's job: a rule, the phases, a
-second game combined in, or a change the vocabulary cannot yet code (said in the note).
-Each states only what differs from the base form above and inherits the rest. The
-identifier is `hedvar_<task>__<variant>`.
+Each variation lists the further processes it engages.
+
+## Variations
+
+The forms of the task that studies use, each described in full.
 
 ```{list-table}
-:widths: 22 33 15 30
+:widths: 20 40 40
 :header-rows: 1
 
-* - Name
-  - What differs
-  - Processes added
-  - Note
-* - One-Shot vs. Repeated
-
-    `hedvar_trust_game__one_shot_vs_repeated`
-  - feedback: <a href="vocabulary.html#facet-feedback-trial-feedback">trial feedback</a>; repetition: <a href="vocabulary.html#rule-interact-with-agent-repetition-iterated">iterated</a>
-  - -
-  - The exchange is repeated with the same partner over several rounds with each return shown, rather than played once with a stranger.
-* - Partner Selection Trust Game
-
-    `hedvar_trust_game__partner_selection_trust_game`
-  - named form
-  - -
-  - The investor first chooses which of several possible trustees to play with, from information about them, and then plays the usual game.
-```
-
-## Versions
-
-Named ways of running the base form with the same job: another sense, material or
-device, or a named instrument. Each states only what differs from the base form and
-inherits the rest; a named instrument may differ in name only. A paper's task is
-compared with the base form or a variant, never with a version.
-
-```{list-table}
-:widths: 22 33 15 30
-:header-rows: 1
-
-* - Name
-  - What differs
-  - Processes added
-  - Note
-* - Anonymous vs. Face-to-Face
-
-    `hedvar_trust_game__anonymous_vs_face_to_face`
-  - social aspect: <a href="vocabulary.html#facet-social-aspect-social-interaction">social interaction</a>, <a href="vocabulary.html#facet-social-aspect-social-stimuli">social stimuli</a>
-  - -
+* - Variation
+  - Description
+  - Variation differences
+* - <span id="variation-anonymous-vs-face-to-face"></span>Anonymous vs. Face-to-Face
   - Players either learn nothing about each other or meet, see a photograph or interact over video before playing.
-* - Social Identity Manipulation
-
-    `hedvar_trust_game__social_identity_manipulation`
-  - named form
-  - [In-group/out-group processing](../processes/social_cognition_and_strategic_social_choice.md#hed-in-group-out-group-processing)
+  - - Repetition: <a href="vocabulary.html#rule-interact-with-agent-repetition-one-shot">one shot</a>
+    - Social aspect: <a href="vocabulary.html#facet-social-aspect-social-interaction">social interaction</a>, <a href="vocabulary.html#facet-social-aspect-social-stimuli">social stimuli</a>
+* - <span id="variation-one-shot-vs-repeated"></span>One-Shot vs. Repeated
+  - The exchange is repeated with the same partner over several rounds with each return shown, rather than played once with a stranger.
+  - - Repetition: <a href="vocabulary.html#rule-interact-with-agent-repetition-iterated">iterated</a>
+    - Social aspect: <a href="vocabulary.html#facet-social-aspect-social-interaction">social interaction</a>
+    - Feedback: <a href="vocabulary.html#facet-feedback-trial-feedback">trial feedback</a>
+* - <span id="variation-partner-selection-trust-game"></span>Partner Selection Trust Game
+  - The investor first chooses which of several possible trustees to play with, from information about them, and then plays the usual game.
+  - - Repetition: <a href="vocabulary.html#rule-interact-with-agent-repetition-one-shot">one shot</a>
+    - Social aspect: <a href="vocabulary.html#facet-social-aspect-social-interaction">social interaction</a>
+* - <span id="variation-social-identity-manipulation"></span>Social Identity Manipulation
   - The investor is told the trustee is an in-group or an out-group member and transfers to the two are compared.
+  - - Repetition: <a href="vocabulary.html#rule-interact-with-agent-repetition-one-shot">one shot</a>
+    - Social aspect: <a href="vocabulary.html#facet-social-aspect-social-interaction">social interaction</a>
+    - Also engages: [In-group/out-group processing](../processes/social_cognition_and_strategic_social_choice.md#hed-in-group-out-group-processing)
+* - <span id="variation-trust-game-task-original-form"></span>Trust Game Task, original form
+  - Provisional record of the form the task record described before 2026-12-12; its name and description are still to be written.
+  - - Repetition: <a href="vocabulary.html#rule-interact-with-agent-repetition-one-shot">one shot</a>
+    - Social aspect: <a href="vocabulary.html#facet-social-aspect-social-interaction">social interaction</a>
 ```
 
 ## Cognitive processes

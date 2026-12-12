@@ -20,7 +20,7 @@ python src/paper_models.py new --out data/paper_models/<name>.json
 python src/paper_models.py new respond_to_rule --out data/paper_models/<name>.json
 
 # With the answers of the base form of a catalog task, to confirm or change:
-python src/paper_models.py new --from hedtsk_stroop_color_word --out data/paper_models/<name>.json
+python src/paper_models.py new --from hedtsk_stroop --out data/paper_models/<name>.json
 ```
 
 A paper with several tasks has one entry per task in `tasks`; copy the entry, or run `new` again and paste its entry in.
@@ -83,3 +83,11 @@ The checker validates each file against the schema and the vocabulary, and repor
 - **the differences from the catalog**: each part on which the task differs from the base form of the catalog task it names, or from the variant it names. A `base_form` or `variant` relation whose job differs, and a `new_variant` whose job does not, are flagged; delivery and motivator differences are listed only. `population` is not compared, because here it says who was tested.
 
 The differences are computed, so they are never typed into the file.
+
+## Game keys
+
+```bash
+python src/paper_models.py games --out game_keys.tsv
+```
+
+prints, as TSV, the game of every catalog base form, variant and version and of every task entry here. A game is the game type, every rule answer, the phases and the combined games; motivators and facets are not part of it. Its key is the game type followed by its non-default rule answers, phases and combined games, for example `respond_to_rule[response_demand=withhold_on_some]`; equal games have equal keys, and a rule left empty because no value fits is `?`, which matches any value. For each task entry the report gives whether it plays the base game of its catalog task or the game of one of its named variants, otherwise the rules on which it differs from the base game, and the other catalog tasks that play the same game.

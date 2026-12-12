@@ -1,147 +1,144 @@
 (hedtsk_visual_masking)=
 # Visual Masking Task
 
-**HED task ID:** `hedtsk_visual_masking`
-
 **Family:** [Perceptual judgment and psychophysics tasks](families/perceptual_judgment.md)
 
 **Also known as:** Backward Masking, Metacontrast Masking, Pattern Masking
 
-A brief target is rendered invisible or reduced in visibility by a preceding or following mask; variants include metacontrast, paracontrast, pattern, forward, backward, common-onset, and object-substitution masking.
-
-## Description
-
 Participants attempt to detect or discriminate brief, near-threshold visual stimuli that are rendered difficult to see through low contrast, brief duration, or metacontrast masking (a spatially adjacent, temporally trailing mask that suppresses visibility of the target without overlapping it spatially). The key dependent variable is not only accuracy but the relationship between trial-by-trial detection success and prestimulus brain states - particularly the phase and power of ongoing alpha (~10 Hz) and theta (~7 Hz) oscillations recorded via EEG. This paradigm demonstrates that conscious visual perception is not a passive, deterministic process but is gated by rhythmic fluctuations in cortical excitability, supporting pulsed-inhibition and perceptual-sampling theories.
 
-## Game model
+## Base form
 
-The base form of the task, the one the inclusion test defines, as a game, in the terms
-of the [game vocabulary](vocabulary.md). [The task model](../task_model.md) explains the
-parts. A variant states only what it changes.
+What every variation of the task has. The terms of the game are defined in the
+[game vocabulary](vocabulary.md).
 
-- **Game type:** <a href="vocabulary.html#game-respond-to-rule">Respond under a rule</a> (`respond_to_rule`)
-- **Game rules:** the answers that differ from the defaults of the game type
-  - *What does the rule ask about each stimulus?* <a href="vocabulary.html#rule-respond-to-rule-rule-asks-detect">detect</a>
-  - *What competes with the correct response?* <a href="vocabulary.html#rule-respond-to-rule-competitor-noise-or-mask">noise or mask</a>
-- **Game motivators:**
-  - *Is there an incentive or motivating factor beyond being asked?* <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
-- **Game phases:** none beyond the game's own structure
-- **Game facets:**
-  - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
-  - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>
-  - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
-  - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
-  - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
-- **Settings:** <a href="vocabulary.html#setting-spatial-separation">spatial separation</a>, <a href="vocabulary.html#setting-stimulus-intensity">stimulus intensity</a>
-- **Material:** A brief, near-threshold target with a mask before or after it (metacontrast, pattern and other mask types).
+- Does: A brief target stimulus is rendered invisible or reduced in visibility by a temporally adjacent mask. Participants detect, identify, or discriminate the target.
+- Game type: <a href="vocabulary.html#game-respond-to-rule">Respond under a rule</a>
+- Competitor: Depends on the variation
+- Cue: Depends on the variation
+- Response demand: <a href="vocabulary.html#rule-respond-to-rule-response-demand-always-respond">always respond</a>
+- Rule asks: Depends on the variation
+- Rule source: <a href="vocabulary.html#rule-respond-to-rule-rule-source-instructed">instructed</a>
+- Rule stability: <a href="vocabulary.html#rule-respond-to-rule-rule-stability-fixed">fixed</a>
+- Stream: <a href="vocabulary.html#rule-respond-to-rule-stream-discrete-trials">discrete trials</a>
+- Target stimulus rate: <a href="vocabulary.html#rule-respond-to-rule-target-stimulus-rate-frequent">frequent</a>
+- Incentive: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
+- Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
+- Settings: <a href="vocabulary.html#setting-spatial-separation">spatial separation</a>, <a href="vocabulary.html#setting-stimulus-intensity">stimulus intensity</a>
+- Material: A brief, near-threshold target with a mask before or after it (metacontrast, pattern and other mask types).
 
-## Inclusion test
+An experiment is an instance of the task when it has the base form, varies at least
+one of the variables and records at least one of the measures below.
 
-An experiment is an instance of this task when its procedure matches, it manipulates at
-least one of the listed variables, and it records at least one of the listed measures.
+- Varies:
+  - Mask type (metacontrast, pattern, backward, forward, common-onset, object-substitution, dichoptic suppression)
+  - SOA/ISA between target and mask
+  - Target-mask spatial relationship
+  - Mask energy
+  - Mask presence (no mask vs. masked target)
+  - Stimulus origin (TMS-evoked vs. visual flash)
+  - Preceding rhythmic flash train (target phase within the rhythm)
+  - Masked prime for a visible target
+- Measures:
+  - Target detection/identification accuracy or d-prime as a function of SOA (U-shaped or monotonic masking functions)
+  - Subjective visibility ratings
+  - Priming effects from unseen targets
 
-```{list-table}
-:widths: 15 85
-:header-rows: 0
+## Cognitive processes
 
-* - **Procedure**
-  - 1. A brief target stimulus is rendered invisible or reduced in visibility by a temporally adjacent mask.
-    2. Participants detect, identify, or discriminate the target.
-* - **Manipulations**
-  - - Mask type (metacontrast, pattern, backward, forward, common-onset, object-substitution, dichoptic suppression)
-    - SOA/ISA between target and mask
-    - Target-mask spatial relationship
-    - Mask energy
-    - Mask presence (no mask vs. masked target)
-    - Stimulus origin (TMS-evoked vs. visual flash)
-    - Preceding rhythmic flash train (target phase within the rhythm)
-    - Masked prime for a visible target
-* - **Measurements**
-  - - Target detection/identification accuracy or d-prime as a function of SOA (U-shaped or monotonic masking functions)
-    - Subjective visibility ratings
-    - Priming effects from unseen targets
-```
+Every variation of the task is designed to engage:
 
-## Variants
+- [Masking](../processes/awareness_agency_and_metacognition.md#hed-masking)
+- [Visual perception](../processes/face_and_object_perception.md#hed-visual-perception)
+- [Perceptual awareness](../processes/awareness_agency_and_metacognition.md#hed-perceptual-awareness)
+- [Attentional awareness](../processes/awareness_agency_and_metacognition.md#hed-attentional-awareness)
 
-Attested forms of the task that change the participant's job: a rule, the phases, a
-second game combined in, or a change the vocabulary cannot yet code (said in the note).
-Each states only what differs from the base form above and inherits the rest. The
-identifier is `hedvar_<task>__<variant>`.
+Each variation lists the further processes it engages.
+
+## Variations
+
+The forms of the task that studies use, each described in full.
 
 ```{list-table}
-:widths: 22 33 15 30
+:widths: 20 40 40
 :header-rows: 1
 
-* - Name
-  - What differs
-  - Processes added
-  - Note
-* - Phosphene Detection at Threshold
-
-    `hedvar_visual_masking__phosphene_detection_at_threshold`
-  - trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>, <a href="vocabulary.html#facet-trial-structure-adaptive-trials">adaptive trials</a>; competitor: <a href="vocabulary.html#rule-respond-to-rule-competitor-none">none</a>
-  - -
-  - A faint flash at threshold on a plain background with no mask at all; the participant reports whether it was seen.
-* - TMS-Evoked Phosphene Detection
-
-    `hedvar_visual_masking__tms_evoked_phosphene_detection`
-  - stimulus type: <a href="vocabulary.html#facet-stimulus-type-neuromodulation">neuromodulation</a>; task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-stimulator">stimulator</a>; competitor: <a href="vocabulary.html#rule-respond-to-rule-competitor-none">none</a>
-  - -
-  - A magnetic pulse over the occipital cortex produces the spot of light, with no stimulus at the eye and no mask, and the participant reports whether it was seen.
-* - Rhythmic Entrainment + Detection
-
-    `hedvar_visual_masking__rhythmic_entrainment_detection`
-  - competitor: <a href="vocabulary.html#rule-respond-to-rule-competitor-none">none</a>; cue: <a href="vocabulary.html#rule-respond-to-rule-cue-alerting-cue">alerting cue</a>
-  - -
-  - A regular train of flashes precedes a faint unmasked target and detection is measured against where the target falls in the rhythm; the train is coded as an alerting cue because it carries no information about the target.
-* - Masked Priming Variant
-
-    `hedvar_visual_masking__masked_priming_variant`
-  - rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-classify">classify</a>; competitor: <a href="vocabulary.html#rule-respond-to-rule-competitor-preceding-prime">preceding prime</a>
-  - -
-  - The masked item is never reported but primes the response to a later visible target that is classified.
-* - Backward Masking with Attentional Manipulation
-
-    `hedvar_visual_masking__backward_masking_with_attentional_manipulation`
-  - combined with: <a href="vocabulary.html#how-in-quick-succession">in quick succession</a>, <a href="vocabulary.html#game-respond-to-rule">respond to rule</a> (A second job draws attention away from the masked target)
-  - [Divided attention](../processes/selective_and_sustained_attention.md#hed-divided-attention)
-  - The masked target is embedded in a concurrent second task or a rapid stream so that attention is limited when it appears.
-```
-
-## Versions
-
-Named ways of running the base form with the same job: another sense, material or
-device, or a named instrument. Each states only what differs from the base form and
-inherits the rest; a named instrument may differ in name only. A paper's task is
-compared with the base form or a variant, never with a version.
-
-```{list-table}
-:widths: 22 33 15 30
-:header-rows: 1
-
-* - Name
-  - What differs
-  - Processes added
-  - Note
-* - Pattern Masking at Threshold
-
-    `hedvar_visual_masking__pattern_masking_at_threshold`
-  - stimulus type: <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>, <a href="vocabulary.html#facet-stimulus-type-letters">letters</a>, <a href="vocabulary.html#facet-stimulus-type-random-dots">random dots</a>, <a href="vocabulary.html#facet-stimulus-type-abstract-patterns">abstract patterns</a>; trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>, <a href="vocabulary.html#facet-trial-structure-adaptive-trials">adaptive trials</a>
-  - -
-  - The mask is a dense pattern covering the target's own location, presented just before or after it.
-* - Continuous Flash Suppression Threshold
-
-    `hedvar_visual_masking__continuous_flash_suppression_threshold`
-  - stimulus type: <a href="vocabulary.html#facet-stimulus-type-pictures">pictures</a>, <a href="vocabulary.html#facet-stimulus-type-abstract-patterns">abstract patterns</a>; task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-stereoscopic-display">stereoscopic display</a>; trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>, <a href="vocabulary.html#facet-trial-structure-adaptive-trials">adaptive trials</a>
-  - -
-  - A flashing pattern to one eye suppresses a faint image to the other for seconds, and the participant reports when it breaks through or whether it was present.
-* - Auditory Backward Masking
-
-    `hedvar_visual_masking__auditory_backward_masking`
-  - stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>; stimulus type: <a href="vocabulary.html#facet-stimulus-type-tones">tones</a>, <a href="vocabulary.html#facet-stimulus-type-noise">noise</a>; task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-headphones">headphones</a>
-  - [Auditory perception](../processes/auditory_and_pre_attentive_deviance_processing.md#hed-auditory-perception)
+* - Variation
+  - Description
+  - Variation differences
+* - <span id="variation-auditory-backward-masking"></span>Auditory Backward Masking
   - A brief tone followed by a noise burst after a variable delay, presence reported.
+  - - Competitor: <a href="vocabulary.html#rule-respond-to-rule-competitor-noise-or-mask">noise or mask</a>
+    - Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-detect">detect</a>
+    - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>
+    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-tones">tones</a>, <a href="vocabulary.html#facet-stimulus-type-noise">noise</a>
+    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-headphones">headphones</a>
+    - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
+    - Also engages: [Auditory perception](../processes/auditory_and_pre_attentive_deviance_processing.md#hed-auditory-perception)
+* - <span id="variation-backward-masking-with-attentional-manipulation"></span>Backward Masking with Attentional Manipulation
+  - The masked target is embedded in a concurrent second task or a rapid stream so that attention is limited when it appears.
+  - - Competitor: <a href="vocabulary.html#rule-respond-to-rule-competitor-noise-or-mask">noise or mask</a>
+    - Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-detect">detect</a>
+    - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
+    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>
+    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
+    - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
+    - Combined with: <a href="vocabulary.html#how-in-quick-succession">in quick succession</a>, <a href="vocabulary.html#game-respond-to-rule">respond to rule</a> (A second job draws attention away from the masked target)
+    - Also engages: [Divided attention](../processes/selective_and_sustained_attention.md#hed-divided-attention)
+* - <span id="variation-continuous-flash-suppression-threshold"></span>Continuous Flash Suppression Threshold
+  - A flashing pattern to one eye suppresses a faint image to the other for seconds, and the participant reports when it breaks through or whether it was present.
+  - - Competitor: <a href="vocabulary.html#rule-respond-to-rule-competitor-noise-or-mask">noise or mask</a>
+    - Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-detect">detect</a>
+    - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
+    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-pictures">pictures</a>, <a href="vocabulary.html#facet-stimulus-type-abstract-patterns">abstract patterns</a>
+    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-stereoscopic-display">stereoscopic display</a>
+    - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>, <a href="vocabulary.html#facet-trial-structure-adaptive-trials">adaptive trials</a>
+* - <span id="variation-masked-priming-variant"></span>Masked Priming Variant
+  - The masked item is never reported but primes the response to a later visible target that is classified.
+  - - Competitor: <a href="vocabulary.html#rule-respond-to-rule-competitor-preceding-prime">preceding prime</a>
+    - Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-classify">classify</a>
+    - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
+    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>
+    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
+    - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
+* - <span id="variation-pattern-masking-at-threshold"></span>Pattern Masking at Threshold
+  - The mask is a dense pattern covering the target's own location, presented just before or after it.
+  - - Competitor: <a href="vocabulary.html#rule-respond-to-rule-competitor-noise-or-mask">noise or mask</a>
+    - Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-detect">detect</a>
+    - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
+    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>, <a href="vocabulary.html#facet-stimulus-type-letters">letters</a>, <a href="vocabulary.html#facet-stimulus-type-random-dots">random dots</a>, <a href="vocabulary.html#facet-stimulus-type-abstract-patterns">abstract patterns</a>
+    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
+    - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>, <a href="vocabulary.html#facet-trial-structure-adaptive-trials">adaptive trials</a>
+* - <span id="variation-phosphene-detection-at-threshold"></span>Phosphene Detection at Threshold
+  - A faint flash at threshold on a plain background with no mask at all; the participant reports whether it was seen.
+  - - Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-detect">detect</a>
+    - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
+    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>
+    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
+    - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>, <a href="vocabulary.html#facet-trial-structure-adaptive-trials">adaptive trials</a>
+* - <span id="variation-rhythmic-entrainment-detection"></span>Rhythmic Entrainment + Detection
+  - A regular train of flashes precedes a faint unmasked target and detection is measured against where the target falls in the rhythm; the train is coded as an alerting cue because it carries no information about the target.
+  - - Cue: <a href="vocabulary.html#rule-respond-to-rule-cue-alerting-cue">alerting cue</a>
+    - Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-detect">detect</a>
+    - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
+    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>
+    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
+    - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
+* - <span id="variation-tms-evoked-phosphene-detection"></span>TMS-Evoked Phosphene Detection
+  - A magnetic pulse over the occipital cortex produces the spot of light, with no stimulus at the eye and no mask, and the participant reports whether it was seen.
+  - - Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-detect">detect</a>
+    - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
+    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-neuromodulation">neuromodulation</a>
+    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-stimulator">stimulator</a>
+    - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
+* - <span id="variation-visual-masking-task-original-form"></span>Visual Masking Task, original form
+  - Provisional record of the form the task record described before 2026-12-12; its name and description are still to be written.
+  - - Competitor: <a href="vocabulary.html#rule-respond-to-rule-competitor-noise-or-mask">noise or mask</a>
+    - Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-detect">detect</a>
+    - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
+    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>
+    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
+    - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
 ```
 
 ## Studies compared with this task

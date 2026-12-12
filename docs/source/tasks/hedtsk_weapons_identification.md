@@ -1,108 +1,85 @@
 (hedtsk_weapons_identification)=
 # Weapons Identification Task
 
-**HED task ID:** `hedtsk_weapons_identification`
-
 **Family:** [Conflict and interference tasks](families/conflict_and_interference.md) (also [Social cognition and social choice tasks](families/social_cognition_and_games.md))
 
 **Also known as:** Shooter Bias Task, Weapons Task, Payne Task
 
-Speeded categorization of tools vs weapons primed by faces of varying race; congruence effects index implicit racial bias in perception.
-
-## Description
-
 Participants view face primes (typically Black and White faces, presented briefly) followed by target objects that are either weapons (guns, knives) or non-threatening objects (tools, household items). Participants must rapidly classify the target object while ignoring the face prime. The paradigm measures implicit racial bias through two routes: behavioral errors (misclassifying tools as weapons more often after Black face primes) and EEG markers of error monitoring (enhanced ERN on racially biased error trials). The ERN enhancement on bias-consistent errors indicates that the anterior cingulate cortex detects the conflict between egalitarian goals and automatic stereotype-driven responses, with ERN amplitude predicting subsequent behavioral correction. This paradigm bridges social psychology, implicit cognition, and cognitive neuroscience by providing a neural signature of bias detection.
 
-## Game model
+## Base form
 
-The base form of the task, the one the inclusion test defines, as a game, in the terms
-of the [game vocabulary](vocabulary.md). [The task model](../task_model.md) explains the
-parts. A variant states only what it changes.
+What every variation of the task has. The terms of the game are defined in the
+[game vocabulary](vocabulary.md).
 
-- **Game type:** <a href="vocabulary.html#game-respond-to-rule">Respond under a rule</a> (`respond_to_rule`)
-- **Game rules:** the answers that differ from the defaults of the game type
-  - *What competes with the correct response?* <a href="vocabulary.html#rule-respond-to-rule-competitor-preceding-prime">preceding prime</a>
-- **Game motivators:**
-  - *Is there an incentive or motivating factor beyond being asked?* <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
-- **Game phases:** none beyond the game's own structure
-- **Game facets:**
-  - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
-  - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-pictures">pictures</a>, <a href="vocabulary.html#facet-stimulus-type-faces">faces</a>
-  - Social aspect: <a href="vocabulary.html#facet-social-aspect-social-stimuli">social stimuli</a>
-  - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
-  - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>, <a href="vocabulary.html#facet-trial-structure-deadline-trials">deadline trials</a>
-  - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
-- **Material:** A briefly shown Black or White face followed by a picture of a weapon (gun, knife) or a tool.
+- Does: A face (Black or White) is flashed briefly, followed by an object (weapon or tool). Participants classify the object. Racial bias is indexed by differential accuracy or speed.
+- Game type: <a href="vocabulary.html#game-respond-to-rule">Respond under a rule</a>
+- Competitor: Depends on the variation
+- Response demand: <a href="vocabulary.html#rule-respond-to-rule-response-demand-always-respond">always respond</a>
+- Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-classify">classify</a>
+- Rule source: <a href="vocabulary.html#rule-respond-to-rule-rule-source-instructed">instructed</a>
+- Rule stability: <a href="vocabulary.html#rule-respond-to-rule-rule-stability-fixed">fixed</a>
+- Stream: <a href="vocabulary.html#rule-respond-to-rule-stream-discrete-trials">discrete trials</a>
+- Target stimulus rate: <a href="vocabulary.html#rule-respond-to-rule-target-stimulus-rate-frequent">frequent</a>
+- Incentive: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
+- Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
+- Social aspect: <a href="vocabulary.html#facet-social-aspect-social-stimuli">social stimuli</a>
+- Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>, <a href="vocabulary.html#facet-trial-structure-deadline-trials">deadline trials</a>
+- Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
+- Material: A briefly shown Black or White face followed by a picture of a weapon (gun, knife) or a tool.
 
-## Inclusion test
+An experiment is an instance of the task when it has the base form, varies at least
+one of the variables and records at least one of the measures below.
 
-An experiment is an instance of this task when its procedure matches, it manipulates at
-least one of the listed variables, and it records at least one of the listed measures.
+- Varies:
+  - Face race
+  - Object type (weapon vs. tool)
+  - Presentation duration
+  - Response deadline
+- Measures:
+  - Signal-detection measures of racial bias (criterion shift)
+  - Error rate for weapon/tool by face race
+  - RT differences
+  - Shooter bias (shoot/don't-shoot variants)
 
-```{list-table}
-:widths: 15 85
-:header-rows: 0
+## Cognitive processes
 
-* - **Procedure**
-  - 1. A face (Black or White) is flashed briefly, followed by an object (weapon or tool).
-    2. Participants classify the object.
-    3. Racial bias is indexed by differential accuracy or speed.
-* - **Manipulations**
-  - - Face race
-    - Object type (weapon vs. tool)
-    - Presentation duration
-    - Response deadline
-* - **Measurements**
-  - - Signal-detection measures of racial bias (criterion shift)
-    - Error rate for weapon/tool by face race
-    - RT differences
-    - Shooter bias (shoot/don't-shoot variants)
-```
+Every variation of the task is designed to engage:
 
-## Variants
+- [Stereotyping](../processes/social_cognition_and_strategic_social_choice.md#hed-stereotyping)
+- [In-group/out-group processing](../processes/social_cognition_and_strategic_social_choice.md#hed-in-group-out-group-processing)
+- [Face perception](../processes/face_and_object_perception.md#hed-face-perception)
+- [Visual object recognition](../processes/face_and_object_perception.md#hed-visual-object-recognition)
+- [Response conflict](../processes/inhibitory_control_and_conflict_monitoring.md#hed-response-conflict)
+- [Perceptual decision making](../processes/perceptual_decision_making_evidence_accumulation.md#hed-perceptual-decision-making)
 
-Attested forms of the task that change the participant's job: a rule, the phases, a
-second game combined in, or a change the vocabulary cannot yet code (said in the note).
-Each states only what differs from the base form above and inherits the rest. The
-identifier is `hedvar_<task>__<variant>`.
+## Variations
+
+The forms of the task that studies use, each described in full.
 
 ```{list-table}
-:widths: 22 33 15 30
+:widths: 20 40 40
 :header-rows: 1
 
-* - Name
-  - What differs
-  - Processes added
-  - Note
-* - First-Person Shooter Task (Correll et al., 2002)
-
-    `hedvar_weapons_identification__first_person_shooter_task_correll_et_al_2002`
-  - stimulus type: <a href="vocabulary.html#facet-stimulus-type-pictures">pictures</a>; competitor: <a href="vocabulary.html#rule-respond-to-rule-competitor-irrelevant-dimension">irrelevant dimension</a>
-  - -
+* - Variation
+  - Description
+  - Variation differences
+* - <span id="variation-first-person-shooter-task-correll-et-al-2002"></span>First-Person Shooter Task (Correll et al., 2002)
   - Face and object are combined in one photograph of a man holding a gun or a harmless object, so the race competitor is an irrelevant dimension of the judged picture rather than a preceding prime, and the shoot/don't-shoot response is made within a deadline.
-```
-
-## Versions
-
-Named ways of running the base form with the same job: another sense, material or
-device, or a named instrument. Each states only what differs from the base form and
-inherits the rest; a named instrument may differ in name only. A paper's task is
-compared with the base form or a variant, never with a version.
-
-```{list-table}
-:widths: 22 33 15 30
-:header-rows: 1
-
-* - Name
-  - What differs
-  - Processes added
-  - Note
-* - Weapons Task in Virtual Reality
-
-    `hedvar_weapons_identification__weapons_task_in_virtual_reality`
-  - experimental environment: <a href="vocabulary.html#facet-experimental-environment-virtual-world">virtual world</a>; task I/O device: <a href="vocabulary.html#facet-task-io-device-immersive-display">immersive display</a>, <a href="vocabulary.html#facet-task-io-device-handheld-controller">handheld controller</a>
-  - -
+  - - Competitor: <a href="vocabulary.html#rule-respond-to-rule-competitor-irrelevant-dimension">irrelevant dimension</a>
+    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-pictures">pictures</a>
+    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
+* - <span id="variation-weapons-identification-task-original-form"></span>Weapons Identification Task, original form
+  - Provisional record of the form the task record described before 2026-12-12; its name and description are still to be written.
+  - - Competitor: <a href="vocabulary.html#rule-respond-to-rule-competitor-preceding-prime">preceding prime</a>
+    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-pictures">pictures</a>, <a href="vocabulary.html#facet-stimulus-type-faces">faces</a>
+    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
+* - <span id="variation-weapons-task-in-virtual-reality"></span>Weapons Task in Virtual Reality
   - The shooter scenes are presented in an immersive virtual environment and the participant aims and pulls a trigger on a hand-held controller.
+  - - Competitor: <a href="vocabulary.html#rule-respond-to-rule-competitor-preceding-prime">preceding prime</a>
+    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-pictures">pictures</a>, <a href="vocabulary.html#facet-stimulus-type-faces">faces</a>
+    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-immersive-display">immersive display</a>, <a href="vocabulary.html#facet-task-io-device-handheld-controller">handheld controller</a>
+    - Experimental environment: <a href="vocabulary.html#facet-experimental-environment-virtual-world">virtual world</a>
 ```
 
 ## Cognitive processes

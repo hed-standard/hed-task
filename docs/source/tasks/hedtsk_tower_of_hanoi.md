@@ -1,54 +1,58 @@
 (hedtsk_tower_of_hanoi)=
 # Tower of Hanoi Task
 
-**HED task ID:** `hedtsk_tower_of_hanoi`
-
 **Family:** [Rule use, planning and reasoning tasks](families/executive_and_reasoning.md)
 
 **Also known as:** Tower of Hanoi
 
-Move a stack of graded disks to another peg one at a time, never placing a larger disk on a smaller one; moves and time index planning.
-
-## Description
-
 A puzzle with disks of different sizes on three pegs. All disks must be moved to another peg, one at a time, without ever placing a larger disk on a smaller one. More moves are needed than in the Tower of London, and the rule about sizes must be kept in mind.
 
-## Game model
+## Base form
 
-The base form of the task, the one the inclusion test defines, as a game, in the terms
-of the [game vocabulary](vocabulary.md). [The task model](../task_model.md) explains the
-parts. A variant states only what it changes.
+What every variation of the task has. The terms of the game are defined in the
+[game vocabulary](vocabulary.md).
 
-- **Game type:** <a href="vocabulary.html#game-solve-problem">Solve a puzzle</a> (`solve_problem`)
-- **Game rules:** none are defined for this game type
-- **Game motivators:**
-  - *Is there an incentive or motivating factor beyond being asked?* <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
-- **Game phases:** none beyond the game's own structure
-- **Game facets:**
-  - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
-  - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-game-objects">game objects</a>
-  - Trial structure: <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self paced trials</a>
-  - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
-- **Material:** Disks of graded sizes stacked on three pegs.
+- Does: Disks of graded sizes are stacked on one of three pegs. Participants move the disks one at a time to another peg, never placing a larger disk on a smaller one, in as few moves as possible.
+- Game type: <a href="vocabulary.html#game-solve-problem">Solve a puzzle</a>
+- Incentive: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
+- Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
+- Stimulus type: <a href="vocabulary.html#facet-stimulus-type-game-objects">game objects</a>
+- Trial structure: <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self paced trials</a>
+- Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
+- Material: Disks of graded sizes stacked on three pegs.
 
-## Inclusion test
+An experiment is an instance of the task when it has the base form, varies at least
+one of the variables and records at least one of the measures below.
 
-An experiment is an instance of this task when its procedure matches, it manipulates at
-least one of the listed variables, and it records at least one of the listed measures.
+- Varies:
+  - Number of disks
+- Measures:
+  - Number of moves
+  - Excess moves
+  - Total solution time
+
+## Cognitive processes
+
+Every variation of the task is designed to engage:
+
+- [Planning](../processes/reasoning_and_problem_solving.md#hed-planning)
+- [Means-ends analysis](../processes/reasoning_and_problem_solving.md#hed-means-ends-analysis)
+- [Subgoaling](../processes/reasoning_and_problem_solving.md#hed-subgoaling)
+- [Working memory](../processes/short_term_and_working_memory.md#hed-working-memory)
+- [Strategy use](../processes/cognitive_flexibility_and_higher_order_executive_function.md#hed-strategy-use)
+
+## Variations
+
+The forms of the task that studies use, each described in full.
 
 ```{list-table}
-:widths: 15 85
-:header-rows: 0
+:widths: 25 75
+:header-rows: 1
 
-* - **Procedure**
-  - 1. Disks of graded sizes are stacked on one of three pegs.
-    2. Participants move the disks one at a time to another peg, never placing a larger disk on a smaller one, in as few moves as possible.
-* - **Manipulations**
-  - Number of disks
-* - **Measurements**
-  - - Number of moves
-    - Excess moves
-    - Total solution time
+* - Variation
+  - Description
+* - <span id="variation-tower-of-hanoi-task-original-form"></span>Tower of Hanoi Task, original form
+  - Provisional record of the form the task record described before 2026-12-12; its name and description are still to be written.
 ```
 
 ## Cognitive processes

@@ -1,102 +1,78 @@
 (hedtsk_reading_the_mind_in_the_eyes)=
 # Reading the Mind in the Eyes Task
 
-**HED task ID:** `hedtsk_reading_the_mind_in_the_eyes`
-
 **Family:** [Social cognition and social choice tasks](families/social_cognition_and_games.md)
 
-**Also known as:** RMET, Eyes Test, Baron-Cohen Eyes Task, Reading the Mind in the Eyes Test
-
-Choice of the best-matching mental-state word for a photograph of the eye region; accuracy indexes complex emotion and mental-state inference.
-
-## Description
+**Also known as:** RMET, Eyes Test, Baron-Cohen Eyes Task, Reading the Mind in the Eyes Test, RMET Short Form, RMET Child Version
 
 Participants view photographs showing only the eye and eyebrow region of actors and select which of four mental state descriptors best describes the person's thoughts or feelings. The revised version contains 36 photographs, each with four choices ranging from basic emotions to complex cognitive states (e.g., "sarcastic," "despondent"). The task indexes affective theory of mind and shows deficits in autism spectrum conditions. Performance correlates with amygdala and left inferior frontal gyrus activity.
 
-## Game model
+## Base form
 
-The base form of the task, the one the inclusion test defines, as a game, in the terms
-of the [game vocabulary](vocabulary.md). [The task model](../task_model.md) explains the
-parts. A variant states only what it changes.
+What every variation of the task has. The terms of the game are defined in the
+[game vocabulary](vocabulary.md).
 
-- **Game type:** <a href="vocabulary.html#game-respond-to-rule">Respond under a rule</a> (`respond_to_rule`)
-- **Game rules:** every rule takes the default of the game type
-- **Game motivators:**
-  - *Is there an incentive or motivating factor beyond being asked?* <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
-- **Game phases:** none beyond the game's own structure
-- **Game facets:**
-  - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
-  - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-words">words</a>, <a href="vocabulary.html#facet-stimulus-type-faces">faces</a>
-  - Emotional aspect: <a href="vocabulary.html#facet-emotional-aspect-explicit-emotion-task">explicit emotion task</a>, <a href="vocabulary.html#facet-emotional-aspect-emotional-stimuli">emotional stimuli</a>
-  - Social aspect: <a href="vocabulary.html#facet-social-aspect-explicit-social-task">explicit social task</a>, <a href="vocabulary.html#facet-social-aspect-social-stimuli">social stimuli</a>
-  - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
-  - Trial structure: <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self paced trials</a>
-  - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
-- **Settings:** <a href="vocabulary.html#setting-number-of-alternatives">number of alternatives</a>, <a href="vocabulary.html#setting-number-of-trials">number of trials</a>
-- **Material:** Photographs of the eye region of actors' faces, each with four mental-state words ranging from basic emotions to complex states.
+- Does: Participants view photographs of the eye region of faces and select the mental state (from four word options) that best describes what the person is thinking or feeling.
+- Game type: <a href="vocabulary.html#game-respond-to-rule">Respond under a rule</a>
+- Response demand: <a href="vocabulary.html#rule-respond-to-rule-response-demand-always-respond">always respond</a>
+- Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-classify">classify</a>
+- Rule source: <a href="vocabulary.html#rule-respond-to-rule-rule-source-instructed">instructed</a>
+- Rule stability: <a href="vocabulary.html#rule-respond-to-rule-rule-stability-fixed">fixed</a>
+- Stream: <a href="vocabulary.html#rule-respond-to-rule-stream-discrete-trials">discrete trials</a>
+- Target stimulus rate: <a href="vocabulary.html#rule-respond-to-rule-target-stimulus-rate-frequent">frequent</a>
+- Incentive: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
+- Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
+- Emotional aspect: <a href="vocabulary.html#facet-emotional-aspect-explicit-emotion-task">explicit emotion task</a>, <a href="vocabulary.html#facet-emotional-aspect-emotional-stimuli">emotional stimuli</a>
+- Social aspect: <a href="vocabulary.html#facet-social-aspect-explicit-social-task">explicit social task</a>, <a href="vocabulary.html#facet-social-aspect-social-stimuli">social stimuli</a>
+- Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
+- Trial structure: <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self paced trials</a>
+- Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
+- Settings: <a href="vocabulary.html#setting-number-of-alternatives">number of alternatives</a>, <a href="vocabulary.html#setting-number-of-trials">number of trials</a>
+- Material: Photographs of the eye region of actors' faces, each with four mental-state words ranging from basic emotions to complex states.
 
-## Inclusion test
+An experiment is an instance of the task when it has the base form, varies at least
+one of the variables and records at least one of the measures below.
 
-An experiment is an instance of this task when its procedure matches, it manipulates at
-least one of the listed variables, and it records at least one of the listed measures.
+- Varies:
+  - Number of items (typically 36)
+  - Response options
+  - Presentation duration
+  - Basic vs. complex mental states
+  - Stimulus format (dynamic video vs. still photograph)
+- Measures:
+  - Total correct
+  - Comparison to normative data
+  - Errors by emotion category
 
-```{list-table}
-:widths: 15 85
-:header-rows: 0
+## Cognitive processes
 
-* - **Procedure**
-  - Participants view photographs of the eye region of faces and select the mental state (from four word options) that best describes what the person is thinking or feeling.
-* - **Manipulations**
-  - - Number of items (typically 36)
-    - Response options
-    - Presentation duration
-    - Basic vs. complex mental states
-    - Stimulus format (dynamic video vs. still photograph)
-* - **Measurements**
-  - - Total correct
-    - Comparison to normative data
-    - Errors by emotion category
-```
+Every variation of the task is designed to engage:
 
-## Versions
+- [Perspective taking](../processes/social_cognition_and_strategic_social_choice.md#hed-perspective-taking)
+- [Emotion recognition](../processes/emotion_perception_and_regulation.md#hed-emotion-recognition)
+- [Social perception](../processes/social_cognition_and_strategic_social_choice.md#hed-social-perception)
+- [Face perception](../processes/face_and_object_perception.md#hed-face-perception)
 
-Named ways of running the base form with the same job: another sense, material or
-device, or a named instrument. Each states only what differs from the base form and
-inherits the rest; a named instrument may differ in name only. A paper's task is
-compared with the base form or a variant, never with a version.
+## Variations
+
+The forms of the task that studies use, each described in full.
 
 ```{list-table}
-:widths: 22 33 15 30
+:widths: 20 40 40
 :header-rows: 1
 
-* - Name
-  - What differs
-  - Processes added
-  - Note
-* - RMET Short Form (15-18 items)
-
-    `hedvar_reading_the_mind_in_the_eyes__rmet_short_form_15_18_items`
-  - named form
-  - -
-  - A named short instrument of 15 to 18 of the same items; no design change.
-* - RMET Child Version
-
-    `hedvar_reading_the_mind_in_the_eyes__rmet_child_version`
-  - population: <a href="vocabulary.html#facet-population-children">children</a>
-  - -
-  - A named 28-item instrument with simpler words and photographs chosen for children; no design change.
-* - Dynamic Eyes Task
-
-    `hedvar_reading_the_mind_in_the_eyes__dynamic_eyes`
-  - stimulus type: <a href="vocabulary.html#facet-stimulus-type-faces">faces</a>, <a href="vocabulary.html#facet-stimulus-type-video">video</a>, <a href="vocabulary.html#facet-stimulus-type-words">words</a>
-  - -
+* - Variation
+  - Description
+  - Variation differences
+* - <span id="variation-dynamic-eyes-task"></span>Dynamic Eyes Task
   - Short video clips of the eye region in motion replace the still photographs; the four-word choice is unchanged.
-* - Full-Face vs. Eyes-Only
-
-    `hedvar_reading_the_mind_in_the_eyes__full_face_vs_eyes_only`
-  - named form
-  - -
+  - - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-faces">faces</a>, <a href="vocabulary.html#facet-stimulus-type-video">video</a>, <a href="vocabulary.html#facet-stimulus-type-words">words</a>
+* - <span id="variation-full-face-vs-eyes-only"></span>Full-Face vs. Eyes-Only
   - The same choices are made for whole faces in one condition and the eye region alone in another, to measure what is lost when only the eyes are visible.
+  - - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-words">words</a>, <a href="vocabulary.html#facet-stimulus-type-faces">faces</a>
+* - <span id="variation-reading-the-mind-in-the-eyes-task-original-form"></span>Reading the Mind in the Eyes Task, original form
+  - Provisional record of the form the task record described before 2026-12-12; its name and description are still to be written.
+  - - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-words">words</a>, <a href="vocabulary.html#facet-stimulus-type-faces">faces</a>
 ```
 
 ## Cognitive processes

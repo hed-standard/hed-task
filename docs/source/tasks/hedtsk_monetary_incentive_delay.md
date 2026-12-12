@@ -1,101 +1,95 @@
 (hedtsk_monetary_incentive_delay)=
 # Monetary Incentive Delay Task
 
-**HED task ID:** `hedtsk_monetary_incentive_delay`
-
 **Family:** [Reward, risk and value-based choice tasks](families/reward_and_value_choice.md)
 
 **Also known as:** MID, Monetary Incentive Delay
 
-Cue predicts potential monetary gain or loss; speeded target response determines outcome. Striatal activity to cues indexes reward anticipation.
-
-## Description
-
 The Monetary Incentive Delay Task is the dominant paradigm for neuroimaging studies of reward anticipation and consumption. On each trial, a cue signals the potential outcome: reward (gain), loss avoidance, or neutral. After a variable delay period, participants respond to a briefly presented target; successful responses earn the reward (or avoid the loss). The critical contrast is neural activity during the anticipation period (cue-to-target), which robustly activates the ventral striatum/nucleus accumbens, versus the outcome period (after response), which more strongly engages ventromedial prefrontal cortex. The MID has been widely adopted in clinical neuroimaging of addiction, depression, and schizophrenia.
 
-## Game model
+## Base form
 
-The base form of the task, the one the inclusion test defines, as a game, in the terms
-of the [game vocabulary](vocabulary.md). [The task model](../task_model.md) explains the
-parts. A variant states only what it changes.
+What every variation of the task has. The terms of the game are defined in the
+[game vocabulary](vocabulary.md).
 
-- **Game type:** <a href="vocabulary.html#game-respond-to-rule">Respond under a rule</a> (`respond_to_rule`)
-- **Game rules:** the answers that differ from the defaults of the game type
-  - *What does the rule ask about each stimulus?* <a href="vocabulary.html#rule-respond-to-rule-rule-asks-detect">detect</a>
-  - *Does a cue come before the target?* <a href="vocabulary.html#rule-respond-to-rule-cue-incentive-cue">incentive cue</a>
-- **Game motivators:**
-  - *Is there an incentive or motivating factor beyond being asked?* <a href="vocabulary.html#motivator-incentive-outcome">outcome</a>
-  - *Can the player gain, lose, or both?* <a href="vocabulary.html#motivator-sign-both">both</a>
-  - *What earns the outcome, as the task is presented to the player?* <a href="vocabulary.html#motivator-earned-by-performance">performance</a>
-  - *What is the outcome?* <a href="vocabulary.html#motivator-what-money">money</a>
-  - *Is the outcome real?* <a href="vocabulary.html#motivator-real-paid">paid</a>
-- **Game phases:** none beyond the game's own structure
-- **Game facets:**
-  - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
-  - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-value-amounts">value amounts</a>, <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>
-  - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
-  - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>, <a href="vocabulary.html#facet-trial-structure-adaptive-trials">adaptive trials</a>
-  - Feedback: <a href="vocabulary.html#facet-feedback-trial-feedback">trial feedback</a>
-  - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
-- **Material:** A cue signalling a possible money gain, a possible loss or nothing, a briefly shown target, and the outcome of the trial.
+- Does: A cue signals potential reward, loss, or neutral outcome. After a delay, a target appears and participants make a speeded response. Outcome depends on response speed.
+- Game type: <a href="vocabulary.html#game-respond-to-rule">Respond under a rule</a>
+- Cue: <a href="vocabulary.html#rule-respond-to-rule-cue-incentive-cue">incentive cue</a>
+- Response demand: <a href="vocabulary.html#rule-respond-to-rule-response-demand-always-respond">always respond</a>
+- Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-detect">detect</a>
+- Rule source: <a href="vocabulary.html#rule-respond-to-rule-rule-source-instructed">instructed</a>
+- Rule stability: <a href="vocabulary.html#rule-respond-to-rule-rule-stability-fixed">fixed</a>
+- Stream: <a href="vocabulary.html#rule-respond-to-rule-stream-discrete-trials">discrete trials</a>
+- Target stimulus rate: <a href="vocabulary.html#rule-respond-to-rule-target-stimulus-rate-frequent">frequent</a>
+- Incentive: <a href="vocabulary.html#motivator-incentive-outcome">outcome</a>
+- Sign: <a href="vocabulary.html#motivator-sign-both">both</a>
+- Earned by: <a href="vocabulary.html#motivator-earned-by-performance">performance</a>
+- What: <a href="vocabulary.html#motivator-what-money">money</a>
+- Real: <a href="vocabulary.html#motivator-real-paid">paid</a>
+- Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
+- Feedback: <a href="vocabulary.html#facet-feedback-trial-feedback">trial feedback</a>
+- Material: A cue signalling a possible money gain, a possible loss or nothing, a briefly shown target, and the outcome of the trial.
 
-## Inclusion test
+An experiment is an instance of the task when it has the base form, varies at least
+one of the variables and records at least one of the measures below.
 
-An experiment is an instance of this task when its procedure matches, it manipulates at
-least one of the listed variables, and it records at least one of the listed measures.
+- Varies:
+  - Cue type (reward magnitude, loss magnitude, neutral)
+  - Target duration (titrated to ~66% hit rate)
+  - Cue content (drug-related vs. neutral)
+  - Response effort (grip force or repeated presses vs. single press)
+- Measures:
+  - RT by cue condition
+  - FMRI activation in ventral striatum (anticipation) and medial PFC (outcome)
+  - Hit rate
 
-```{list-table}
-:widths: 15 85
-:header-rows: 0
+## Cognitive processes
 
-* - **Procedure**
-  - 1. A cue signals potential reward, loss, or neutral outcome.
-    2. After a delay, a target appears and participants make a speeded response.
-    3. Outcome depends on response speed.
-* - **Manipulations**
-  - - Cue type (reward magnitude, loss magnitude, neutral)
-    - Target duration (titrated to ~66% hit rate)
-    - Cue content (drug-related vs. neutral)
-    - Response effort (grip force or repeated presses vs. single press)
-* - **Measurements**
-  - - RT by cue condition
-    - fMRI activation in ventral striatum (anticipation) and medial PFC (outcome)
-    - Hit rate
-```
+Every variation of the task is designed to engage:
 
-## Versions
+- [Reward anticipation](../processes/reward_anticipation_and_motivation.md#hed-reward-anticipation)
+- [Incentive salience](../processes/reward_anticipation_and_motivation.md#hed-incentive-salience)
+- [Approach motivation](../processes/reward_anticipation_and_motivation.md#hed-approach-motivation)
+- [Response execution](../processes/motor_preparation_timing_and_execution.md#hed-response-execution)
 
-Named ways of running the base form with the same job: another sense, material or
-device, or a named instrument. Each states only what differs from the base form and
-inherits the rest; a named instrument may differ in name only. A paper's task is
-compared with the base form or a variant, never with a version.
+Each variation lists the further processes it engages.
+
+## Variations
+
+The forms of the task that studies use, each described in full.
 
 ```{list-table}
-:widths: 22 33 15 30
+:widths: 20 40 40
 :header-rows: 1
 
-* - Name
-  - What differs
-  - Processes added
-  - Note
-* - MID with Drug Cues
-
-    `hedvar_monetary_incentive_delay__mid_with_drug_cues`
-  - stimulus type: <a href="vocabulary.html#facet-stimulus-type-pictures">pictures</a>, <a href="vocabulary.html#facet-stimulus-type-value-amounts">value amounts</a>; population: <a href="vocabulary.html#facet-population-patients">patients</a>
-  - -
+* - Variation
+  - Description
+  - Variation differences
+* - <span id="variation-mid-with-drug-cues"></span>MID with Drug Cues
   - The cues or rewards are pictures of a substance and the task is run with people who use that substance.
-* - Passive MID
-
-    `hedvar_monetary_incentive_delay__passive_mid`
-  - task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>; trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
-  - -
-  - The cue and outcome are shown but the participant presses nothing, with wins and losses following a preset schedule.
-* - MID with Effort Component
-
-    `hedvar_monetary_incentive_delay__mid_with_effort_component`
-  - task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-grip-force-device">grip force device</a>
-  - [Effort allocation](../processes/reward_anticipation_and_motivation.md#hed-effort-allocation)
+  - - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-pictures">pictures</a>, <a href="vocabulary.html#facet-stimulus-type-value-amounts">value amounts</a>
+    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
+    - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>, <a href="vocabulary.html#facet-trial-structure-adaptive-trials">adaptive trials</a>
+    - Population: <a href="vocabulary.html#facet-population-patients">patients</a>
+* - <span id="variation-mid-with-effort-component"></span>MID with Effort Component
   - Instead of one quick press the participant must squeeze a hand grip hard enough or press a key many times to earn the cued reward.
+  - - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-value-amounts">value amounts</a>, <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>
+    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-grip-force-device">grip force device</a>
+    - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>, <a href="vocabulary.html#facet-trial-structure-adaptive-trials">adaptive trials</a>
+    - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
+    - Also engages: [Effort allocation](../processes/reward_anticipation_and_motivation.md#hed-effort-allocation)
+* - <span id="variation-monetary-incentive-delay-task-original-form"></span>Monetary Incentive Delay Task, original form
+  - Provisional record of the form the task record described before 2026-12-12; its name and description are still to be written.
+  - - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-value-amounts">value amounts</a>, <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>
+    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
+    - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>, <a href="vocabulary.html#facet-trial-structure-adaptive-trials">adaptive trials</a>
+    - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
+* - <span id="variation-passive-mid"></span>Passive MID
+  - The cue and outcome are shown but the participant presses nothing, with wins and losses following a preset schedule.
+  - - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-value-amounts">value amounts</a>, <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>
+    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
+    - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
+    - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
 ```
 
 ## Cognitive processes

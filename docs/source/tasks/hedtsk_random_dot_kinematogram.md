@@ -1,94 +1,81 @@
 (hedtsk_random_dot_kinematogram)=
 # Random Dot Kinematogram Task
 
-**HED task ID:** `hedtsk_random_dot_kinematogram`
-
 **Family:** [Perceptual judgment and psychophysics tasks](families/perceptual_judgment.md)
 
 **Also known as:** Dot Motion, Random Dot Kinematogram, RDK, Dot Motion Task
 
-A field of moving dots in which a variable fraction move coherently; direction judgments and RT under varying coherence support drift-diffusion modeling of perceptual decisions.
-
-## Description
-
 The random dot kinematogram presents a field of moving dots in which a variable proportion move coherently in one direction while the remainder move randomly. Participants judge the direction of coherent motion, and the proportion of coherently moving dots parametrically controls task difficulty. This paradigm is the foundational tool for studying perceptual decision-making and has been central to establishing the neural basis of evidence accumulation, linking single-neuron recordings in area MT/V5 and LIP to drift-diffusion models of choice. It bridges sensory processing and decision-making in a way no other paradigm does as cleanly.
 
-## Game model
+## Base form
 
-The base form of the task, the one the inclusion test defines, as a game, in the terms
-of the [game vocabulary](vocabulary.md). [The task model](../task_model.md) explains the
-parts. A variant states only what it changes.
+What every variation of the task has. The terms of the game are defined in the
+[game vocabulary](vocabulary.md).
 
-- **Game type:** <a href="vocabulary.html#game-respond-to-rule">Respond under a rule</a> (`respond_to_rule`)
-- **Game rules:** the answers that differ from the defaults of the game type
-  - *What competes with the correct response?* <a href="vocabulary.html#rule-respond-to-rule-competitor-noise-or-mask">noise or mask</a>
-- **Game motivators:**
-  - *Is there an incentive or motivating factor beyond being asked?* <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
-- **Game phases:** none beyond the game's own structure
-- **Game facets:**
-  - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
-  - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-random-dots">random dots</a>
-  - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
-  - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
-  - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
-- **Settings:** <a href="vocabulary.html#setting-number-of-alternatives">number of alternatives</a>, <a href="vocabulary.html#setting-reward-magnitude">reward magnitude</a>, <a href="vocabulary.html#setting-stimulus-intensity">stimulus intensity</a>
-- **Material:** A field of moving dots, a variable proportion moving coherently in one direction and the rest randomly.
-- **Combined with:** <a href="vocabulary.html#how-throughout">throughout</a>, [Fixate Task](hedtsk_fixate.md) (Gaze is held on the fixation target while the main game is played)
+- Does: A field of moving dots is displayed. a proportion move coherently in one direction while the rest move randomly. Participants judge the direction of coherent motion.
+- Game type: <a href="vocabulary.html#game-respond-to-rule">Respond under a rule</a>
+- Competitor: <a href="vocabulary.html#rule-respond-to-rule-competitor-noise-or-mask">noise or mask</a>
+- Response demand: <a href="vocabulary.html#rule-respond-to-rule-response-demand-always-respond">always respond</a>
+- Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-classify">classify</a>
+- Rule source: <a href="vocabulary.html#rule-respond-to-rule-rule-source-instructed">instructed</a>
+- Rule stability: <a href="vocabulary.html#rule-respond-to-rule-rule-stability-fixed">fixed</a>
+- Stream: <a href="vocabulary.html#rule-respond-to-rule-stream-discrete-trials">discrete trials</a>
+- Target stimulus rate: <a href="vocabulary.html#rule-respond-to-rule-target-stimulus-rate-frequent">frequent</a>
+- Incentive: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
+- Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
+- Stimulus type: <a href="vocabulary.html#facet-stimulus-type-random-dots">random dots</a>
+- Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
+- Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
+- Settings: <a href="vocabulary.html#setting-number-of-alternatives">number of alternatives</a>, <a href="vocabulary.html#setting-reward-magnitude">reward magnitude</a>, <a href="vocabulary.html#setting-stimulus-intensity">stimulus intensity</a>
+- Combined with: <a href="vocabulary.html#how-throughout">throughout</a>, [Fixate Task](hedtsk_fixate.md) (Gaze is held on the fixation target while the main game is played)
+- Material: A field of moving dots, a variable proportion moving coherently in one direction and the rest randomly.
 
-## Inclusion test
+An experiment is an instance of the task when it has the base form, varies at least
+one of the variables and records at least one of the measures below.
 
-An experiment is an instance of this task when its procedure matches, it manipulates at
-least one of the listed variables, and it records at least one of the listed measures.
+- Varies:
+  - Coherence level (% coherent dots)
+  - Speed-accuracy instructions
+  - Number of alternatives
+  - Reward asymmetry
+  - Stimulus duration (free response vs. fixed-duration interrogation)
+- Measures:
+  - Accuracy and RT as functions of coherence
+  - Psychometric and chronometric functions
+  - Drift rate and threshold parameters from diffusion model fits
 
-```{list-table}
-:widths: 15 85
-:header-rows: 0
+## Cognitive processes
 
-* - **Procedure**
-  - 1. A field of moving dots is displayed.
-    2. a proportion move coherently in one direction while the rest move randomly.
-    3. Participants judge the direction of coherent motion.
-* - **Manipulations**
-  - - Coherence level (% coherent dots)
-    - Speed-accuracy instructions
-    - Number of alternatives
-    - Reward asymmetry
-    - Stimulus duration (free response vs. fixed-duration interrogation)
-* - **Measurements**
-  - - Accuracy and RT as functions of coherence
-    - Psychometric and chronometric functions
-    - Drift rate and threshold parameters from diffusion model fits
-```
+Every variation of the task is designed to engage:
 
-## Versions
+- [Perceptual decision making](../processes/perceptual_decision_making_evidence_accumulation.md#hed-perceptual-decision-making)
+- [Motion perception](../processes/face_and_object_perception.md#hed-motion-perception)
+- [Selective attention](../processes/selective_and_sustained_attention.md#hed-selective-attention)
+- [Response selection](../processes/motor_preparation_timing_and_execution.md#hed-response-selection)
+- [Visual perception](../processes/face_and_object_perception.md#hed-visual-perception)
 
-Named ways of running the base form with the same job: another sense, material or
-device, or a named instrument. Each states only what differs from the base form and
-inherits the rest; a named instrument may differ in name only. A paper's task is
-compared with the base form or a variant, never with a version.
+## Variations
+
+The forms of the task that studies use, each described in full.
 
 ```{list-table}
-:widths: 22 33 15 30
+:widths: 20 40 40
 :header-rows: 1
 
-* - Name
-  - What differs
-  - Processes added
-  - Note
-* - Pulse Paradigm
-
-    `hedvar_random_dot_kinematogram__pulse_paradigm`
-  - named form
-  - -
-  - The display stays at zero or low coherence and a brief 100 ms burst of coherent motion is inserted at a chosen moment.
-* - Multi-Alternative Motion Discrimination
-
-    `hedvar_random_dot_kinematogram__multi_alternative_motion_discrimination`
+* - Variation
+  - Description
+  - Variation differences
+* - <span id="variation-multi-alternative-motion-discrimination"></span>Multi-Alternative Motion Discrimination
 
     Cognitive Atlas: [motion discrimination task](https://www.cognitiveatlas.org/task/id/trm_553fc63a54ae6) (close match)
-  - task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-eye-tracker">eye tracker</a>
-  - -
   - The coherent motion can be in one of four or more directions and the participant indicates which, often with an eye movement.
+  - - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-eye-tracker">eye tracker</a>
+* - <span id="variation-pulse-paradigm"></span>Pulse Paradigm
+  - The display stays at zero or low coherence and a brief 100 ms burst of coherent motion is inserted at a chosen moment.
+  - - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
+* - <span id="variation-random-dot-kinematogram-task-original-form"></span>Random Dot Kinematogram Task, original form
+  - Provisional record of the form the task record described before 2026-12-12; its name and description are still to be written.
+  - - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
 ```
 
 ## Studies compared with this task
@@ -122,4 +109,12 @@ This task is designed to engage the following processes:
 ## External links
 
 - Cognitive Atlas: [dot motion task](https://www.cognitiveatlas.org/task/id/trm_4f244ad7dcde7)
+
+### Datasets
+
+Datasets that may run the task, not yet checked:
+
+- Meta-rdk: Raw EEG data: [10.82901/nemar.on004367](https://doi.org/10.82901/nemar.on004367)
+- Meta-rdk: Preprocessed EEG data: [10.82901/nemar.on004368](https://doi.org/10.82901/nemar.on004368)
+- Hierarchical Priors in Perceptual Uncertainty and Psychosis Proneness - A Random-Dot Kinematogram task with low- and high-level priors: [10.82901/nemar.on008083](https://doi.org/10.82901/nemar.on008083)
 

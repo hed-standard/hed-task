@@ -217,6 +217,19 @@ def count_phrase(n: int, singular: str, plural: str | None = None) -> str:
 # link to an id that is not a heading or a label does not resolve in MyST.
 
 
+def variation_anchor(name: str) -> str:
+    """Return the HTML anchor of a variation's row on its task page.
+
+    Made from the variation's name, so that no identifier appears in a link a reader sees:
+    "Counting Stroop" -> "variation-counting-stroop".
+
+    Parameters:
+        name: The variation's name.
+    """
+    slug = "".join(c if c.isalnum() else "-" for c in name.lower())
+    return "variation-" + "-".join(p for p in slug.split("-") if p)
+
+
 def vocab_anchor(kind: str, *parts: str) -> str:
     """Return the anchor of a vocabulary entry on tasks/vocabulary.md.
 

@@ -5,8 +5,8 @@
   "schema_version": "2026-04-18",
   "total_categories": 19,
   "total_processes": 172,
-  "total_processes_used_by_tasks": 152,
-  "total_tasks": 113,
+  "total_processes_used_by_tasks": 157,
+  "total_tasks": 112,
   "categories": [
     {
       "category_id": "associative_learning_and_reinforcement",
@@ -179,6 +179,10 @@
       "definition": "Learning of co-occurrence relations between stimuli or between stimuli and responses.",
       "tasks": [
         {
+          "hedtsk_id": "hedtsk_balloon_analog_risk",
+          "canonical_name": "Balloon Analog Risk Task"
+        },
+        {
           "hedtsk_id": "hedtsk_causal_learning",
           "canonical_name": "Causal Learning Task"
         },
@@ -195,6 +199,10 @@
           "canonical_name": "Implicit Association Task"
         },
         {
+          "hedtsk_id": "hedtsk_multi_armed_bandit",
+          "canonical_name": "Multi-Armed Bandit Task"
+        },
+        {
           "hedtsk_id": "hedtsk_paired_associates_learning",
           "canonical_name": "Paired Associates Learning Task"
         },
@@ -205,9 +213,13 @@
         {
           "hedtsk_id": "hedtsk_probabilistic_classification_learning",
           "canonical_name": "Probabilistic Classification Learning Task"
+        },
+        {
+          "hedtsk_id": "hedtsk_stop_signal",
+          "canonical_name": "Stop-Signal Task"
         }
       ],
-      "task_count": 7,
+      "task_count": 10,
       "references": [
         {
           "title": "Learning: From Association to Cognition",
@@ -364,9 +376,13 @@
         {
           "hedtsk_id": "hedtsk_instrumental_conditioning",
           "canonical_name": "Instrumental Conditioning Task"
+        },
+        {
+          "hedtsk_id": "hedtsk_two_stage_decision",
+          "canonical_name": "Two-Stage Decision Task"
         }
       ],
-      "task_count": 1,
+      "task_count": 2,
       "references": [
         {
           "title": "Motivational control of goal-directed action",
@@ -689,11 +705,15 @@
       "definition": "Learning that a neutral stimulus predicts a biologically significant outcome, leading to conditioned responding.",
       "tasks": [
         {
+          "hedtsk_id": "hedtsk_instrumental_conditioning",
+          "canonical_name": "Instrumental Conditioning Task"
+        },
+        {
           "hedtsk_id": "hedtsk_pavlovian_fear_conditioning",
           "canonical_name": "Pavlovian Fear Conditioning Task"
         }
       ],
-      "task_count": 1,
+      "task_count": 2,
       "references": [
         {
           "title": "Conditioned reflexes: an investigation of the physiological activity of the cerebral cortex.",
@@ -815,9 +835,13 @@
         {
           "hedtsk_id": "hedtsk_two_stage_decision",
           "canonical_name": "Two-Stage Decision Task"
+        },
+        {
+          "hedtsk_id": "hedtsk_virtual_radial_arm_maze",
+          "canonical_name": "Virtual Radial Arm Maze Task"
         }
       ],
-      "task_count": 7,
+      "task_count": 8,
       "references": [
         {
           "title": "A Neural Substrate of Prediction and Reward",
@@ -890,11 +914,27 @@
       "definition": "Relearning after contingencies between stimuli (or responses) and outcomes are switched.",
       "tasks": [
         {
+          "hedtsk_id": "hedtsk_go_no_go",
+          "canonical_name": "Go/No-Go Task"
+        },
+        {
+          "hedtsk_id": "hedtsk_multi_armed_bandit",
+          "canonical_name": "Multi-Armed Bandit Task"
+        },
+        {
+          "hedtsk_id": "hedtsk_probabilistic_selection",
+          "canonical_name": "Probabilistic Selection Task"
+        },
+        {
           "hedtsk_id": "hedtsk_reversal_learning",
           "canonical_name": "Reversal Learning Task"
+        },
+        {
+          "hedtsk_id": "hedtsk_wisconsin_card_sorting",
+          "canonical_name": "Wisconsin Card Sorting Task"
         }
       ],
-      "task_count": 1,
+      "task_count": 5,
       "references": [
         {
           "title": "Perseverative interference in monkeys following selective lesions of the inferior prefrontal convexity",
@@ -1170,15 +1210,83 @@
       "definition": "Perception of sound, including pitch, timbre, loudness, and spatial location.",
       "tasks": [
         {
+          "hedtsk_id": "hedtsk_artificial_grammar_learning",
+          "canonical_name": "Artificial Grammar Learning Task"
+        },
+        {
+          "hedtsk_id": "hedtsk_attention_network",
+          "canonical_name": "Attention Network Task"
+        },
+        {
           "hedtsk_id": "hedtsk_auditory_masking",
           "canonical_name": "Auditory Masking Task"
         },
         {
+          "hedtsk_id": "hedtsk_contextual_cueing",
+          "canonical_name": "Contextual Cueing Task"
+        },
+        {
+          "hedtsk_id": "hedtsk_continuous_performance",
+          "canonical_name": "Continuous Performance Task"
+        },
+        {
+          "hedtsk_id": "hedtsk_finger_tapping",
+          "canonical_name": "Finger Tapping Task"
+        },
+        {
+          "hedtsk_id": "hedtsk_heartbeat_detection",
+          "canonical_name": "Heartbeat Detection Task"
+        },
+        {
+          "hedtsk_id": "hedtsk_instrumental_conditioning",
+          "canonical_name": "Instrumental Conditioning Task"
+        },
+        {
           "hedtsk_id": "hedtsk_mismatch_negativity",
           "canonical_name": "Mismatch Negativity Task"
+        },
+        {
+          "hedtsk_id": "hedtsk_multiple_object_tracking",
+          "canonical_name": "Multiple Object Tracking Task"
+        },
+        {
+          "hedtsk_id": "hedtsk_n_back",
+          "canonical_name": "N-Back Task"
+        },
+        {
+          "hedtsk_id": "hedtsk_navon",
+          "canonical_name": "Navon Task"
+        },
+        {
+          "hedtsk_id": "hedtsk_pavlovian_fear_conditioning",
+          "canonical_name": "Pavlovian Fear Conditioning Task"
+        },
+        {
+          "hedtsk_id": "hedtsk_posner_spatial_cueing",
+          "canonical_name": "Posner Spatial Cueing Task"
+        },
+        {
+          "hedtsk_id": "hedtsk_psychomotor_vigilance",
+          "canonical_name": "Psychomotor Vigilance Task"
+        },
+        {
+          "hedtsk_id": "hedtsk_serial_reaction_time",
+          "canonical_name": "Serial Reaction Time Task"
+        },
+        {
+          "hedtsk_id": "hedtsk_simon",
+          "canonical_name": "Simon Task"
+        },
+        {
+          "hedtsk_id": "hedtsk_trail_making",
+          "canonical_name": "Trail Making Task"
+        },
+        {
+          "hedtsk_id": "hedtsk_visual_masking",
+          "canonical_name": "Visual Masking Task"
         }
       ],
-      "task_count": 2,
+      "task_count": 19,
       "references": [
         {
           "title": "Experiments in hearing",
@@ -1520,9 +1628,13 @@
         {
           "hedtsk_id": "hedtsk_feeling_of_knowing",
           "canonical_name": "Feeling-of-Knowing Task"
+        },
+        {
+          "hedtsk_id": "hedtsk_picture_naming",
+          "canonical_name": "Picture Naming Task"
         }
       ],
-      "task_count": 1,
+      "task_count": 2,
       "references": []
     },
     {
@@ -1978,15 +2090,23 @@
           "canonical_name": "Judgment-of-Learning Task"
         },
         {
+          "hedtsk_id": "hedtsk_picture_naming",
+          "canonical_name": "Picture Naming Task"
+        },
+        {
           "hedtsk_id": "hedtsk_remember_know",
           "canonical_name": "Remember/Know Task"
         },
         {
           "hedtsk_id": "hedtsk_sustained_attention_to_response",
           "canonical_name": "Sustained Attention to Response Task"
+        },
+        {
+          "hedtsk_id": "hedtsk_think_no_think",
+          "canonical_name": "Think/No-Think Task"
         }
       ],
-      "task_count": 6,
+      "task_count": 8,
       "references": [
         {
           "title": "Metamemory: A Theoretical Framework and New Findings",
@@ -2413,6 +2533,10 @@
           "canonical_name": "Body Ownership Illusion Task"
         },
         {
+          "hedtsk_id": "hedtsk_implicit_association",
+          "canonical_name": "Implicit Association Task"
+        },
+        {
           "hedtsk_id": "hedtsk_rest",
           "canonical_name": "Rest Task"
         },
@@ -2425,7 +2549,7 @@
           "canonical_name": "Take Questionnaire Task"
         }
       ],
-      "task_count": 5,
+      "task_count": 6,
       "references": [
         {
           "title": "Self-reference and the encoding of personal information.",
@@ -2790,12 +2914,40 @@
       ],
       "tasks": [
         {
+          "hedtsk_id": "hedtsk_anti_saccade",
+          "canonical_name": "Anti-Saccade Task"
+        },
+        {
+          "hedtsk_id": "hedtsk_imitation_inhibition",
+          "canonical_name": "Imitation-Inhibition Task"
+        },
+        {
+          "hedtsk_id": "hedtsk_implicit_association",
+          "canonical_name": "Implicit Association Task"
+        },
+        {
+          "hedtsk_id": "hedtsk_navon",
+          "canonical_name": "Navon Task"
+        },
+        {
+          "hedtsk_id": "hedtsk_picture_naming",
+          "canonical_name": "Picture Naming Task"
+        },
+        {
           "hedtsk_id": "hedtsk_prospective_memory",
           "canonical_name": "Prospective Memory Task"
         },
         {
+          "hedtsk_id": "hedtsk_rapid_serial_visual_presentation",
+          "canonical_name": "Rapid Serial Visual Presentation Task"
+        },
+        {
           "hedtsk_id": "hedtsk_reversal_learning",
           "canonical_name": "Reversal Learning Task"
+        },
+        {
+          "hedtsk_id": "hedtsk_sustained_attention_to_response",
+          "canonical_name": "Sustained Attention to Response Task"
         },
         {
           "hedtsk_id": "hedtsk_task_switching",
@@ -2806,11 +2958,15 @@
           "canonical_name": "Trail Making Task"
         },
         {
+          "hedtsk_id": "hedtsk_verbal_fluency",
+          "canonical_name": "Verbal Fluency Task"
+        },
+        {
           "hedtsk_id": "hedtsk_wisconsin_card_sorting",
           "canonical_name": "Wisconsin Card Sorting Task"
         }
       ],
-      "task_count": 5,
+      "task_count": 13,
       "references": [
         {
           "title": "Task switching",
@@ -3194,6 +3350,10 @@
           "canonical_name": "Affective Priming Task"
         },
         {
+          "hedtsk_id": "hedtsk_biological_motion_perception",
+          "canonical_name": "Biological Motion Perception Task"
+        },
+        {
           "hedtsk_id": "hedtsk_dot_probe",
           "canonical_name": "Dot-Probe Task"
         },
@@ -3202,19 +3362,39 @@
           "canonical_name": "Emotion Regulation Task"
         },
         {
-          "hedtsk_id": "hedtsk_emotional_stroop",
-          "canonical_name": "Emotional Stroop Task"
+          "hedtsk_id": "hedtsk_eriksen_flanker",
+          "canonical_name": "Eriksen Flanker Task"
         },
         {
           "hedtsk_id": "hedtsk_facial_emotion_recognition",
           "canonical_name": "Facial Emotion Recognition Task"
         },
         {
+          "hedtsk_id": "hedtsk_go_no_go",
+          "canonical_name": "Go/No-Go Task"
+        },
+        {
+          "hedtsk_id": "hedtsk_n_back",
+          "canonical_name": "N-Back Task"
+        },
+        {
+          "hedtsk_id": "hedtsk_navon",
+          "canonical_name": "Navon Task"
+        },
+        {
           "hedtsk_id": "hedtsk_reading_the_mind_in_the_eyes",
           "canonical_name": "Reading the Mind in the Eyes Task"
+        },
+        {
+          "hedtsk_id": "hedtsk_simon",
+          "canonical_name": "Simon Task"
+        },
+        {
+          "hedtsk_id": "hedtsk_stroop",
+          "canonical_name": "Stroop Task"
         }
       ],
-      "task_count": 7,
+      "task_count": 13,
       "references": [
         {
           "title": null,
@@ -3275,11 +3455,15 @@
           "canonical_name": "Pavlovian Fear Conditioning Task"
         },
         {
+          "hedtsk_id": "hedtsk_think_no_think",
+          "canonical_name": "Think/No-Think Task"
+        },
+        {
           "hedtsk_id": "hedtsk_ultimatum_game",
           "canonical_name": "Ultimatum Game Task"
         }
       ],
-      "task_count": 5,
+      "task_count": 6,
       "references": [
         {
           "title": "The Emerging Field of Emotion Regulation: An Integrative Review",
@@ -3530,9 +3714,13 @@
         {
           "hedtsk_id": "hedtsk_cambridge_face_memory",
           "canonical_name": "Cambridge Face Memory Task"
+        },
+        {
+          "hedtsk_id": "hedtsk_face_processing",
+          "canonical_name": "Face Processing Task"
         }
       ],
-      "task_count": 1,
+      "task_count": 2,
       "references": [
         {
           "title": "Understanding face recognition",
@@ -3610,6 +3798,14 @@
       "definition": "Recognition and processing of faces as a specialized perceptual category; N170-sensitive, FFA-dependent.",
       "tasks": [
         {
+          "hedtsk_id": "hedtsk_affective_priming",
+          "canonical_name": "Affective Priming Task"
+        },
+        {
+          "hedtsk_id": "hedtsk_body_ownership_illusion",
+          "canonical_name": "Body Ownership Illusion Task"
+        },
+        {
           "hedtsk_id": "hedtsk_cambridge_face_memory",
           "canonical_name": "Cambridge Face Memory Task"
         },
@@ -3622,15 +3818,27 @@
           "canonical_name": "Facial Emotion Recognition Task"
         },
         {
+          "hedtsk_id": "hedtsk_mnemonic_similarity",
+          "canonical_name": "Mnemonic Similarity Task"
+        },
+        {
+          "hedtsk_id": "hedtsk_paired_associates_learning",
+          "canonical_name": "Paired Associates Learning Task"
+        },
+        {
           "hedtsk_id": "hedtsk_reading_the_mind_in_the_eyes",
           "canonical_name": "Reading the Mind in the Eyes Task"
+        },
+        {
+          "hedtsk_id": "hedtsk_stroop",
+          "canonical_name": "Stroop Task"
         },
         {
           "hedtsk_id": "hedtsk_weapons_identification",
           "canonical_name": "Weapons Identification Task"
         }
       ],
-      "task_count": 5,
+      "task_count": 10,
       "references": [
         {
           "title": "The Fusiform Face Area: A Module in Human Extrastriate Cortex Specialized for Face Perception",
@@ -3837,8 +4045,13 @@
         }
       ],
       "definition": "Perception of odor via the olfactory system.",
-      "tasks": [],
-      "task_count": 0,
+      "tasks": [
+        {
+          "hedtsk_id": "hedtsk_autobiographical_memory",
+          "canonical_name": "Autobiographical Memory Task"
+        }
+      ],
+      "task_count": 1,
       "references": [
         {
           "title": "A novel multigene family may encode odorant receptors: A molecular basis for odor recognition",
@@ -3977,8 +4190,33 @@
         }
       ],
       "definition": "Perception of bodily sensations, including touch, proprioception, temperature, and pain.",
-      "tasks": [],
-      "task_count": 0,
+      "tasks": [
+        {
+          "hedtsk_id": "hedtsk_artificial_grammar_learning",
+          "canonical_name": "Artificial Grammar Learning Task"
+        },
+        {
+          "hedtsk_id": "hedtsk_body_ownership_illusion",
+          "canonical_name": "Body Ownership Illusion Task"
+        },
+        {
+          "hedtsk_id": "hedtsk_contextual_cueing",
+          "canonical_name": "Contextual Cueing Task"
+        },
+        {
+          "hedtsk_id": "hedtsk_instrumental_conditioning",
+          "canonical_name": "Instrumental Conditioning Task"
+        },
+        {
+          "hedtsk_id": "hedtsk_posner_spatial_cueing",
+          "canonical_name": "Posner Spatial Cueing Task"
+        },
+        {
+          "hedtsk_id": "hedtsk_psychological_refractory_period",
+          "canonical_name": "Psychological Refractory Period Task"
+        }
+      ],
+      "task_count": 6,
       "references": [
         {
           "title": "The Sensory Neurons of Touch",
@@ -4100,6 +4338,10 @@
       "definition": "Identification of objects from visual input, invariant over viewpoint, size, and lighting.",
       "tasks": [
         {
+          "hedtsk_id": "hedtsk_cambridge_face_memory",
+          "canonical_name": "Cambridge Face Memory Task"
+        },
+        {
           "hedtsk_id": "hedtsk_face_processing",
           "canonical_name": "Face Processing Task"
         },
@@ -4112,11 +4354,19 @@
           "canonical_name": "Picture-Word Interference Task"
         },
         {
+          "hedtsk_id": "hedtsk_semantic_priming",
+          "canonical_name": "Semantic Priming Task"
+        },
+        {
+          "hedtsk_id": "hedtsk_visual_search",
+          "canonical_name": "Visual Search Task"
+        },
+        {
           "hedtsk_id": "hedtsk_weapons_identification",
           "canonical_name": "Weapons Identification Task"
         }
       ],
-      "task_count": 4,
+      "task_count": 7,
       "references": [
         {
           "title": "How Does the Brain Solve Visual Object Recognition?",
@@ -4178,6 +4428,10 @@
           "canonical_name": "Cambridge Face Memory Task"
         },
         {
+          "hedtsk_id": "hedtsk_digit_span",
+          "canonical_name": "Digit Span Task"
+        },
+        {
           "hedtsk_id": "hedtsk_digit_symbol_substitution",
           "canonical_name": "Digit Symbol Substitution Task"
         },
@@ -4186,12 +4440,28 @@
           "canonical_name": "Face Processing Task"
         },
         {
+          "hedtsk_id": "hedtsk_finger_tapping",
+          "canonical_name": "Finger Tapping Task"
+        },
+        {
+          "hedtsk_id": "hedtsk_heartbeat_detection",
+          "canonical_name": "Heartbeat Detection Task"
+        },
+        {
           "hedtsk_id": "hedtsk_mental_rotation",
           "canonical_name": "Mental Rotation Task"
         },
         {
+          "hedtsk_id": "hedtsk_mismatch_negativity",
+          "canonical_name": "Mismatch Negativity Task"
+        },
+        {
           "hedtsk_id": "hedtsk_navon",
           "canonical_name": "Navon Task"
+        },
+        {
+          "hedtsk_id": "hedtsk_oddball",
+          "canonical_name": "Oddball Task"
         },
         {
           "hedtsk_id": "hedtsk_random_dot_kinematogram",
@@ -4206,6 +4476,10 @@
           "canonical_name": "Useful Field of View Task"
         },
         {
+          "hedtsk_id": "hedtsk_verbal_fluency",
+          "canonical_name": "Verbal Fluency Task"
+        },
+        {
           "hedtsk_id": "hedtsk_visual_masking",
           "canonical_name": "Visual Masking Task"
         },
@@ -4214,7 +4488,7 @@
           "canonical_name": "Visual Search Task"
         }
       ],
-      "task_count": 12,
+      "task_count": 18,
       "references": [
         {
           "title": "Receptive fields, binocular interaction and functional architecture in the cat's visual cortex",
@@ -4473,10 +4747,6 @@
           "canonical_name": "Attention Network Task"
         },
         {
-          "hedtsk_id": "hedtsk_emotional_stroop",
-          "canonical_name": "Emotional Stroop Task"
-        },
-        {
           "hedtsk_id": "hedtsk_eriksen_flanker",
           "canonical_name": "Eriksen Flanker Task"
         },
@@ -4497,11 +4767,11 @@
           "canonical_name": "Stop-Signal Task"
         },
         {
-          "hedtsk_id": "hedtsk_stroop_color_word",
-          "canonical_name": "Stroop Color-Word Task"
+          "hedtsk_id": "hedtsk_stroop",
+          "canonical_name": "Stroop Task"
         }
       ],
-      "task_count": 9,
+      "task_count": 8,
       "references": [
         {
           "title": "Conflict monitoring and cognitive control.",
@@ -4852,12 +5122,16 @@
           "canonical_name": "Dual N-Back Task"
         },
         {
-          "hedtsk_id": "hedtsk_emotional_stroop",
-          "canonical_name": "Emotional Stroop Task"
-        },
-        {
           "hedtsk_id": "hedtsk_eriksen_flanker",
           "canonical_name": "Eriksen Flanker Task"
+        },
+        {
+          "hedtsk_id": "hedtsk_facial_emotion_recognition",
+          "canonical_name": "Facial Emotion Recognition Task"
+        },
+        {
+          "hedtsk_id": "hedtsk_go_no_go",
+          "canonical_name": "Go/No-Go Task"
         },
         {
           "hedtsk_id": "hedtsk_implicit_association",
@@ -4884,11 +5158,19 @@
           "canonical_name": "Simon Task"
         },
         {
-          "hedtsk_id": "hedtsk_stroop_color_word",
-          "canonical_name": "Stroop Color-Word Task"
+          "hedtsk_id": "hedtsk_sternberg_item_recognition",
+          "canonical_name": "Sternberg Item Recognition Task"
+        },
+        {
+          "hedtsk_id": "hedtsk_stroop",
+          "canonical_name": "Stroop Task"
+        },
+        {
+          "hedtsk_id": "hedtsk_task_switching",
+          "canonical_name": "Task Switching Task"
         }
       ],
-      "task_count": 11,
+      "task_count": 14,
       "references": [
         {
           "title": "Effects of noise letters upon the identification of a target letter in a nonsearch task",
@@ -4970,11 +5252,19 @@
           "canonical_name": "AX Continuous Performance Task"
         },
         {
+          "hedtsk_id": "hedtsk_go_no_go",
+          "canonical_name": "Go/No-Go Task"
+        },
+        {
+          "hedtsk_id": "hedtsk_stop_signal",
+          "canonical_name": "Stop-Signal Task"
+        },
+        {
           "hedtsk_id": "hedtsk_task_switching",
           "canonical_name": "Task Switching Task"
         }
       ],
-      "task_count": 2,
+      "task_count": 4,
       "references": [
         {
           "title": "The Dual Mechanisms of Cognitive Control Project",
@@ -5144,8 +5434,8 @@
           "canonical_name": "Simon Task"
         },
         {
-          "hedtsk_id": "hedtsk_stroop_color_word",
-          "canonical_name": "Stroop Color-Word Task"
+          "hedtsk_id": "hedtsk_stroop",
+          "canonical_name": "Stroop Task"
         },
         {
           "hedtsk_id": "hedtsk_weapons_identification",
@@ -5225,12 +5515,12 @@
       "definition": "Suppression of a prepotent or already-initiated response when it becomes inappropriate, indexed behaviorally by stop-signal reaction time or commission errors.",
       "tasks": [
         {
-          "hedtsk_id": "hedtsk_ax_continuous_performance",
-          "canonical_name": "AX Continuous Performance Task"
-        },
-        {
           "hedtsk_id": "hedtsk_anti_saccade",
           "canonical_name": "Anti-Saccade Task"
+        },
+        {
+          "hedtsk_id": "hedtsk_ax_continuous_performance",
+          "canonical_name": "AX Continuous Performance Task"
         },
         {
           "hedtsk_id": "hedtsk_balloon_analog_risk",
@@ -5249,6 +5539,10 @@
           "canonical_name": "Directed Forgetting Task"
         },
         {
+          "hedtsk_id": "hedtsk_eriksen_flanker",
+          "canonical_name": "Eriksen Flanker Task"
+        },
+        {
           "hedtsk_id": "hedtsk_fixate",
           "canonical_name": "Fixate Task"
         },
@@ -5261,12 +5555,24 @@
           "canonical_name": "Imitation-Inhibition Task"
         },
         {
+          "hedtsk_id": "hedtsk_implicit_association",
+          "canonical_name": "Implicit Association Task"
+        },
+        {
+          "hedtsk_id": "hedtsk_lexical_decision",
+          "canonical_name": "Lexical Decision Task"
+        },
+        {
+          "hedtsk_id": "hedtsk_simon",
+          "canonical_name": "Simon Task"
+        },
+        {
           "hedtsk_id": "hedtsk_stop_signal",
           "canonical_name": "Stop-Signal Task"
         },
         {
-          "hedtsk_id": "hedtsk_stroop_color_word",
-          "canonical_name": "Stroop Color-Word Task"
+          "hedtsk_id": "hedtsk_stroop",
+          "canonical_name": "Stroop Task"
         },
         {
           "hedtsk_id": "hedtsk_sustained_attention_to_response",
@@ -5277,7 +5583,7 @@
           "canonical_name": "Think/No-Think Task"
         }
       ],
-      "task_count": 13,
+      "task_count": 17,
       "references": [
         {
           "title": "On the ability to inhibit thought and action: A theory of an act of control.",
@@ -5899,8 +6205,8 @@
           "canonical_name": "Sentence Comprehension Task"
         },
         {
-          "hedtsk_id": "hedtsk_stroop_color_word",
-          "canonical_name": "Stroop Color-Word Task"
+          "hedtsk_id": "hedtsk_stroop",
+          "canonical_name": "Stroop Task"
         }
       ],
       "task_count": 3,
@@ -6170,6 +6476,10 @@
       "definition": "Integration of lexical, syntactic, and semantic information to derive sentence meaning.",
       "tasks": [
         {
+          "hedtsk_id": "hedtsk_operation_span",
+          "canonical_name": "Operation Span Task"
+        },
+        {
           "hedtsk_id": "hedtsk_sentence_comprehension",
           "canonical_name": "Sentence Comprehension Task"
         },
@@ -6178,7 +6488,7 @@
           "canonical_name": "Take Questionnaire Task"
         }
       ],
-      "task_count": 2,
+      "task_count": 3,
       "references": [
         {
           "title": "The active use of grammar in speech perception",
@@ -6256,11 +6566,67 @@
       "definition": "Extraction of linguistic content from the acoustic speech signal, including phoneme categorization, word segmentation, and prosodic processing.",
       "tasks": [
         {
+          "hedtsk_id": "hedtsk_affective_priming",
+          "canonical_name": "Affective Priming Task"
+        },
+        {
+          "hedtsk_id": "hedtsk_auditory_masking",
+          "canonical_name": "Auditory Masking Task"
+        },
+        {
+          "hedtsk_id": "hedtsk_autobiographical_memory",
+          "canonical_name": "Autobiographical Memory Task"
+        },
+        {
+          "hedtsk_id": "hedtsk_imitation_inhibition",
+          "canonical_name": "Imitation-Inhibition Task"
+        },
+        {
+          "hedtsk_id": "hedtsk_lexical_decision",
+          "canonical_name": "Lexical Decision Task"
+        },
+        {
+          "hedtsk_id": "hedtsk_mismatch_negativity",
+          "canonical_name": "Mismatch Negativity Task"
+        },
+        {
+          "hedtsk_id": "hedtsk_n_back",
+          "canonical_name": "N-Back Task"
+        },
+        {
+          "hedtsk_id": "hedtsk_paired_associates_learning",
+          "canonical_name": "Paired Associates Learning Task"
+        },
+        {
           "hedtsk_id": "hedtsk_phonological_awareness",
           "canonical_name": "Phonological Awareness Task"
+        },
+        {
+          "hedtsk_id": "hedtsk_rapid_serial_visual_presentation",
+          "canonical_name": "Rapid Serial Visual Presentation Task"
+        },
+        {
+          "hedtsk_id": "hedtsk_self_paced_reading",
+          "canonical_name": "Self-Paced Reading Task"
+        },
+        {
+          "hedtsk_id": "hedtsk_semantic_priming",
+          "canonical_name": "Semantic Priming Task"
+        },
+        {
+          "hedtsk_id": "hedtsk_social_incentive_delay",
+          "canonical_name": "Social Incentive Delay Task"
+        },
+        {
+          "hedtsk_id": "hedtsk_sternberg_item_recognition",
+          "canonical_name": "Sternberg Item Recognition Task"
+        },
+        {
+          "hedtsk_id": "hedtsk_take_questionnaire",
+          "canonical_name": "Take Questionnaire Task"
         }
       ],
-      "task_count": 1,
+      "task_count": 15,
       "references": [
         {
           "title": "Perception of the speech code.",
@@ -6333,6 +6699,18 @@
       "definition": "Planning and articulation of spoken output; the motor component of articulation is covered under vocal-motor control in Motor Preparation, Timing, and Execution.",
       "tasks": [
         {
+          "hedtsk_id": "hedtsk_affective_priming",
+          "canonical_name": "Affective Priming Task"
+        },
+        {
+          "hedtsk_id": "hedtsk_digit_symbol_substitution",
+          "canonical_name": "Digit Symbol Substitution Task"
+        },
+        {
+          "hedtsk_id": "hedtsk_phonological_awareness",
+          "canonical_name": "Phonological Awareness Task"
+        },
+        {
           "hedtsk_id": "hedtsk_picture_naming",
           "canonical_name": "Picture Naming Task"
         },
@@ -6341,11 +6719,15 @@
           "canonical_name": "Picture-Word Interference Task"
         },
         {
+          "hedtsk_id": "hedtsk_trail_making",
+          "canonical_name": "Trail Making Task"
+        },
+        {
           "hedtsk_id": "hedtsk_verb_generation",
           "canonical_name": "Verb Generation Task"
         }
       ],
-      "task_count": 3,
+      "task_count": 7,
       "references": [
         {
           "title": "A theory of lexical access in speech production",
@@ -6701,11 +7083,15 @@
           "canonical_name": "Motor Sequence Learning Task"
         },
         {
+          "hedtsk_id": "hedtsk_pavlovian_fear_conditioning",
+          "canonical_name": "Pavlovian Fear Conditioning Task"
+        },
+        {
           "hedtsk_id": "hedtsk_rest",
           "canonical_name": "Rest Task"
         }
       ],
-      "task_count": 2,
+      "task_count": 3,
       "references": [
         {
           "title": "Memory--a Century of Consolidation",
@@ -7464,11 +7850,19 @@
       "definition": "Disruption of new learning by previously learned material.",
       "tasks": [
         {
+          "hedtsk_id": "hedtsk_paired_associates_learning",
+          "canonical_name": "Paired Associates Learning Task"
+        },
+        {
           "hedtsk_id": "hedtsk_rey_auditory_verbal_learning",
           "canonical_name": "Rey Auditory Verbal Learning Task"
+        },
+        {
+          "hedtsk_id": "hedtsk_sternberg_item_recognition",
+          "canonical_name": "Sternberg Item Recognition Task"
         }
       ],
-      "task_count": 1,
+      "task_count": 3,
       "references": [
         {
           "title": "Brain mechanisms of proactive interference in working memory",
@@ -7590,6 +7984,10 @@
       "definition": "Retrieval of items without an external cue provided at test (free or cued recall).",
       "tasks": [
         {
+          "hedtsk_id": "hedtsk_digit_symbol_substitution",
+          "canonical_name": "Digit Symbol Substitution Task"
+        },
+        {
           "hedtsk_id": "hedtsk_free_recall",
           "canonical_name": "Free Recall Task"
         },
@@ -7602,7 +8000,7 @@
           "canonical_name": "Think/No-Think Task"
         }
       ],
-      "task_count": 3,
+      "task_count": 4,
       "references": []
     },
     {
@@ -7626,6 +8024,10 @@
           "canonical_name": "Delayed Match-to-Sample Task"
         },
         {
+          "hedtsk_id": "hedtsk_directed_forgetting",
+          "canonical_name": "Directed Forgetting Task"
+        },
+        {
           "hedtsk_id": "hedtsk_mnemonic_similarity",
           "canonical_name": "Mnemonic Similarity Task"
         },
@@ -7636,9 +8038,17 @@
         {
           "hedtsk_id": "hedtsk_remember_know",
           "canonical_name": "Remember/Know Task"
+        },
+        {
+          "hedtsk_id": "hedtsk_rey_auditory_verbal_learning",
+          "canonical_name": "Rey Auditory Verbal Learning Task"
+        },
+        {
+          "hedtsk_id": "hedtsk_visual_search",
+          "canonical_name": "Visual Search Task"
         }
       ],
-      "task_count": 5,
+      "task_count": 8,
       "references": [
         {
           "title": "Recognizing: The judgment of previous occurrence.",
@@ -7779,8 +8189,13 @@
         }
       ],
       "definition": "Destabilization and re-stabilization of a memory upon retrieval, creating a window for modification.",
-      "tasks": [],
-      "task_count": 0,
+      "tasks": [
+        {
+          "hedtsk_id": "hedtsk_pavlovian_fear_conditioning",
+          "canonical_name": "Pavlovian Fear Conditioning Task"
+        }
+      ],
+      "task_count": 1,
       "references": [
         {
           "title": "Fear memories require protein synthesis in the amygdala for reconsolidation after retrieval",
@@ -8000,11 +8415,15 @@
       "definition": "Disruption of older memories by newly learned material.",
       "tasks": [
         {
+          "hedtsk_id": "hedtsk_paired_associates_learning",
+          "canonical_name": "Paired Associates Learning Task"
+        },
+        {
           "hedtsk_id": "hedtsk_rey_auditory_verbal_learning",
           "canonical_name": "Rey Auditory Verbal Learning Task"
         }
       ],
-      "task_count": 1,
+      "task_count": 2,
       "references": [
         {
           "title": "The Psychology and Neuroscience of Forgetting",
@@ -8149,11 +8568,23 @@
       "definition": "Memory for the contextual origin of information (e.g., who said it, where it was seen).",
       "tasks": [
         {
+          "hedtsk_id": "hedtsk_directed_forgetting",
+          "canonical_name": "Directed Forgetting Task"
+        },
+        {
+          "hedtsk_id": "hedtsk_remember_know",
+          "canonical_name": "Remember/Know Task"
+        },
+        {
+          "hedtsk_id": "hedtsk_self_referential_encoding",
+          "canonical_name": "Self-Referential Encoding Task"
+        },
+        {
           "hedtsk_id": "hedtsk_source_memory",
           "canonical_name": "Source Memory Task"
         }
       ],
-      "task_count": 1,
+      "task_count": 4,
       "references": [
         {
           "title": "Source monitoring.",
@@ -8551,6 +8982,10 @@
       "definition": "Specification of movement parameters before execution.",
       "tasks": [
         {
+          "hedtsk_id": "hedtsk_anti_saccade",
+          "canonical_name": "Anti-Saccade Task"
+        },
+        {
           "hedtsk_id": "hedtsk_intentional_binding",
           "canonical_name": "Intentional Binding Task"
         },
@@ -8571,7 +9006,7 @@
           "canonical_name": "Trail Making Task"
         }
       ],
-      "task_count": 5,
+      "task_count": 6,
       "references": [
         {
           "title": "Movement control in skilled motor performance.",
@@ -8723,6 +9158,10 @@
       "definition": "Acquisition of a skilled sequence of movements through repetition.",
       "tasks": [
         {
+          "hedtsk_id": "hedtsk_finger_tapping",
+          "canonical_name": "Finger Tapping Task"
+        },
+        {
           "hedtsk_id": "hedtsk_motor_sequence_learning",
           "canonical_name": "Motor Sequence Learning Task"
         },
@@ -8731,7 +9170,7 @@
           "canonical_name": "Serial Reaction Time Task"
         }
       ],
-      "task_count": 2,
+      "task_count": 3,
       "references": [
         {
           "title": "Attentional requirements of learning: Evidence from performance measures",
@@ -8879,8 +9318,13 @@
         }
       ],
       "definition": "Perception of body position and movement from muscle, tendon, and joint receptors.",
-      "tasks": [],
-      "task_count": 0,
+      "tasks": [
+        {
+          "hedtsk_id": "hedtsk_body_ownership_illusion",
+          "canonical_name": "Body Ownership Illusion Task"
+        }
+      ],
+      "task_count": 1,
       "references": [
         {
           "title": "The integrative action of the nervous system",
@@ -8923,8 +9367,13 @@
         }
       ],
       "definition": "Goal-directed arm movement toward a spatial target.",
-      "tasks": [],
-      "task_count": 0,
+      "tasks": [
+        {
+          "hedtsk_id": "hedtsk_mirror_tracing",
+          "canonical_name": "Mirror Tracing Task"
+        }
+      ],
+      "task_count": 1,
       "references": [
         {
           "title": "The neural and behavioural organization of goal-directed movements",
@@ -9147,6 +9596,10 @@
           "canonical_name": "Sternberg Item Recognition Task"
         },
         {
+          "hedtsk_id": "hedtsk_stop_signal",
+          "canonical_name": "Stop-Signal Task"
+        },
+        {
           "hedtsk_id": "hedtsk_take_questionnaire",
           "canonical_name": "Take Questionnaire Task"
         },
@@ -9159,7 +9612,7 @@
           "canonical_name": "Verb Generation Task"
         }
       ],
-      "task_count": 13,
+      "task_count": 14,
       "references": [
         {
           "title": "Neural Mechanisms for Interacting with a World Full of Action Choices",
@@ -9211,9 +9664,13 @@
         {
           "hedtsk_id": "hedtsk_anti_saccade",
           "canonical_name": "Anti-Saccade Task"
+        },
+        {
+          "hedtsk_id": "hedtsk_go_no_go",
+          "canonical_name": "Go/No-Go Task"
         }
       ],
-      "task_count": 1,
+      "task_count": 2,
       "references": [
         {
           "title": "Eye Movements and Vision",
@@ -9769,6 +10226,10 @@
       "definition": "Generation and evaluation of alternative explanations against evidence.",
       "tasks": [
         {
+          "hedtsk_id": "hedtsk_probabilistic_classification_learning",
+          "canonical_name": "Probabilistic Classification Learning Task"
+        },
+        {
           "hedtsk_id": "hedtsk_wason_selection",
           "canonical_name": "Wason Selection Task"
         },
@@ -9777,7 +10238,7 @@
           "canonical_name": "Wisconsin Card Sorting Task"
         }
       ],
-      "task_count": 2,
+      "task_count": 3,
       "references": [
         {
           "title": "Varieties of Confirmation Bias",
@@ -9824,9 +10285,13 @@
         {
           "hedtsk_id": "hedtsk_ravens_progressive_matrices",
           "canonical_name": "Raven's Progressive Matrices Task"
+        },
+        {
+          "hedtsk_id": "hedtsk_wason_selection",
+          "canonical_name": "Wason Selection Task"
         }
       ],
-      "task_count": 1,
+      "task_count": 2,
       "references": [
         {
           "title": "Inductive judgments about natural categories",
@@ -10483,6 +10948,18 @@
           "canonical_name": "Affective Picture Viewing Task"
         },
         {
+          "hedtsk_id": "hedtsk_balloon_analog_risk",
+          "canonical_name": "Balloon Analog Risk Task"
+        },
+        {
+          "hedtsk_id": "hedtsk_go_no_go",
+          "canonical_name": "Go/No-Go Task"
+        },
+        {
+          "hedtsk_id": "hedtsk_instrumental_conditioning",
+          "canonical_name": "Instrumental Conditioning Task"
+        },
+        {
           "hedtsk_id": "hedtsk_pavlovian_fear_conditioning",
           "canonical_name": "Pavlovian Fear Conditioning Task"
         },
@@ -10491,7 +10968,7 @@
           "canonical_name": "Probabilistic Selection Task"
         }
       ],
-      "task_count": 3,
+      "task_count": 6,
       "references": [
         {
           "title": null,
@@ -10566,9 +11043,21 @@
         {
           "hedtsk_id": "hedtsk_effort_based_decision_making",
           "canonical_name": "Effort-Based Decision-Making Task"
+        },
+        {
+          "hedtsk_id": "hedtsk_instrumental_conditioning",
+          "canonical_name": "Instrumental Conditioning Task"
+        },
+        {
+          "hedtsk_id": "hedtsk_monetary_incentive_delay",
+          "canonical_name": "Monetary Incentive Delay Task"
+        },
+        {
+          "hedtsk_id": "hedtsk_multi_armed_bandit",
+          "canonical_name": "Multi-Armed Bandit Task"
         }
       ],
-      "task_count": 1,
+      "task_count": 4,
       "references": [
         {
           "title": "Effort-related functions of nucleus accumbens dopamine and associated forebrain circuits",
@@ -10702,6 +11191,10 @@
           "canonical_name": "Effort-Based Decision-Making Task"
         },
         {
+          "hedtsk_id": "hedtsk_go_no_go",
+          "canonical_name": "Go/No-Go Task"
+        },
+        {
           "hedtsk_id": "hedtsk_monetary_incentive_delay",
           "canonical_name": "Monetary Incentive Delay Task"
         },
@@ -10710,7 +11203,7 @@
           "canonical_name": "Social Incentive Delay Task"
         }
       ],
-      "task_count": 4,
+      "task_count": 5,
       "references": [
         {
           "title": "Anticipation of Increasing Monetary Reward Selectively Recruits Nucleus Accumbens",
@@ -10855,12 +11348,12 @@
       "definition": "Achieving and maintaining a state of readiness to respond, whether tonic or phasic; one of Posner's three attentional networks.",
       "tasks": [
         {
-          "hedtsk_id": "hedtsk_ax_continuous_performance",
-          "canonical_name": "AX Continuous Performance Task"
-        },
-        {
           "hedtsk_id": "hedtsk_attention_network",
           "canonical_name": "Attention Network Task"
+        },
+        {
+          "hedtsk_id": "hedtsk_ax_continuous_performance",
+          "canonical_name": "AX Continuous Performance Task"
         },
         {
           "hedtsk_id": "hedtsk_continuous_performance",
@@ -10869,9 +11362,13 @@
         {
           "hedtsk_id": "hedtsk_psychomotor_vigilance",
           "canonical_name": "Psychomotor Vigilance Task"
+        },
+        {
+          "hedtsk_id": "hedtsk_simon",
+          "canonical_name": "Simon Task"
         }
       ],
-      "task_count": 4,
+      "task_count": 5,
       "references": [
         {
           "title": "Components of attention.",
@@ -11049,12 +11546,20 @@
       "definition": "Involuntary shift of attention to a salient stimulus that is not the current target of task-directed attention.",
       "tasks": [
         {
-          "hedtsk_id": "hedtsk_dot_probe",
-          "canonical_name": "Dot-Probe Task"
+          "hedtsk_id": "hedtsk_anti_saccade",
+          "canonical_name": "Anti-Saccade Task"
         },
         {
-          "hedtsk_id": "hedtsk_emotional_stroop",
-          "canonical_name": "Emotional Stroop Task"
+          "hedtsk_id": "hedtsk_attention_network",
+          "canonical_name": "Attention Network Task"
+        },
+        {
+          "hedtsk_id": "hedtsk_continuous_performance",
+          "canonical_name": "Continuous Performance Task"
+        },
+        {
+          "hedtsk_id": "hedtsk_dot_probe",
+          "canonical_name": "Dot-Probe Task"
         },
         {
           "hedtsk_id": "hedtsk_oddball",
@@ -11063,9 +11568,21 @@
         {
           "hedtsk_id": "hedtsk_posner_spatial_cueing",
           "canonical_name": "Posner Spatial Cueing Task"
+        },
+        {
+          "hedtsk_id": "hedtsk_rapid_serial_visual_presentation",
+          "canonical_name": "Rapid Serial Visual Presentation Task"
+        },
+        {
+          "hedtsk_id": "hedtsk_stroop",
+          "canonical_name": "Stroop Task"
+        },
+        {
+          "hedtsk_id": "hedtsk_visual_search",
+          "canonical_name": "Visual Search Task"
         }
       ],
-      "task_count": 4,
+      "task_count": 9,
       "references": [
         {
           "title": "Abrupt visual onsets and selective attention: Evidence from visual search.",
@@ -11170,8 +11687,16 @@
           "canonical_name": "Dual N-Back Task"
         },
         {
+          "hedtsk_id": "hedtsk_emotion_regulation",
+          "canonical_name": "Emotion Regulation Task"
+        },
+        {
           "hedtsk_id": "hedtsk_multiple_object_tracking",
           "canonical_name": "Multiple Object Tracking Task"
+        },
+        {
+          "hedtsk_id": "hedtsk_navon",
+          "canonical_name": "Navon Task"
         },
         {
           "hedtsk_id": "hedtsk_operation_span",
@@ -11184,9 +11709,13 @@
         {
           "hedtsk_id": "hedtsk_useful_field_of_view",
           "canonical_name": "Useful Field of View Task"
+        },
+        {
+          "hedtsk_id": "hedtsk_visual_masking",
+          "canonical_name": "Visual Masking Task"
         }
       ],
-      "task_count": 5,
+      "task_count": 8,
       "references": [
         {
           "title": "Dual-task interference in simple tasks: Data and theory.",
@@ -11259,11 +11788,15 @@
       "definition": "Selection of a specific visual feature (e.g., a color, orientation, or motion direction) that enhances processing of that feature throughout the visual field.",
       "tasks": [
         {
+          "hedtsk_id": "hedtsk_posner_spatial_cueing",
+          "canonical_name": "Posner Spatial Cueing Task"
+        },
+        {
           "hedtsk_id": "hedtsk_visual_search",
           "canonical_name": "Visual Search Task"
         }
       ],
-      "task_count": 1,
+      "task_count": 2,
       "references": [
         {
           "title": "A feature-integration theory of attention",
@@ -11340,11 +11873,15 @@
           "canonical_name": "Multiple Object Tracking Task"
         },
         {
+          "hedtsk_id": "hedtsk_posner_spatial_cueing",
+          "canonical_name": "Posner Spatial Cueing Task"
+        },
+        {
           "hedtsk_id": "hedtsk_visual_search",
           "canonical_name": "Visual Search Task"
         }
       ],
-      "task_count": 2,
+      "task_count": 3,
       "references": [
         {
           "title": "Selective attention and the organization of visual information.",
@@ -11502,10 +12039,6 @@
       "definition": "Prioritized processing of a task-relevant subset of stimuli (a location, feature, object, or modality) with suppression of irrelevant stimuli.",
       "tasks": [
         {
-          "hedtsk_id": "hedtsk_ax_continuous_performance",
-          "canonical_name": "AX Continuous Performance Task"
-        },
-        {
           "hedtsk_id": "hedtsk_affective_picture_viewing",
           "canonical_name": "Affective Picture Viewing Task"
         },
@@ -11516,6 +12049,10 @@
         {
           "hedtsk_id": "hedtsk_auditory_masking",
           "canonical_name": "Auditory Masking Task"
+        },
+        {
+          "hedtsk_id": "hedtsk_ax_continuous_performance",
+          "canonical_name": "AX Continuous Performance Task"
         },
         {
           "hedtsk_id": "hedtsk_change_detection",
@@ -11536,10 +12073,6 @@
         {
           "hedtsk_id": "hedtsk_dot_probe",
           "canonical_name": "Dot-Probe Task"
-        },
-        {
-          "hedtsk_id": "hedtsk_emotional_stroop",
-          "canonical_name": "Emotional Stroop Task"
         },
         {
           "hedtsk_id": "hedtsk_eriksen_flanker",
@@ -11578,8 +12111,8 @@
           "canonical_name": "Simon Task"
         },
         {
-          "hedtsk_id": "hedtsk_stroop_color_word",
-          "canonical_name": "Stroop Color-Word Task"
+          "hedtsk_id": "hedtsk_stroop",
+          "canonical_name": "Stroop Task"
         },
         {
           "hedtsk_id": "hedtsk_trail_making",
@@ -11594,7 +12127,7 @@
           "canonical_name": "Visual Search Task"
         }
       ],
-      "task_count": 23,
+      "task_count": 22,
       "references": [
         {
           "title": "Strategies and models of selective attention.",
@@ -11679,6 +12212,10 @@
           "canonical_name": "Posner Spatial Cueing Task"
         },
         {
+          "hedtsk_id": "hedtsk_stroop",
+          "canonical_name": "Stroop Task"
+        },
+        {
           "hedtsk_id": "hedtsk_useful_field_of_view",
           "canonical_name": "Useful Field of View Task"
         },
@@ -11687,7 +12224,7 @@
           "canonical_name": "Visual Search Task"
         }
       ],
-      "task_count": 5,
+      "task_count": 6,
       "references": [
         {
           "title": "Orienting of Attention",
@@ -12429,8 +12966,28 @@
       "definition": "Short-term storage of spatial locations and spatial relations.",
       "tasks": [
         {
+          "hedtsk_id": "hedtsk_anti_saccade",
+          "canonical_name": "Anti-Saccade Task"
+        },
+        {
           "hedtsk_id": "hedtsk_corsi_block_tapping",
           "canonical_name": "Corsi Block-Tapping Task"
+        },
+        {
+          "hedtsk_id": "hedtsk_delayed_match_to_sample",
+          "canonical_name": "Delayed Match-to-Sample Task"
+        },
+        {
+          "hedtsk_id": "hedtsk_digit_span",
+          "canonical_name": "Digit Span Task"
+        },
+        {
+          "hedtsk_id": "hedtsk_n_back",
+          "canonical_name": "N-Back Task"
+        },
+        {
+          "hedtsk_id": "hedtsk_operation_span",
+          "canonical_name": "Operation Span Task"
         },
         {
           "hedtsk_id": "hedtsk_virtual_morris_water_maze",
@@ -12441,7 +12998,7 @@
           "canonical_name": "Virtual Radial Arm Maze Task"
         }
       ],
-      "task_count": 3,
+      "task_count": 8,
       "references": [
         {
           "title": "Working Memory: A View from Neuroimaging",
@@ -12526,11 +13083,15 @@
           "canonical_name": "Operation Span Task"
         },
         {
+          "hedtsk_id": "hedtsk_phonological_awareness",
+          "canonical_name": "Phonological Awareness Task"
+        },
+        {
           "hedtsk_id": "hedtsk_sternberg_item_recognition",
           "canonical_name": "Sternberg Item Recognition Task"
         }
       ],
-      "task_count": 4,
+      "task_count": 5,
       "references": [
         {
           "title": null,
@@ -12647,9 +13208,13 @@
         {
           "hedtsk_id": "hedtsk_multiple_object_tracking",
           "canonical_name": "Multiple Object Tracking Task"
+        },
+        {
+          "hedtsk_id": "hedtsk_n_back",
+          "canonical_name": "N-Back Task"
         }
       ],
-      "task_count": 3,
+      "task_count": 4,
       "references": [
         {
           "title": "The capacity of visual working memory for features and conjunctions",
@@ -12730,6 +13295,10 @@
           "canonical_name": "Dual N-Back Task"
         },
         {
+          "hedtsk_id": "hedtsk_effort_based_decision_making",
+          "canonical_name": "Effort-Based Decision-Making Task"
+        },
+        {
           "hedtsk_id": "hedtsk_mental_arithmetic",
           "canonical_name": "Mental Arithmetic Task"
         },
@@ -12760,9 +13329,13 @@
         {
           "hedtsk_id": "hedtsk_trail_making",
           "canonical_name": "Trail Making Task"
+        },
+        {
+          "hedtsk_id": "hedtsk_visual_search",
+          "canonical_name": "Visual Search Task"
         }
       ],
-      "task_count": 10,
+      "task_count": 12,
       "references": [
         {
           "title": "Working Memory",
@@ -12870,6 +13443,14 @@
       "notes": "Renamed 2026-04-17 from `hed_updating` (+ merged duplicate `hed_updating_wm`) for specificity - plain \"Updating\" is memory-context-underspecified.",
       "tasks": [
         {
+          "hedtsk_id": "hedtsk_continuous_performance",
+          "canonical_name": "Continuous Performance Task"
+        },
+        {
+          "hedtsk_id": "hedtsk_digit_span",
+          "canonical_name": "Digit Span Task"
+        },
+        {
           "hedtsk_id": "hedtsk_dual_n_back",
           "canonical_name": "Dual N-Back Task"
         },
@@ -12890,7 +13471,7 @@
           "canonical_name": "Rapid Serial Visual Presentation Task"
         }
       ],
-      "task_count": 5,
+      "task_count": 7,
       "references": [
         {
           "title": "The Unity and Diversity of Executive Functions and Their Contributions to Complex \"Frontal Lobe\" Tasks: A Latent Variable Analysis",
@@ -13019,11 +13600,15 @@
       "definition": "Action in conflict with another agent's interests for a contested resource.",
       "tasks": [
         {
+          "hedtsk_id": "hedtsk_false_belief",
+          "canonical_name": "False Belief Task"
+        },
+        {
           "hedtsk_id": "hedtsk_prisoners_dilemma",
           "canonical_name": "Prisoner's Dilemma Task"
         }
       ],
-      "task_count": 1,
+      "task_count": 2,
       "references": [
         {
           "title": "When do people cooperate? The neuroeconomics of prosocial decision making",
@@ -13202,11 +13787,15 @@
           "canonical_name": "Implicit Association Task"
         },
         {
+          "hedtsk_id": "hedtsk_trust_game",
+          "canonical_name": "Trust Game Task"
+        },
+        {
           "hedtsk_id": "hedtsk_weapons_identification",
           "canonical_name": "Weapons Identification Task"
         }
       ],
-      "task_count": 2,
+      "task_count": 3,
       "references": [
         {
           "title": "The neuroscience of in-group bias",
@@ -13346,6 +13935,10 @@
           "canonical_name": "False Belief Task"
         },
         {
+          "hedtsk_id": "hedtsk_mental_rotation",
+          "canonical_name": "Mental Rotation Task"
+        },
+        {
           "hedtsk_id": "hedtsk_prisoners_dilemma",
           "canonical_name": "Prisoner's Dilemma Task"
         },
@@ -13358,7 +13951,7 @@
           "canonical_name": "Trust Game Task"
         }
       ],
-      "task_count": 5,
+      "task_count": 6,
       "references": [
         {
           "title": null,
@@ -13464,11 +14057,23 @@
       "definition": "Discrimination between self-generated and other-generated states or actions.",
       "tasks": [
         {
+          "hedtsk_id": "hedtsk_body_ownership_illusion",
+          "canonical_name": "Body Ownership Illusion Task"
+        },
+        {
           "hedtsk_id": "hedtsk_false_belief",
           "canonical_name": "False Belief Task"
+        },
+        {
+          "hedtsk_id": "hedtsk_intentional_binding",
+          "canonical_name": "Intentional Binding Task"
+        },
+        {
+          "hedtsk_id": "hedtsk_simon",
+          "canonical_name": "Simon Task"
         }
       ],
-      "task_count": 1,
+      "task_count": 4,
       "references": [
         {
           "title": "Philosophical conceptions of the self: implications for cognitive science",
@@ -13545,6 +14150,10 @@
           "canonical_name": "Dictator Game Task"
         },
         {
+          "hedtsk_id": "hedtsk_multi_armed_bandit",
+          "canonical_name": "Multi-Armed Bandit Task"
+        },
+        {
           "hedtsk_id": "hedtsk_prisoners_dilemma",
           "canonical_name": "Prisoner's Dilemma Task"
         },
@@ -13557,7 +14166,7 @@
           "canonical_name": "Ultimatum Game Task"
         }
       ],
-      "task_count": 4,
+      "task_count": 5,
       "references": [
         {
           "title": "Social Decision-Making: Insights from Game Theory and Neuroscience",
@@ -13865,6 +14474,18 @@
           "canonical_name": "Mental Rotation Task"
         },
         {
+          "hedtsk_id": "hedtsk_mnemonic_similarity",
+          "canonical_name": "Mnemonic Similarity Task"
+        },
+        {
+          "hedtsk_id": "hedtsk_paired_associates_learning",
+          "canonical_name": "Paired Associates Learning Task"
+        },
+        {
+          "hedtsk_id": "hedtsk_source_memory",
+          "canonical_name": "Source Memory Task"
+        },
+        {
           "hedtsk_id": "hedtsk_virtual_morris_water_maze",
           "canonical_name": "Virtual Morris Water Maze Task"
         },
@@ -13873,7 +14494,7 @@
           "canonical_name": "Virtual Radial Arm Maze Task"
         }
       ],
-      "task_count": 4,
+      "task_count": 7,
       "references": []
     },
     {
@@ -14218,6 +14839,10 @@
           "canonical_name": "Balloon Analog Risk Task"
         },
         {
+          "hedtsk_id": "hedtsk_delay_discounting",
+          "canonical_name": "Delay Discounting Task"
+        },
+        {
           "hedtsk_id": "hedtsk_iowa_gambling",
           "canonical_name": "Iowa Gambling Task"
         },
@@ -14226,7 +14851,7 @@
           "canonical_name": "Trust Game Task"
         }
       ],
-      "task_count": 3,
+      "task_count": 4,
       "references": [
         {
           "title": "Anticipation of Increasing Monetary Reward Selectively Recruits Nucleus Accumbens",
@@ -14401,6 +15026,10 @@
           "canonical_name": "Effort-Based Decision-Making Task"
         },
         {
+          "hedtsk_id": "hedtsk_instrumental_conditioning",
+          "canonical_name": "Instrumental Conditioning Task"
+        },
+        {
           "hedtsk_id": "hedtsk_iowa_gambling",
           "canonical_name": "Iowa Gambling Task"
         },
@@ -14411,9 +15040,13 @@
         {
           "hedtsk_id": "hedtsk_two_stage_decision",
           "canonical_name": "Two-Stage Decision Task"
+        },
+        {
+          "hedtsk_id": "hedtsk_visual_search",
+          "canonical_name": "Visual Search Task"
         }
       ],
-      "task_count": 6,
+      "task_count": 8,
       "references": [
         {
           "title": "A framework for studying the neurobiology of value-based decision making",

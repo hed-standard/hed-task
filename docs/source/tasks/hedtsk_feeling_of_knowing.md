@@ -1,117 +1,85 @@
 (hedtsk_feeling_of_knowing)=
 # Feeling-of-Knowing Task
 
-**HED task ID:** `hedtsk_feeling_of_knowing`
-
 **Family:** [Metacognition, agency and interoception tasks](families/metacognition_and_interoception.md)
 
 **Also known as:** FOK Task, Feeling-of-Knowing Judgment, Hart FOK Paradigm
 
-After failing to recall a studied item, participants rate the likelihood they could recognize the answer; the accuracy of these predictions (gamma correlation with recognition) indexes metacognitive monitoring of unretrieved memory.
-
-## Description
-
 The Feeling-of-Knowing task measures the accuracy of metacognitive judgments about information that cannot currently be recalled. In the standard Hart (1965) paradigm, participants study cue-target pairs, attempt cued recall, and then - for items they failed to recall - rate their confidence that they would recognize the correct answer among alternatives. A subsequent recognition test determines the accuracy of these predictions. The key dependent measure is resolution - the correspondence between feeling-of-knowing magnitude and recognition performance, typically quantified by the Goodman-Kruskal gamma correlation. Feeling-of-knowing judgments are thought to rely on partial retrieval of target attributes, cue familiarity, and accessibility of related information, rather than direct access to trace strength. The paradigm dissociates from Judgment-of-Learning tasks in timing (post-retrieval-failure vs. post-encoding), prediction target (recognition vs. recall), and cognitive basis (partial retrieval and cue familiarity vs. encoding fluency). Feeling-of-knowing accuracy is sensitive to frontal lobe damage, aging, Alzheimer's disease, and schizophrenia, and is more closely tied to executive functioning than Judgment-of-Learning accuracy.
 
-## Game model
+## Base form
 
-The base form of the task, the one the inclusion test defines, as a game, in the terms
-of the [game vocabulary](vocabulary.md). [The task model](../task_model.md) explains the
-parts. A variant states only what it changes.
+What every variation of the task has. The terms of the game are defined in the
+[game vocabulary](vocabulary.md).
 
-- **Game type:** <a href="vocabulary.html#game-study-then-test">Study, then be tested</a> (`study_then_test`)
-- **Game rules:** the answers that differ from the defaults of the game type
-  - *What is studied?* <a href="vocabulary.html#rule-study-then-test-studied-material-pairs">pairs</a>
-  - *Is a judgment about one's own memory added?* <a href="vocabulary.html#rule-study-then-test-inserted-judgment-after-failed-recall">after failed recall</a>
-- **Game motivators:**
-  - *Is there an incentive or motivating factor beyond being asked?* <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
-- **Game phases:** none beyond the game's own structure
-- **Game facets:**
-  - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
-  - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-words">words</a>
-  - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
-  - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
-  - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
-- **Settings:** <a href="vocabulary.html#setting-number-of-alternatives">number of alternatives</a>
-- **Material:** Cue-target word pairs or general-knowledge questions, and a recognition test with several alternatives.
+- Does: Participants study cue-target pairs, attempt cued recall, and for each unrecalled item rate their feeling of knowing (likelihood of future recognition). a subsequent recognition test assesses prediction accuracy. Optional: After each recognition test the participant is told whether they were right and the task continues with more items.
+- Game type: <a href="vocabulary.html#game-study-then-test">Study, then be tested</a>
+- Cycles: <a href="vocabulary.html#rule-study-then-test-cycles-one">one</a>
+- Inserted judgment: <a href="vocabulary.html#rule-study-then-test-inserted-judgment-after-failed-recall">after failed recall</a>
+- Interval filler: <a href="vocabulary.html#rule-study-then-test-interval-filler-nothing">nothing</a>
+- Study and test: <a href="vocabulary.html#rule-study-then-test-study-and-test-separate">separate</a>
+- Retention interval: <a href="vocabulary.html#rule-study-then-test-retention-interval-minutes">minutes</a>
+- Studied material: <a href="vocabulary.html#rule-study-then-test-studied-material-pairs">pairs</a>
+- Study instruction: <a href="vocabulary.html#rule-study-then-test-study-instruction-remember-all">remember all</a>
+- Study job: <a href="vocabulary.html#rule-study-then-test-study-job-view">view</a>
+- Test form: <a href="vocabulary.html#rule-study-then-test-test-form-cued-recall">cued recall</a>
+- Incentive: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
+- Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
+- Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
+- Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
+- Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
+- Settings: <a href="vocabulary.html#setting-number-of-alternatives">number of alternatives</a>
+- Material: Cue-target word pairs or general-knowledge questions, and a recognition test with several alternatives.
 
-## Inclusion test
+An experiment is an instance of the task when it has the base form, varies at least
+one of the variables and records at least one of the measures below.
 
-An experiment is an instance of this task when its procedure matches, it manipulates at
-least one of the listed variables, and it records at least one of the listed measures.
+- Varies:
+  - Cue familiarity (high vs. low)
+  - Target accessibility (related vs. unrelated cues)
+  - Number of recognition alternatives
+  - Delay between judgment and recognition test
+  - Domain (episodic vs. semantic general knowledge)
+  - Information at the time of rating (cue only vs. cue with partial target information)
+- Measures:
+  - Feeling-of-knowing magnitude (mean rating)
+  - Resolution (gamma correlation between ratings and recognition accuracy)
+  - Calibration (correspondence between predicted and actual recognition probabilities)
+  - Response latency for feeling-of-knowing judgments
 
-```{list-table}
-:widths: 15 85
-:header-rows: 0
+## Cognitive processes
 
-* - **Procedure**
-  - 1. Participants study cue-target pairs, attempt cued recall, and for each unrecalled item rate their feeling of knowing (likelihood of future recognition).
-    2. a subsequent recognition test assesses prediction accuracy.
-    3. Optional: After each recognition test the participant is told whether they were right and the task continues with more items.
-* - **Manipulations**
-  - - Cue familiarity (high vs. low)
-    - Target accessibility (related vs. unrelated cues)
-    - Number of recognition alternatives
-    - Delay between judgment and recognition test
-    - Domain (episodic vs. semantic general knowledge)
-    - Information at the time of rating (cue only vs. cue with partial target information)
-* - **Measurements**
-  - - Feeling-of-knowing magnitude (mean rating)
-    - Resolution (gamma correlation between ratings and recognition accuracy)
-    - Calibration (correspondence between predicted and actual recognition probabilities)
-    - Response latency for feeling-of-knowing judgments
-```
+Every variation of the task is designed to engage:
 
-## Variants
+- [Feeling of knowing](../processes/awareness_agency_and_metacognition.md#hed-feeling-of-knowing)
+- [Metacognitive monitoring](../processes/awareness_agency_and_metacognition.md#hed-metacognitive-monitoring)
+- [Retrieval](../processes/long_term_memory.md#hed-retrieval)
+- [Familiarity](../processes/long_term_memory.md#hed-familiarity)
 
-Attested forms of the task that change the participant's job: a rule, the phases, a
-second game combined in, or a change the vocabulary cannot yet code (said in the note).
-Each states only what differs from the base form above and inherits the rest. The
-identifier is `hedvar_<task>__<variant>`.
+## Variations
+
+The forms of the task that studies use, each described in full.
 
 ```{list-table}
-:widths: 22 33 15 30
+:widths: 20 40 40
 :header-rows: 1
 
-* - Name
-  - What differs
-  - Processes added
-  - Note
-* - Tip-of-the-Tongue Variant
-
-    `hedvar_feeling_of_knowing__tip_of_the_tongue_variant`
-  - named form
-  - -
-  - The participant also flags items on which they are in a tip-of-the-tongue state and reports partial information such as the first letter.
-```
-
-## Versions
-
-Named ways of running the base form with the same job: another sense, material or
-device, or a named instrument. Each states only what differs from the base form and
-inherits the rest; a named instrument may differ in name only. A paper's task is
-compared with the base form or a variant, never with a version.
-
-```{list-table}
-:widths: 22 33 15 30
-:header-rows: 1
-
-* - Name
-  - What differs
-  - Processes added
-  - Note
-* - Semantic / General-Knowledge Feeling-of-Knowing
-
-    `hedvar_feeling_of_knowing__semantic_general_knowledge_feeling_of_knowing`
-  - stimulus type: <a href="vocabulary.html#facet-stimulus-type-text">text</a>
-  - -
-  - General-knowledge questions replace studied pairs, so there is no study phase and the items not recalled are long-held facts.
-* - Feeling-of-Knowing with Feedback
-
-    `hedvar_feeling_of_knowing__feeling_of_knowing_with_feedback`
-  - feedback: <a href="vocabulary.html#facet-feedback-trial-feedback">trial feedback</a>
-  - -
+* - Variation
+  - Description
+  - Variation differences
+* - <span id="variation-feeling-of-knowing-task-original-form"></span>Feeling-of-Knowing Task, original form
+  - Provisional record of the form the task record described before 2026-12-12; its name and description are still to be written.
+  - - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-words">words</a>
+* - <span id="variation-feeling-of-knowing-with-feedback"></span>Feeling-of-Knowing with Feedback
   - After each recognition test the participant is told whether they were right and the task continues with more items.
+  - - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-words">words</a>
+    - Feedback: <a href="vocabulary.html#facet-feedback-trial-feedback">trial feedback</a>
+* - <span id="variation-semantic-general-knowledge-feeling-of-knowing"></span>Semantic / General-Knowledge Feeling-of-Knowing
+  - General-knowledge questions replace studied pairs, so there is no study phase and the items not recalled are long-held facts.
+  - - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-text">text</a>
+* - <span id="variation-tip-of-the-tongue-variant"></span>Tip-of-the-Tongue Variant
+  - The participant also flags items on which they are in a tip-of-the-tongue state and reports partial information such as the first letter.
+  - - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-words">words</a>
 ```
 
 ## Cognitive processes

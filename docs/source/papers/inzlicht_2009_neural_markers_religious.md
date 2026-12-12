@@ -45,7 +45,7 @@ A color word flashes for 200 ms in a color that matches it or not; the participa
 
 ### Relation to the catalog
 
-**Base form of [Stroop Color-Word Task](../tasks/hedtsk_stroop_color_word.md).** The paper calls it a standard color-naming Stroop task; the color is reported on colored buttons of a response box, which is the manual (button-press) version. It has no neutral trials and two thirds of the trials are congruent, which are settings. The one computed difference, interleaved_trials, only says that congruent and incongruent trials are mixed within blocks, which the catalog record leaves unsaid rather than excludes. Run as in the catalog version "Manual (Button-Press) Stroop" (hedvar_stroop_color_word__manual_button_press_stroop).
+**Base form of [Stroop Task](../tasks/hedtsk_stroop.md).** The paper calls it a standard color-naming Stroop task; the color is reported on colored buttons of a response box, which is the manual (button-press) version. It has no neutral trials and two thirds of the trials are congruent, which are settings. The one computed difference, interleaved_trials, only says that congruent and incongruent trials are mixed within blocks, which the catalog record leaves unsaid rather than excludes. Run as in the catalog version "Manual (Button-Press) Stroop" (hedvar_stroop__manual_button_press_stroop).
 
 The model differs from the base form on 2 answers; they are marked in the table below.
 
@@ -141,7 +141,7 @@ A color word flashes for 200 ms in a color that matches it or not; the participa
 
 ### Relation to the catalog
 
-**Base form of [Stroop Color-Word Task](../tasks/hedtsk_stroop_color_word.md).** The paper calls it a standard color-naming Stroop task; the color is reported on colored buttons of a response box, which is the manual (button-press) version. It has no neutral trials and two thirds of the trials are congruent, which are settings. The one computed difference, interleaved_trials, only says that congruent and incongruent trials are mixed within blocks, which the catalog record leaves unsaid rather than excludes. Run as in the catalog version "Manual (Button-Press) Stroop" (hedvar_stroop_color_word__manual_button_press_stroop).
+**Base form of [Stroop Task](../tasks/hedtsk_stroop.md).** The paper calls it a standard color-naming Stroop task; the color is reported on colored buttons of a response box, which is the manual (button-press) version. It has no neutral trials and two thirds of the trials are congruent, which are settings. The one computed difference, interleaved_trials, only says that congruent and incongruent trials are mixed within blocks, which the catalog record leaves unsaid rather than excludes. Run as in the catalog version "Manual (Button-Press) Stroop" (hedvar_stroop__manual_button_press_stroop).
 
 The model differs from the base form on 2 answers; they are marked in the table below.
 
@@ -234,10 +234,10 @@ Study 2 is described only by its differences from Study 1: 10 blocks of 48 trial
 What `python src/paper_models.py check` reports for this file. Notes do not make a model invalid.
 
 - Stroop task, Study 1: 1 answers are still `assumed`
-- Stroop task, Study 1: 2 differences from the base form of hedtsk_stroop_color_word
+- Stroop task, Study 1: 2 differences from the base form of hedtsk_stroop
 - Stroop task, Study 1:   facet task_io_device: ['computer_screen', 'keys_or_buttons'], catalog ['computer_screen', 'microphone']
 - Stroop task, Study 1:   facet trial_structure: ['deadline_trials', 'fixed_time_trials', 'interleaved_trials'], catalog ['fixed_time_trials']
 - Stroop task, Study 2: 1 answers are still `assumed`
-- Stroop task, Study 2: 2 differences from the base form of hedtsk_stroop_color_word
+- Stroop task, Study 2: 2 differences from the base form of hedtsk_stroop
 - Stroop task, Study 2:   facet task_io_device: ['computer_screen', 'keys_or_buttons'], catalog ['computer_screen', 'microphone']
 - Stroop task, Study 2:   facet trial_structure: ['deadline_trials', 'fixed_time_trials', 'interleaved_trials'], catalog ['fixed_time_trials']

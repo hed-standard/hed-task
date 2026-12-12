@@ -1,119 +1,91 @@
 (hedtsk_iowa_gambling)=
 # Iowa Gambling Task
 
-**HED task ID:** `hedtsk_iowa_gambling`
-
 **Family:** [Reward, risk and value-based choice tasks](families/reward_and_value_choice.md)
 
 **Also known as:** IGT, Iowa Gambling
 
-Repeated choices among four decks with hidden reward and loss distributions; preference shift toward advantageous decks indexes affective decision making.
-
-## Description
-
 Participants choose cards from four decks to maximize winnings. Two decks (A, B) have high wins but higher losses (net loss); two decks (C, D) have smaller wins but minimal losses (net gain). Over 100 trials, healthy participants gradually learn to prefer advantageous decks. The IGT is particularly sensitive to ventromedial prefrontal cortex damage; vmPFC patients fail to develop a preference for advantageous decks despite normal intellectual functioning. The task operationalizes the Somatic Marker Hypothesis.
 
-## Game model
+## Base form
 
-The base form of the task, the one the inclusion test defines, as a game, in the terms
-of the [game vocabulary](vocabulary.md). [The task model](../task_model.md) explains the
-parts. A variant states only what it changes.
+What every variation of the task has. The terms of the game are defined in the
+[game vocabulary](vocabulary.md).
 
-- **Game type:** <a href="vocabulary.html#game-choose-for-payoff">Choose for a payoff</a> (`choose_for_payoff`)
-- **Game rules:** every rule takes the default of the game type
-- **Game motivators:**
-  - *Is there an incentive or motivating factor beyond being asked?* <a href="vocabulary.html#motivator-incentive-outcome">outcome</a>
-  - *Can the player gain, lose, or both?* <a href="vocabulary.html#motivator-sign-both">both</a>
-  - *What earns the outcome, as the task is presented to the player?* <a href="vocabulary.html#motivator-earned-by-choice">choice</a>
-  - *What is the outcome?* <a href="vocabulary.html#motivator-what-money">money</a>
-  - *Is the outcome real?* <a href="vocabulary.html#motivator-real-paid">paid</a>, <a href="vocabulary.html#motivator-real-hypothetical">hypothetical</a>
-- **Game phases:** none beyond the game's own structure
-- **Game facets:**
-  - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
-  - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-value-amounts">value amounts</a>, <a href="vocabulary.html#facet-stimulus-type-game-objects">game objects</a>
-  - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
-  - Trial structure: <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self paced trials</a>
-  - Feedback: <a href="vocabulary.html#facet-feedback-trial-feedback">trial feedback</a>
-  - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
-- **Settings:** <a href="vocabulary.html#setting-number-of-trials">number of trials</a>, <a href="vocabulary.html#setting-reward-probability">reward probability</a>
-- **Material:** Four decks of cards, each draw showing a money win and sometimes a loss, two decks with large wins and larger losses and two with small wins and small losses.
+- Does: Four decks of cards are presented. Participants draw one card at a time from any deck. Each draw yields a reward and sometimes a penalty. Two decks are advantageous (smaller rewards, smaller penalties, net positive) and two are disadvantageous (larger rewards, larger penalties, net negative).
+- Game type: <a href="vocabulary.html#game-choose-for-payoff">Choose for a payoff</a>
+- Contingency stability: <a href="vocabulary.html#rule-choose-for-payoff-contingency-stability-fixed">fixed</a>
+- Option set: <a href="vocabulary.html#rule-choose-for-payoff-option-set-k-hidden-outcome">k hidden outcome</a>
+- Outcome knowledge: Depends on the variation
+- Tradeoff: <a href="vocabulary.html#rule-choose-for-payoff-tradeoff-amount-vs-risk">amount vs risk</a>
+- Incentive: <a href="vocabulary.html#motivator-incentive-outcome">outcome</a>
+- Sign: <a href="vocabulary.html#motivator-sign-both">both</a>
+- Earned by: <a href="vocabulary.html#motivator-earned-by-choice">choice</a>
+- What: <a href="vocabulary.html#motivator-what-money">money</a>
+- Real: <a href="vocabulary.html#motivator-real-paid">paid</a>, <a href="vocabulary.html#motivator-real-hypothetical">hypothetical</a>
+- Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
+- Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
+- Trial structure: <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self paced trials</a>
+- Feedback: <a href="vocabulary.html#facet-feedback-trial-feedback">trial feedback</a>
+- Settings: <a href="vocabulary.html#setting-number-of-trials">number of trials</a>, <a href="vocabulary.html#setting-reward-probability">reward probability</a>
+- Material: Four decks of cards, each draw showing a money win and sometimes a loss, two decks with large wins and larger losses and two with small wins and small losses.
 
-## Inclusion test
+An experiment is an instance of the task when it has the base form, varies at least
+one of the variables and records at least one of the measures below.
 
-An experiment is an instance of this task when its procedure matches, it manipulates at
-least one of the listed variables, and it records at least one of the listed measures.
+- Varies:
+  - Reward/penalty schedule
+  - Number of trials
+  - Deck position
+  - Variant payoff structures
+  - Outcome information (stated probabilities vs. discovered by experience)
+- Measures:
+  - Net score (advantageous - disadvantageous deck selections)
+  - Learning curve across blocks
+  - Anticipatory SCR before deck selection
 
-```{list-table}
-:widths: 15 85
-:header-rows: 0
+## Cognitive processes
 
-* - **Procedure**
-  - 1. Four decks of cards are presented.
-    2. Participants draw one card at a time from any deck.
-    3. Each draw yields a reward and sometimes a penalty.
-    4. Two decks are advantageous (smaller rewards, smaller penalties, net positive) and two are disadvantageous (larger rewards, larger penalties, net negative).
-* - **Manipulations**
-  - - Reward/penalty schedule
-    - Number of trials
-    - Deck position
-    - Variant payoff structures
-    - Outcome information (stated probabilities vs. discovered by experience)
-* - **Measurements**
-  - - Net score (advantageous - disadvantageous deck selections)
-    - Learning curve across blocks
-    - Anticipatory SCR before deck selection
-```
+Every variation of the task is designed to engage:
 
-## Variants
+- [Value-based decision making](../processes/value_based_decision_making_under_risk_and_uncertainty.md#hed-value-based-decision-making)
+- [Reinforcement learning](../processes/associative_learning_and_reinforcement.md#hed-reinforcement-learning)
+- [Risk processing](../processes/value_based_decision_making_under_risk_and_uncertainty.md#hed-risk-processing)
+- [Reward prediction error](../processes/associative_learning_and_reinforcement.md#hed-reward-prediction-error)
+- [Approach motivation](../processes/reward_anticipation_and_motivation.md#hed-approach-motivation)
+- [Emotion regulation](../processes/emotion_perception_and_regulation.md#hed-emotion-regulation)
 
-Attested forms of the task that change the participant's job: a rule, the phases, a
-second game combined in, or a change the vocabulary cannot yet code (said in the note).
-Each states only what differs from the base form above and inherits the rest. The
-identifier is `hedvar_<task>__<variant>`.
+## Variations
+
+The forms of the task that studies use, each described in full.
 
 ```{list-table}
-:widths: 22 33 15 30
+:widths: 20 40 40
 :header-rows: 1
 
-* - Name
-  - What differs
-  - Processes added
-  - Note
-* - IGT with Explicit Probabilities
-
-    `hedvar_iowa_gambling__igt_with_explicit_probabilities`
-  - outcome knowledge: <a href="vocabulary.html#rule-choose-for-payoff-outcome-knowledge-described">described</a>
-  - -
-  - The win and loss amounts and probabilities of each deck are stated before play, so the options are described rather than discovered.
-```
-
-## Versions
-
-Named ways of running the base form with the same job: another sense, material or
-device, or a named instrument. Each states only what differs from the base form and
-inherits the rest; a named instrument may differ in name only. A paper's task is
-compared with the base form or a variant, never with a version.
-
-```{list-table}
-:widths: 22 33 15 30
-:header-rows: 1
-
-* - Name
-  - What differs
-  - Processes added
-  - Note
-* - Soochow Gambling Task (SGT)
-
-    `hedvar_iowa_gambling__soochow_gambling_task_sgt`
-  - named form
-  - -
-  - A named redesign whose only change is a payoff schedule that pits win frequency against win amount.
-* - Child Versions
-
-    `hedvar_iowa_gambling__child_versions`
-  - stimulus type: <a href="vocabulary.html#facet-stimulus-type-pictures">pictures</a>, <a href="vocabulary.html#facet-stimulus-type-game-objects">game objects</a>, <a href="vocabulary.html#facet-stimulus-type-value-amounts">value amounts</a>; population: <a href="vocabulary.html#facet-population-children">children</a>
-  - -
+* - Variation
+  - Description
+  - Variation differences
+* - <span id="variation-child-versions"></span>Child Versions
   - Named children's instruments (Hungry Donkey, Children's Gambling Task) with a cartoon character, fewer trials and simpler feedback on the same payoff structure.
+  - - Outcome knowledge: <a href="vocabulary.html#rule-choose-for-payoff-outcome-knowledge-experienced">experienced</a>
+    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-pictures">pictures</a>, <a href="vocabulary.html#facet-stimulus-type-game-objects">game objects</a>, <a href="vocabulary.html#facet-stimulus-type-value-amounts">value amounts</a>
+    - Population: <a href="vocabulary.html#facet-population-children">children</a>
+* - <span id="variation-igt-with-explicit-probabilities"></span>IGT with Explicit Probabilities
+  - The win and loss amounts and probabilities of each deck are stated before play, so the options are described rather than discovered.
+  - - Outcome knowledge: <a href="vocabulary.html#rule-choose-for-payoff-outcome-knowledge-described">described</a>
+    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-value-amounts">value amounts</a>, <a href="vocabulary.html#facet-stimulus-type-game-objects">game objects</a>
+    - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
+* - <span id="variation-iowa-gambling-task-original-form"></span>Iowa Gambling Task, original form
+  - Provisional record of the form the task record described before 2026-12-12; its name and description are still to be written.
+  - - Outcome knowledge: <a href="vocabulary.html#rule-choose-for-payoff-outcome-knowledge-experienced">experienced</a>
+    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-value-amounts">value amounts</a>, <a href="vocabulary.html#facet-stimulus-type-game-objects">game objects</a>
+    - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
+* - <span id="variation-soochow-gambling-task-sgt"></span>Soochow Gambling Task (SGT)
+  - A named redesign whose only change is a payoff schedule that pits win frequency against win amount.
+  - - Outcome knowledge: <a href="vocabulary.html#rule-choose-for-payoff-outcome-knowledge-experienced">experienced</a>
+    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-value-amounts">value amounts</a>, <a href="vocabulary.html#facet-stimulus-type-game-objects">game objects</a>
+    - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
 ```
 
 ## Studies compared with this task

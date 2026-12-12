@@ -1,6 +1,6 @@
 | Game type | Rule question | Default answer | Other answers |
 |---|---|---|---|
-| Respond under a rule | <a href="tasks/vocabulary.html#rule-respond-to-rule-competitor">What competes with the correct response?</a> | `none` | `neighbouring_items`, `irrelevant_dimension`, `noise_or_mask`, `preceding_prime`, `previous_rule` |
+| Respond under a rule | <a href="tasks/vocabulary.html#rule-respond-to-rule-competitor">What competes with the correct response?</a> | `none` | `neighbouring_items`, `irrelevant_dimension`, `distractor`, `noise_or_mask`, `preceding_prime`, `preceding_distractor`, `previous_rule` |
 | Respond under a rule | <a href="tasks/vocabulary.html#rule-respond-to-rule-cue">Does a cue come before the target?</a> | `none` | `location_cue`, `incentive_cue`, `rule_cue`, `alerting_cue`, `demand_probability_cue`, `feature_cue` |
 | Respond under a rule | <a href="tasks/vocabulary.html#rule-respond-to-rule-reference">Is something held in mind to compare against?</a> | `none` | `held_in_mind` |
 | Respond under a rule | <a href="tasks/vocabulary.html#rule-respond-to-rule-response-demand">Must the player ever hold back?</a> | `always_respond` | `withhold_on_some`, `cancel_on_signal`, `covert_response`, `respond_opposite` |

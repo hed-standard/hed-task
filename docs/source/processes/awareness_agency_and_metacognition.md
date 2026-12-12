@@ -50,7 +50,7 @@ The experience that a body or body-part belongs to the self, revealed by multise
 
 Judgment that information currently not retrievable would be recognized if presented.
 
-**Tasks that engage this process:** [Feeling-of-Knowing Task](../tasks/hedtsk_feeling_of_knowing.md)
+**Tasks that engage this process:** [Feeling-of-Knowing Task](../tasks/hedtsk_feeling_of_knowing.md), [Picture Naming Task](../tasks/hedtsk_picture_naming.md)
 
 (hed-interoceptive-awareness)=
 ## Interoceptive awareness
@@ -126,7 +126,7 @@ Regulation of cognition based on metacognitive monitoring - study-time allocatio
 
 Second-order evaluation of ongoing first-order cognition - how confident one is in a perception, memory, or judgment - yielding reportable assessments that dissociate from first-order accuracy.
 
-**Tasks that engage this process:** [Feeling-of-Knowing Task](../tasks/hedtsk_feeling_of_knowing.md), [Heartbeat Detection Task](../tasks/hedtsk_heartbeat_detection.md), [Intentional Binding Task](../tasks/hedtsk_intentional_binding.md), [Judgment-of-Learning Task](../tasks/hedtsk_judgment_of_learning.md), [Remember/Know Task](../tasks/hedtsk_remember_know.md), [Sustained Attention to Response Task](../tasks/hedtsk_sustained_attention_to_response.md)
+**Tasks that engage this process:** [Feeling-of-Knowing Task](../tasks/hedtsk_feeling_of_knowing.md), [Heartbeat Detection Task](../tasks/hedtsk_heartbeat_detection.md), [Intentional Binding Task](../tasks/hedtsk_intentional_binding.md), [Judgment-of-Learning Task](../tasks/hedtsk_judgment_of_learning.md), [Picture Naming Task](../tasks/hedtsk_picture_naming.md), [Remember/Know Task](../tasks/hedtsk_remember_know.md), [Sustained Attention to Response Task](../tasks/hedtsk_sustained_attention_to_response.md), [Think/No-Think Task](../tasks/hedtsk_think_no_think.md)
 
 **Fundamental references**
 
@@ -180,7 +180,7 @@ Ongoing evaluation of one's own performance against task goals and expected outc
 
 Processing of information in relation to the self, yielding enhanced encoding for self-relevant material and characteristic engagement of cortical midline structures (mPFC, PCC).
 
-**Tasks that engage this process:** [Autobiographical Memory Task](../tasks/hedtsk_autobiographical_memory.md), [Body Ownership Illusion Task](../tasks/hedtsk_body_ownership_illusion.md), [Rest Task](../tasks/hedtsk_rest.md), [Self-Referential Encoding Task](../tasks/hedtsk_self_referential_encoding.md), [Take Questionnaire Task](../tasks/hedtsk_take_questionnaire.md)
+**Tasks that engage this process:** [Autobiographical Memory Task](../tasks/hedtsk_autobiographical_memory.md), [Body Ownership Illusion Task](../tasks/hedtsk_body_ownership_illusion.md), [Implicit Association Task](../tasks/hedtsk_implicit_association.md), [Rest Task](../tasks/hedtsk_rest.md), [Self-Referential Encoding Task](../tasks/hedtsk_self_referential_encoding.md), [Take Questionnaire Task](../tasks/hedtsk_take_questionnaire.md)
 
 **Fundamental references**
 

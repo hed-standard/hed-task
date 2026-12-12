@@ -132,8 +132,8 @@ at sight:
 
 | Kind | Form | Example |
 | --- | --- | --- |
-| Task | `hedtsk_<slug>` | `hedtsk_stroop_color_word` |
-| Task variant | `hedvar_<task slug>__<variant slug>` | `hedvar_stroop_color_word__counting_stroop` |
+| Task | `hedtsk_<slug>` | `hedtsk_stroop` |
+| Task variant | `hedvar_<task slug>__<variant slug>` | `hedvar_stroop__counting_stroop` |
 | Process | `hed_<slug>` | `hed_response_inhibition` |
 | Process category | `<slug>` | `inhibitory_control_and_conflict_monitoring` |
 | Task family | `<slug>` | `conflict_and_interference` |

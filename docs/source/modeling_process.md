@@ -160,7 +160,9 @@ The traditional tasks were modeled in four passes.
 4. **Variants.** The many named versions of each task were sorted into variants,
    manipulations and optional procedure steps, and each variant was restated as its
    differences from the base form. On 2026-12-11 the records that change only delivery
-   or name an instrument were marked as versions.
+   or name an instrument were marked as versions; on 2026-12-12 the named editions of a
+   task (a published package that changes only its items, length or norms) were moved
+   to its aliases.
 
 The models in the catalog were written from the literature on each task, with the
 assistance of Claude. They are a first pass under review, not a finished reference.
@@ -215,7 +217,7 @@ the nearest value.
 Two commands in the repository support the template:
 
 ```
-python src/paper_models.py new respond_to_rule --from hedtsk_stroop_color_word
+python src/paper_models.py new respond_to_rule --from hedtsk_stroop
 python src/paper_models.py check data/paper_models/
 ```
 

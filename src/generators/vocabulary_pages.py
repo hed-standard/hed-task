@@ -1,4 +1,4 @@
-"""Generate the game vocabulary page and the two listings built on it.
+"""Generate the game vocabulary page and the by-facet listing built on it.
 
 Files written, all under docs/source/tasks/ (a generated path):
 
@@ -7,14 +7,13 @@ Files written, all under docs/source/tasks/ (a generated path):
                     game type with their defaults and values, the motivator questions,
                     the phases, and the eleven facets with their values, definitions and
                     HED tags; then the settings and the ways of combining games
-- by_game_type.md   one section per game type, listing the tasks whose base form is
-                    that game
 - by_facet.md       one section per facet, one line per value: the tasks whose base
                     form carries the value, then the variants that state it
 
 The vocabulary comes from data/task_game_defs.json and data/task_facet_defs.json. Every
 value on vocabulary.md has one stable anchor, from `vocab_anchor` in utils.py; the task
-pages link to it. The task index's toctree (task_pages.py) lists the three pages.
+pages link to it. The task index's toctree (task_pages.py) lists both pages. The
+listing of tasks by game type is by_base_task.md, written by task_pages.py.
 """
 
 from __future__ import annotations
@@ -28,6 +27,7 @@ from generators.utils import (
     facet_label,
     load_json,
     table,
+    variation_anchor,
     vocab_anchor,
     vocab_link,
     write_page,
@@ -35,7 +35,7 @@ from generators.utils import (
 
 
 def generate(docs_dir: Path, data_dir: Path, tasks: list[dict]) -> int:
-    """Write vocabulary.md, by_game_type.md and by_facet.md under docs/source/tasks/.
+    """Write vocabulary.md and by_facet.md under docs/source/tasks/.
 
     Parameters:
         docs_dir: The docs/source/ root.
@@ -50,9 +50,8 @@ def generate(docs_dir: Path, data_dir: Path, tasks: list[dict]) -> int:
     tasks_dir = docs_dir / "tasks"
     by_name = sorted(tasks, key=lambda t: t["canonical_name"])
     write_page(tasks_dir / "vocabulary.md", _vocabulary(games, facets))
-    write_page(tasks_dir / "by_game_type.md", _by_game_type(games, by_name))
     write_page(tasks_dir / "by_facet.md", _by_facet(facets, by_name))
-    return 3
+    return 2
 
 
 def _target(anchor: str, value: str) -> str:
@@ -195,25 +194,6 @@ def _task_md(t: dict) -> str:
     return f"[{t['canonical_name']}]({t['hedtsk_id']}.md)"
 
 
-def _by_game_type(games: dict, tasks: list[dict]) -> str:
-    """Return the Markdown of by_game_type.md."""
-    parts = [
-        "# Tasks by game type\n\n",
-        "Every task under the game its base form is. The game types are defined on the\n"
-        "[game vocabulary](vocabulary.md) page; a task's own rules are on its page, under\n"
-        '"Game model".\n\n',
-    ]
-    for g in games["game_types"]:
-        members = [t for t in tasks if t["game_type"] == g["game_type"]]
-        parts.append(f"## {g['name']}\n\n")
-        link = vocab_link(g["game_type"], vocab_anchor("game", g["game_type"]))
-        parts.append(f"{g['what_the_player_does']} Game type {link}; {count_phrase(len(members), 'task')}.\n\n")
-        for t in members:
-            parts.append(f"- {_task_md(t)}\n")
-        parts.append("\n")
-    return "".join(parts).rstrip("\n") + "\n"
-
-
 def _by_facet(facets: list[dict], tasks: list[dict]) -> str:
     """Return the Markdown of by_facet.md."""
     parts = [
@@ -230,7 +210,7 @@ def _by_facet(facets: list[dict], tasks: list[dict]) -> str:
             value = v["value"]
             std = [_task_md(t) for t in tasks if value in (t.get("task_facets") or {}).get(fid, [])]
             var = [
-                f'<a href="{t["hedtsk_id"]}.html#variants">{html.escape(t["canonical_name"])}: {html.escape(x["name"])}</a>'
+                f'<a href="{t["hedtsk_id"]}.html#{variation_anchor(x["name"])}">{html.escape(t["canonical_name"])}: {html.escape(x["name"])}</a>'
                 for t in tasks
                 for x in t.get("variants") or []
                 if value in (x.get("task_facets") or {}).get(fid, [])

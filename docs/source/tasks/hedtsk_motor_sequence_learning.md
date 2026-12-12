@@ -1,117 +1,93 @@
 (hedtsk_motor_sequence_learning)=
 # Motor Sequence Learning Task
 
-**HED task ID:** `hedtsk_motor_sequence_learning`
-
 **Family:** [Motor performance and speeded response tasks](families/motor_performance.md)
 
 **Also known as:** Sequence Learning, Finger Sequence Task
 
-Repeated execution of a fixed finger sequence; within- and across-session speed and accuracy changes index motor skill learning.
-
-## Description
-
 Participants are trained to execute finger sequences (e.g., pressing buttons in a specific order: 4-1-3-2-4) either continuously or in discrete blocks. Learning is indexed by decreasing RT, reduced movement duration, and decreased errors. Neuroimaging shows early learning engages cerebellum and prefrontal cortex, while consolidated sequences show greater striatal and reduced cerebellar engagement, reflecting a shift from explicit, attention-demanding processes to implicit, automatic execution. Sleep promotes offline consolidation of motor sequences.
 
-## Game model
+## Base form
 
-The base form of the task, the one the inclusion test defines, as a game, in the terms
-of the [game vocabulary](vocabulary.md). [The task model](../task_model.md) explains the
-parts. A variant states only what it changes.
+What every variation of the task has. The terms of the game are defined in the
+[game vocabulary](vocabulary.md).
 
-- **Game type:** <a href="vocabulary.html#game-produce-movement">Make a movement</a> (`produce_movement`)
-- **Game rules:** the answers that differ from the defaults of the game type
-  - *What movement is made?* <a href="vocabulary.html#rule-produce-movement-movement-sequence">sequence</a>
-  - *What sets the timing of the movement?* <a href="vocabulary.html#rule-produce-movement-pacing-fastest-possible">fastest possible</a>
-- **Game motivators:**
-  - *Is there an incentive or motivating factor beyond being asked?* <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
-- **Game phases:** none beyond the game's own structure
-- **Game facets:**
-  - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
-  - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-numbers">numbers</a>, <a href="vocabulary.html#facet-stimulus-type-symbols">symbols</a>
-  - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
-  - Trial structure: <a href="vocabulary.html#facet-trial-structure-continuous-recording">continuous recording</a>, <a href="vocabulary.html#facet-trial-structure-blocked-trials">blocked trials</a>
-  - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
-- **Settings:** <a href="vocabulary.html#setting-list-length">list length</a>, <a href="vocabulary.html#setting-number-of-repetitions">number of repetitions</a>
-- **Material:** Spatial cues or a digit sequence (such as 4-1-3-2-4) naming the fingers to press in order.
+- Does: Participants repeatedly perform a fixed sequence of finger movements (e.g., 4-1-3-2-4) in response to spatial cues. Over practice, performance speeds up and becomes more automatic. Optional: After practice the sequence is performed with the other hand, other fingers or mirror-reversed.
+- Game type: <a href="vocabulary.html#game-produce-movement">Make a movement</a>
+- Movement: Depends on the variation
+- Pacing: Depends on the variation
+- Selection: <a href="vocabulary.html#rule-produce-movement-selection-fixed">fixed</a>
+- Incentive: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
+- Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
+- Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
+- Settings: <a href="vocabulary.html#setting-list-length">list length</a>, <a href="vocabulary.html#setting-number-of-repetitions">number of repetitions</a>
+- Material: Spatial cues or a digit sequence (such as 4-1-3-2-4) naming the fingers to press in order.
 
-## Inclusion test
+An experiment is an instance of the task when it has the base form, varies at least
+one of the variables and records at least one of the measures below.
 
-An experiment is an instance of this task when its procedure matches, it manipulates at
-least one of the listed variables, and it records at least one of the listed measures.
+- Varies:
+  - Sequence length and complexity
+  - Explicit vs. implicit instruction
+  - Amount of practice
+  - Sleep consolidation intervals
+  - Number of hands (bimanual vs. unimanual)
+  - Movement type (continuous tracking with hidden repeating path)
+- Measures:
+  - Sequence execution time
+  - Error rate
+  - Offline gains (improvement after sleep)
+  - Transfer to new sequences
 
-```{list-table}
-:widths: 15 85
-:header-rows: 0
+## Cognitive processes
 
-* - **Procedure**
-  - 1. Participants repeatedly perform a fixed sequence of finger movements (e.g., 4-1-3-2-4) in response to spatial cues.
-    2. Over practice, performance speeds up and becomes more automatic.
-    3. Optional: After practice the sequence is performed with the other hand, other fingers or mirror-reversed.
-* - **Manipulations**
-  - - Sequence length and complexity
-    - Explicit vs. implicit instruction
-    - Amount of practice
-    - Sleep consolidation intervals
-    - Number of hands (bimanual vs. unimanual)
-    - Movement type (continuous tracking with hidden repeating path)
-* - **Measurements**
-  - - Sequence execution time
-    - Error rate
-    - Offline gains (improvement after sleep)
-    - Transfer to new sequences
-```
+Every variation of the task is designed to engage:
 
-## Variants
+- [Motor sequence learning](../processes/motor_preparation_timing_and_execution.md#hed-motor-sequence-learning)
+- [Procedural memory](../processes/implicit_and_statistical_learning.md#hed-procedural-memory)
+- [Motor planning](../processes/motor_preparation_timing_and_execution.md#hed-motor-planning)
+- [Fine motor control](../processes/motor_preparation_timing_and_execution.md#hed-fine-motor-control)
+- [Consolidation](../processes/long_term_memory.md#hed-consolidation)
 
-Attested forms of the task that change the participant's job: a rule, the phases, a
-second game combined in, or a change the vocabulary cannot yet code (said in the note).
-Each states only what differs from the base form above and inherits the rest. The
-identifier is `hedvar_<task>__<variant>`.
+## Variations
+
+The forms of the task that studies use, each described in full.
 
 ```{list-table}
-:widths: 22 33 15 30
+:widths: 20 40 40
 :header-rows: 1
 
-* - Name
-  - What differs
-  - Processes added
-  - Note
-* - Transfer Tests
-
-    `hedvar_motor_sequence_learning__transfer_tests`
-  - phases: <a href="vocabulary.html#phase-transfer">transfer</a>
-  - -
-  - After practice the sequence is performed with the other hand, with other fingers, or mirror-reversed.
-* - Continuous Tracking + Sequence
-
-    `hedvar_motor_sequence_learning__continuous_tracking_sequence`
-  - stimulus type: <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>; task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-joystick">joystick</a>, <a href="vocabulary.html#facet-task-io-device-mouse">mouse</a>; trial structure: <a href="vocabulary.html#facet-trial-structure-continuous-recording">continuous recording</a>; movement: <a href="vocabulary.html#rule-produce-movement-movement-traced-path">traced path</a>; pacing: <a href="vocabulary.html#rule-produce-movement-pacing-externally-paced">externally paced</a>
-  - -
+* - Variation
+  - Description
+  - Variation differences
+* - <span id="variation-continuous-tracking-sequence"></span>Continuous Tracking + Sequence
   - The participant follows a moving target with a joystick, and part of the target's path secretly repeats.
-```
-
-## Versions
-
-Named ways of running the base form with the same job: another sense, material or
-device, or a named instrument. Each states only what differs from the base form and
-inherits the rest; a named instrument may differ in name only. A paper's task is
-compared with the base form or a variant, never with a version.
-
-```{list-table}
-:widths: 22 33 15 30
-:header-rows: 1
-
-* - Name
-  - What differs
-  - Processes added
-  - Note
-* - Finger Opposition Task
-
-    `hedvar_motor_sequence_learning__finger_opposition`
-  - task I/O device: none
-  - -
+  - - Movement: <a href="vocabulary.html#rule-produce-movement-movement-traced-path">traced path</a>
+    - Pacing: <a href="vocabulary.html#rule-produce-movement-pacing-externally-paced">externally paced</a>
+    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>
+    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-joystick">joystick</a>, <a href="vocabulary.html#facet-task-io-device-mouse">mouse</a>
+    - Trial structure: <a href="vocabulary.html#facet-trial-structure-continuous-recording">continuous recording</a>
+* - <span id="variation-finger-opposition-task"></span>Finger Opposition Task
   - The thumb touches the other fingers in a fixed order with no keys or screen; the sequence is given by instruction.
+  - - Movement: <a href="vocabulary.html#rule-produce-movement-movement-sequence">sequence</a>
+    - Pacing: <a href="vocabulary.html#rule-produce-movement-pacing-fastest-possible">fastest possible</a>
+    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-numbers">numbers</a>, <a href="vocabulary.html#facet-stimulus-type-symbols">symbols</a>
+    - Trial structure: <a href="vocabulary.html#facet-trial-structure-continuous-recording">continuous recording</a>, <a href="vocabulary.html#facet-trial-structure-blocked-trials">blocked trials</a>
+* - <span id="variation-motor-sequence-learning-task-original-form"></span>Motor Sequence Learning Task, original form
+  - Provisional record of the form the task record described before 2026-12-12; its name and description are still to be written.
+  - - Movement: <a href="vocabulary.html#rule-produce-movement-movement-sequence">sequence</a>
+    - Pacing: <a href="vocabulary.html#rule-produce-movement-pacing-fastest-possible">fastest possible</a>
+    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-numbers">numbers</a>, <a href="vocabulary.html#facet-stimulus-type-symbols">symbols</a>
+    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
+    - Trial structure: <a href="vocabulary.html#facet-trial-structure-continuous-recording">continuous recording</a>, <a href="vocabulary.html#facet-trial-structure-blocked-trials">blocked trials</a>
+* - <span id="variation-transfer-tests"></span>Transfer Tests
+  - After practice the sequence is performed with the other hand, with other fingers, or mirror-reversed.
+  - - Movement: <a href="vocabulary.html#rule-produce-movement-movement-sequence">sequence</a>
+    - Pacing: <a href="vocabulary.html#rule-produce-movement-pacing-fastest-possible">fastest possible</a>
+    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-numbers">numbers</a>, <a href="vocabulary.html#facet-stimulus-type-symbols">symbols</a>
+    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
+    - Trial structure: <a href="vocabulary.html#facet-trial-structure-continuous-recording">continuous recording</a>, <a href="vocabulary.html#facet-trial-structure-blocked-trials">blocked trials</a>
+    - Phases: <a href="vocabulary.html#phase-transfer">transfer</a>
 ```
 
 ## Cognitive processes

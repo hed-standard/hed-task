@@ -1,95 +1,79 @@
 (hedtsk_cambridge_face_memory)=
 # Cambridge Face Memory Task
 
-**HED task ID:** `hedtsk_cambridge_face_memory`
-
 **Family:** [Recall and recognition memory tests](families/recall_and_recognition.md) (also [Perceptual judgment and psychophysics tasks](families/perceptual_judgment.md))
 
-**Also known as:** Cambridge Face Memory Test, CFMT, Cambridge Face Test, Cambridge Face Memory
-
-Learn target faces across viewpoints, then identify them among distractors under increasingly difficult conditions (novel viewpoints, visual noise); accuracy indexes face recognition ability and configural face processing.
-
-## Description
+**Also known as:** Cambridge Face Memory Test, CFMT, Cambridge Face Test, Cambridge Face Memory, CFMT+, CFMT-Australian, Short-Form CFMT
 
 The Cambridge Face Memory Test is the standard measure of face recognition ability for both clinical and individual-difference research. Participants study six target faces shown in three different viewpoints. Testing occurs in three phases of increasing difficulty: in Phase 1, targets are tested in studied viewpoints; in Phase 2, targets appear in novel viewpoints and lighting conditions; in Phase 3, Gaussian visual noise is added to the images. Each phase has 12 trials (one target face among five distractor faces), yielding a total score of 72. The CFMT specifically indexes holistic and configural face processing, is relatively culture-fair, and has become the benchmark for diagnosing prosopagnosia and studying "super-recognizers."
 
-## Game model
+## Base form
 
-The base form of the task, the one the inclusion test defines, as a game, in the terms
-of the [game vocabulary](vocabulary.md). [The task model](../task_model.md) explains the
-parts. A variant states only what it changes.
+What every variation of the task has. The terms of the game are defined in the
+[game vocabulary](vocabulary.md).
 
-- **Game type:** <a href="vocabulary.html#game-study-then-test">Study, then be tested</a> (`study_then_test`)
-- **Game rules:** the answers that differ from the defaults of the game type
-  - *What form does the test take?* <a href="vocabulary.html#rule-study-then-test-test-form-forced-choice">forced choice</a>
-- **Game motivators:**
-  - *Is there an incentive or motivating factor beyond being asked?* <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
-- **Game phases:** none beyond the game's own structure
-- **Game facets:**
-  - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
-  - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-faces">faces</a>
-  - Social aspect: <a href="vocabulary.html#facet-social-aspect-social-stimuli">social stimuli</a>
-  - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
-  - Trial structure: <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self paced trials</a>
-  - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
-- **Settings:** <a href="vocabulary.html#setting-set-size">set size</a>
-- **Material:** Six target faces in three viewpoints, tested among distractor faces in the studied views, in novel views and lighting, and with added visual noise.
+- Does: Participants learn a set of target faces during study, then identify them among distractor faces in increasingly difficult test phases (same image, novel viewpoint, plus noise).
+- Game type: <a href="vocabulary.html#game-study-then-test">Study, then be tested</a>
+- Cycles: <a href="vocabulary.html#rule-study-then-test-cycles-one">one</a>
+- Interval filler: <a href="vocabulary.html#rule-study-then-test-interval-filler-nothing">nothing</a>
+- Study and test: <a href="vocabulary.html#rule-study-then-test-study-and-test-separate">separate</a>
+- Retention interval: <a href="vocabulary.html#rule-study-then-test-retention-interval-minutes">minutes</a>
+- Studied material: <a href="vocabulary.html#rule-study-then-test-studied-material-items">items</a>
+- Study instruction: <a href="vocabulary.html#rule-study-then-test-study-instruction-remember-all">remember all</a>
+- Study job: <a href="vocabulary.html#rule-study-then-test-study-job-view">view</a>
+- Test form: <a href="vocabulary.html#rule-study-then-test-test-form-forced-choice">forced choice</a>
+- Incentive: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
+- Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
+- Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
+- Trial structure: <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self paced trials</a>
+- Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
+- Settings: <a href="vocabulary.html#setting-set-size">set size</a>
+- Material: Six target faces in three viewpoints, tested among distractor faces in the studied views, in novel views and lighting, and with added visual noise.
 
-## Inclusion test
+An experiment is an instance of the task when it has the base form, varies at least
+one of the variables and records at least one of the measures below.
 
-An experiment is an instance of this task when its procedure matches, it manipulates at
-least one of the listed variables, and it records at least one of the listed measures.
+- Varies:
+  - Test phase difficulty (same view, novel view, contrast-degraded)
+  - Number of target/distractor faces
+  - Stimulus type (cars vs. faces)
+  - Face orientation (inverted vs. upright)
+- Measures:
+  - Total correct identifications across phases
+  - Accuracy per phase
+  - Comparison to prosopagnosia norms
+
+## Cognitive processes
+
+Every variation of the task is designed to engage:
+
+- [Face identity recognition](../processes/face_and_object_perception.md#hed-face-identity-recognition)
+- [Face perception](../processes/face_and_object_perception.md#hed-face-perception)
+- [Recognition](../processes/long_term_memory.md#hed-recognition)
+- [Encoding](../processes/long_term_memory.md#hed-encoding)
+- [Visual perception](../processes/face_and_object_perception.md#hed-visual-perception)
+
+Each variation lists the further processes it engages.
+
+## Variations
+
+The forms of the task that studies use, each described in full.
 
 ```{list-table}
-:widths: 15 85
-:header-rows: 0
-
-* - **Procedure**
-  - Participants learn a set of target faces during study, then identify them among distractor faces in increasingly difficult test phases (same image, novel viewpoint, plus noise).
-* - **Manipulations**
-  - - Test phase difficulty (same view, novel view, contrast-degraded)
-    - Number of target/distractor faces
-    - Stimulus type (cars vs. faces)
-    - Face orientation (inverted vs. upright)
-* - **Measurements**
-  - - Total correct identifications across phases
-    - Accuracy per phase
-    - Comparison to prosopagnosia norms
-```
-
-## Versions
-
-Named ways of running the base form with the same job: another sense, material or
-device, or a named instrument. Each states only what differs from the base form and
-inherits the rest; a named instrument may differ in name only. A paper's task is
-compared with the base form or a variant, never with a version.
-
-```{list-table}
-:widths: 22 33 15 30
+:widths: 20 40 40
 :header-rows: 1
 
-* - Name
-  - What differs
-  - Processes added
-  - Note
-* - CFMT-Australian (CFMT+)
-
-    `hedvar_cambridge_face_memory__cfmt_australian_cfmt`
-  - named form
-  - -
-  - A named instrument with a different face set and a fourth, harder stage added.
-* - CFMT-Cars
-
-    `hedvar_cambridge_face_memory__cfmt_cars`
-  - stimulus type: <a href="vocabulary.html#facet-stimulus-type-pictures">pictures</a>; social aspect: none
-  - [Visual object recognition](../processes/face_and_object_perception.md#hed-visual-object-recognition)
+* - Variation
+  - Description
+  - Variation differences
+* - <span id="variation-cambridge-face-memory-task-original-form"></span>Cambridge Face Memory Task, original form
+  - Provisional record of the form the task record described before 2026-12-12; its name and description are still to be written.
+  - - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-faces">faces</a>
+    - Social aspect: <a href="vocabulary.html#facet-social-aspect-social-stimuli">social stimuli</a>
+* - <span id="variation-cfmt-cars"></span>CFMT-Cars
   - Images of cars replace faces in the same learn-then-choose procedure, as a non-face control; the procedure is otherwise unchanged.
-* - Short-Form CFMT
-
-    `hedvar_cambridge_face_memory__short_form_cfmt`
-  - named form
-  - -
-  - A named short form with fewer trials and the same learn-then-choose procedure.
+  - - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-pictures">pictures</a>
+    - Also engages: [Visual object recognition](../processes/face_and_object_perception.md#hed-visual-object-recognition)
 ```
 
 ## Cognitive processes

@@ -1,134 +1,115 @@
 (hedtsk_multi_armed_bandit)=
 # Multi-Armed Bandit Task
 
-**HED task ID:** `hedtsk_multi_armed_bandit`
-
 **Family:** [Conditioning, reinforcement and implicit learning tasks](families/conditioning_and_reinforcement.md)
 
 **Also known as:** MAB, Bandit Task, K-Armed Bandit, Multi-Armed Bandit
 
-Repeated choice among options with unknown or changing reward distributions; choice sequences dissociate exploration from exploitation.
-
-## Description
-
 Participants choose among multiple options (the "arms" of a slot machine), each yielding rewards with unknown and often changing probabilities. The central challenge is the explore-exploit dilemma: whether to exploit the currently best-known option or explore alternatives that might yield higher returns. Reward probabilities may be stationary or volatile (drifting over time), with the volatile version (restless bandit) requiring continuous updating of value estimates. This paradigm is the dominant tool in computational psychiatry for studying reinforcement learning, and its computational tractability - fitting with Bayesian, Kalman-filter, or upper-confidence-bound models - has made it central to understanding decision-making deficits in addiction, schizophrenia, depression, and anxiety.
 
-## Game model
+## Base form
 
-The base form of the task, the one the inclusion test defines, as a game, in the terms
-of the [game vocabulary](vocabulary.md). [The task model](../task_model.md) explains the
-parts. A variant states only what it changes.
+What every variation of the task has. The terms of the game are defined in the
+[game vocabulary](vocabulary.md).
 
-- **Game type:** <a href="vocabulary.html#game-choose-for-payoff">Choose for a payoff</a> (`choose_for_payoff`)
-- **Game rules:** the answers that differ from the defaults of the game type
-  - *What is traded against what?* <a href="vocabulary.html#rule-choose-for-payoff-tradeoff-explore-vs-exploit">explore vs exploit</a>
-- **Game motivators:**
-  - *Is there an incentive or motivating factor beyond being asked?* <a href="vocabulary.html#motivator-incentive-outcome">outcome</a>
-  - *Can the player gain, lose, or both?* <a href="vocabulary.html#motivator-sign-gain">gain</a>
-  - *What earns the outcome, as the task is presented to the player?* <a href="vocabulary.html#motivator-earned-by-choice">choice</a>
-  - *What is the outcome?* <a href="vocabulary.html#motivator-what-points">points</a>, <a href="vocabulary.html#motivator-what-money">money</a>
-  - *Is the outcome real?* <a href="vocabulary.html#motivator-real-paid">paid</a>
-- **Game phases:** none beyond the game's own structure
-- **Game facets:**
-  - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
-  - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-value-amounts">value amounts</a>, <a href="vocabulary.html#facet-stimulus-type-game-objects">game objects</a>
-  - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
-  - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
-  - Feedback: <a href="vocabulary.html#facet-feedback-trial-feedback">trial feedback</a>
-  - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
-- **Settings:** <a href="vocabulary.html#setting-number-of-alternatives">number of alternatives</a>, <a href="vocabulary.html#setting-number-of-trials">number of trials</a>
-- **Material:** Several options, the arms of a slot machine, each paying out rewards with unknown probabilities that are stationary or drifting.
+- Does: Participants choose repeatedly among multiple options (arms) that deliver stochastic rewards drawn from different distributions. They must balance exploring unknown options with exploiting known good ones.
+- Game type: <a href="vocabulary.html#game-choose-for-payoff">Choose for a payoff</a>
+- Contingency cue: Depends on the variation
+- Contingency stability: Depends on the variation
+- Option set: <a href="vocabulary.html#rule-choose-for-payoff-option-set-k-hidden-outcome">k hidden outcome</a>
+- Outcome knowledge: <a href="vocabulary.html#rule-choose-for-payoff-outcome-knowledge-experienced">experienced</a>
+- Tradeoff: <a href="vocabulary.html#rule-choose-for-payoff-tradeoff-explore-vs-exploit">explore vs exploit</a>
+- Incentive: <a href="vocabulary.html#motivator-incentive-outcome">outcome</a>
+- Sign: Depends on the variation
+- Earned by: <a href="vocabulary.html#motivator-earned-by-choice">choice</a>
+- What: Depends on the variation
+- Real: <a href="vocabulary.html#motivator-real-paid">paid</a>
+- Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
+- Stimulus type: <a href="vocabulary.html#facet-stimulus-type-value-amounts">value amounts</a>, <a href="vocabulary.html#facet-stimulus-type-game-objects">game objects</a>
+- Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
+- Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
+- Feedback: <a href="vocabulary.html#facet-feedback-trial-feedback">trial feedback</a>
+- Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
+- Settings: <a href="vocabulary.html#setting-number-of-alternatives">number of alternatives</a>, <a href="vocabulary.html#setting-number-of-trials">number of trials</a>
+- Material: Several options, the arms of a slot machine, each paying out rewards with unknown probabilities that are stationary or drifting.
 
-## Inclusion test
+An experiment is an instance of the task when it has the base form, varies at least
+one of the variables and records at least one of the measures below.
 
-An experiment is an instance of this task when its procedure matches, it manipulates at
-least one of the listed variables, and it records at least one of the listed measures.
+- Varies:
+  - Number of arms
+  - Reward distributions (stationary vs. drifting)
+  - Horizon length
+  - Information asymmetry
+  - Cue before each trial (contextual vs. none)
+  - Effort cost of sampling an option
+- Measures:
+  - Total reward earned
+  - Exploration-exploitation ratio
+  - Fit to reinforcement learning models (learning rate, inverse temperature)
+  - Regret
+
+## Cognitive processes
+
+Every variation of the task is designed to engage:
+
+- [Reinforcement learning](../processes/associative_learning_and_reinforcement.md#hed-reinforcement-learning)
+- [Value learning](../processes/associative_learning_and_reinforcement.md#hed-value-learning)
+- [Reward prediction error](../processes/associative_learning_and_reinforcement.md#hed-reward-prediction-error)
+- [Value-based decision making](../processes/value_based_decision_making_under_risk_and_uncertainty.md#hed-value-based-decision-making)
+- [Strategy use](../processes/cognitive_flexibility_and_higher_order_executive_function.md#hed-strategy-use)
+
+Each variation lists the further processes it engages.
+
+## Variations
+
+The forms of the task that studies use, each described in full.
 
 ```{list-table}
-:widths: 15 85
-:header-rows: 0
-
-* - **Procedure**
-  - 1. Participants choose repeatedly among multiple options (arms) that deliver stochastic rewards drawn from different distributions.
-    2. They must balance exploring unknown options with exploiting known good ones.
-* - **Manipulations**
-  - - Number of arms
-    - Reward distributions (stationary vs. drifting)
-    - Horizon length
-    - Information asymmetry
-    - Cue before each trial (contextual vs. none)
-    - Effort cost of sampling an option
-* - **Measurements**
-  - - Total reward earned
-    - Exploration-exploitation ratio
-    - Fit to reinforcement learning models (learning rate, inverse temperature)
-    - Regret
-```
-
-## Variants
-
-Attested forms of the task that change the participant's job: a rule, the phases, a
-second game combined in, or a change the vocabulary cannot yet code (said in the note).
-Each states only what differs from the base form above and inherits the rest. The
-identifier is `hedvar_<task>__<variant>`.
-
-```{list-table}
-:widths: 22 33 15 30
+:widths: 20 40 40
 :header-rows: 1
 
-* - Name
-  - What differs
-  - Processes added
-  - Note
-* - Restless (Volatile) Bandit
-
-    `hedvar_multi_armed_bandit__restless_volatile_bandit`
-  - contingency stability: <a href="vocabulary.html#rule-choose-for-payoff-contingency-stability-drifting">drifting</a>
-  - -
-  - Each option's reward probability or amount drifts slowly and randomly over the session, so the best option changes.
-* - Contextual Bandit
-
-    `hedvar_multi_armed_bandit__contextual_bandit`
+* - Variation
+  - Description
+  - Variation differences
+* - <span id="variation-bandit-with-effort-cost"></span>Bandit with Effort Cost
+  - Choosing or sampling an option costs key presses or a hard task, so exploration carries an effort cost on top of the usual tradeoff.
+  - - Contingency stability: <a href="vocabulary.html#rule-choose-for-payoff-contingency-stability-fixed">fixed</a>
+    - Sign: <a href="vocabulary.html#motivator-sign-both">both</a>
+    - What: <a href="vocabulary.html#motivator-what-points">points</a>, <a href="vocabulary.html#motivator-what-money">money</a>, <a href="vocabulary.html#motivator-what-effort-cost">effort cost</a>
+    - Also engages: [Effort allocation](../processes/reward_anticipation_and_motivation.md#hed-effort-allocation)
+* - <span id="variation-contextual-bandit"></span>Contextual Bandit
 
     Cognitive Atlas: [contextual bandit](https://www.cognitiveatlas.org/task/id/tsk_3ICXMd8R3ekcb)
-  - contingency cue: <a href="vocabulary.html#rule-choose-for-payoff-contingency-cue-per-trial-cue">per trial cue</a>
-  - [Associative learning](../processes/associative_learning_and_reinforcement.md#hed-associative-learning)
   - A cue shown on each trial predicts which option is better, so the participant learns which choice goes with which cue.
-* - Four-Armed Bandit with Reversal
-
-    `hedvar_multi_armed_bandit__four_armed_bandit_with_reversal`
-  - contingency stability: <a href="vocabulary.html#rule-choose-for-payoff-contingency-stability-reversal">reversal</a>
-  - [Reversal learning](../processes/associative_learning_and_reinforcement.md#hed-reversal-learning)
+  - - Contingency cue: <a href="vocabulary.html#rule-choose-for-payoff-contingency-cue-per-trial-cue">per trial cue</a>
+    - Contingency stability: <a href="vocabulary.html#rule-choose-for-payoff-contingency-stability-fixed">fixed</a>
+    - Sign: <a href="vocabulary.html#motivator-sign-gain">gain</a>
+    - What: <a href="vocabulary.html#motivator-what-points">points</a>, <a href="vocabulary.html#motivator-what-money">money</a>
+    - Also engages: [Associative learning](../processes/associative_learning_and_reinforcement.md#hed-associative-learning)
+* - <span id="variation-four-armed-bandit-with-reversal"></span>Four-Armed Bandit with Reversal
   - Four options whose reward probabilities swap at unannounced points.
-* - Bandit with Effort Cost
-
-    `hedvar_multi_armed_bandit__bandit_with_effort_cost`
-  - sign: <a href="vocabulary.html#motivator-sign-both">both</a>; what: <a href="vocabulary.html#motivator-what-points">points</a>, <a href="vocabulary.html#motivator-what-money">money</a>, <a href="vocabulary.html#motivator-what-effort-cost">effort cost</a>
-  - [Effort allocation](../processes/reward_anticipation_and_motivation.md#hed-effort-allocation)
-  - Choosing or sampling an option costs key presses or a hard task, so exploration carries an effort cost on top of the usual tradeoff.
-```
-
-## Versions
-
-Named ways of running the base form with the same job: another sense, material or
-device, or a named instrument. Each states only what differs from the base form and
-inherits the rest; a named instrument may differ in name only. A paper's task is
-compared with the base form or a variant, never with a version.
-
-```{list-table}
-:widths: 22 33 15 30
-:header-rows: 1
-
-* - Name
-  - What differs
-  - Processes added
-  - Note
-* - Social Bandit
-
-    `hedvar_multi_armed_bandit__social_bandit`
-  - social aspect: <a href="vocabulary.html#facet-social-aspect-social-interaction">social interaction</a>
-  - [Social decision making](../processes/social_cognition_and_strategic_social_choice.md#hed-social-decision-making)
+  - - Contingency stability: <a href="vocabulary.html#rule-choose-for-payoff-contingency-stability-reversal">reversal</a>
+    - Sign: <a href="vocabulary.html#motivator-sign-gain">gain</a>
+    - What: <a href="vocabulary.html#motivator-what-points">points</a>, <a href="vocabulary.html#motivator-what-money">money</a>
+    - Also engages: [Reversal learning](../processes/associative_learning_and_reinforcement.md#hed-reversal-learning)
+* - <span id="variation-multi-armed-bandit-task-original-form"></span>Multi-Armed Bandit Task, original form
+  - Provisional record of the form the task record described before 2026-12-12; its name and description are still to be written.
+  - - Contingency stability: <a href="vocabulary.html#rule-choose-for-payoff-contingency-stability-fixed">fixed</a>
+    - Sign: <a href="vocabulary.html#motivator-sign-gain">gain</a>
+    - What: <a href="vocabulary.html#motivator-what-points">points</a>, <a href="vocabulary.html#motivator-what-money">money</a>
+* - <span id="variation-restless-volatile-bandit"></span>Restless (Volatile) Bandit
+  - Each option's reward probability or amount drifts slowly and randomly over the session, so the best option changes.
+  - - Contingency stability: <a href="vocabulary.html#rule-choose-for-payoff-contingency-stability-drifting">drifting</a>
+    - Sign: <a href="vocabulary.html#motivator-sign-gain">gain</a>
+    - What: <a href="vocabulary.html#motivator-what-points">points</a>, <a href="vocabulary.html#motivator-what-money">money</a>
+* - <span id="variation-social-bandit"></span>Social Bandit
   - The choices or outcomes of another player are shown before or alongside the participant's own.
+  - - Contingency stability: <a href="vocabulary.html#rule-choose-for-payoff-contingency-stability-fixed">fixed</a>
+    - Sign: <a href="vocabulary.html#motivator-sign-gain">gain</a>
+    - What: <a href="vocabulary.html#motivator-what-points">points</a>, <a href="vocabulary.html#motivator-what-money">money</a>
+    - Social aspect: <a href="vocabulary.html#facet-social-aspect-social-interaction">social interaction</a>
+    - Also engages: [Social decision making](../processes/social_cognition_and_strategic_social_choice.md#hed-social-decision-making)
 ```
 
 ## Studies compared with this task
@@ -164,4 +145,16 @@ This task is designed to engage the following processes:
 ## External links
 
 - Cognitive Atlas: [Volatile Bandit](https://www.cognitiveatlas.org/task/id/trm_5696b180169bd) (close match)
+
+### Datasets
+
+Datasets on [NEMAR](https://nemar.org) that run the task, from the task models of their papers:
+
+- Average Task Value: [10.82901/nemar.on004147](https://doi.org/10.82901/nemar.on004147) (variation [Contextual Bandit](#variation-contextual-bandit))
+- EEG: RL Task (3-Armed Bandit) with alcohol cues in hazardous drinkers and ctls: [10.82901/nemar.on004595](https://doi.org/10.82901/nemar.on004595)
+- EEG: RL Task (3-Armed Bandit) with alcohol cues in hazardous drinkers and ctls: [10.82901/nemar.on005907](https://doi.org/10.82901/nemar.on005907)
+
+Datasets that may run the task, not yet checked:
+
+- EEG: Three armed bandit gambling task: [10.82901/nemar.on003458](https://doi.org/10.82901/nemar.on003458)
 

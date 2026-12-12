@@ -1,144 +1,137 @@
 (hedtsk_oddball)=
 # Oddball Task
 
-**HED task ID:** `hedtsk_oddball`
-
 **Family:** [Oddball, vigilance and continuous performance tasks](families/oddball_and_vigilance.md)
 
 **Also known as:** P300 Task, Auditory Oddball, Visual Oddball
 
-Sequence of standards with rare deviants or targets; deviants elicit a large positive ERP around 300 ms (P3a/P3b), indexing attention and context updating.
-
-## Description
-
 Participants are presented with a stimulus stream containing frequent standard stimuli (80% of trials) and infrequent target (oddball) stimuli (20%) that differ in some dimension (pitch, color, shape). Participants respond (button press) to targets. Target detection elicits the P3b ERP component (300-600 ms, parietal maximum), reflecting stimulus evaluation and working memory updating. Novel or unexpected stimuli also elicit the P3a component (frontocentral), reflecting automatic attention capture. The paradigm is widely used as a biomarker of cognitive function and has clinical applications in ADHD, schizophrenia, and traumatic brain injury.
 
-## Game model
+## Base form
 
-The base form of the task, the one the inclusion test defines, as a game, in the terms
-of the [game vocabulary](vocabulary.md). [The task model](../task_model.md) explains the
-parts. A variant states only what it changes.
+What every variation of the task has. The terms of the game are defined in the
+[game vocabulary](vocabulary.md).
 
-- **Game type:** <a href="vocabulary.html#game-respond-to-rule">Respond under a rule</a> (`respond_to_rule`)
-- **Game rules:** the answers that differ from the defaults of the game type
-  - *What does the rule ask about each stimulus?* <a href="vocabulary.html#rule-respond-to-rule-rule-asks-detect">detect</a>
-  - *Must the player ever hold back?* <a href="vocabulary.html#rule-respond-to-rule-response-demand-withhold-on-some">withhold on some</a>
-  - *How often does the target stimulus, the stimulus that calls for the main response, occur?* <a href="vocabulary.html#rule-respond-to-rule-target-stimulus-rate-rare">rare</a>
-- **Game motivators:**
-  - *Is there an incentive or motivating factor beyond being asked?* <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
-- **Game phases:** none beyond the game's own structure
-- **Game facets:**
-  - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
-  - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
-- **Settings:** <a href="vocabulary.html#setting-target-probability">target probability</a>
-- **Material:** A stream of frequent standard items and rare target items that differ in pitch, shape or another feature - usually tones through headphones, or shapes or letters on a screen - sometimes with novel non-target events.
+- Does: A sequence of frequent standard stimuli is occasionally interrupted by rare target (and sometimes novel) stimuli. Participants count or respond to targets.
+- Game type: <a href="vocabulary.html#game-respond-to-rule">Respond under a rule</a>
+- Reference: Depends on the variation
+- Response demand: Depends on the variation
+- Rule asks: Depends on the variation
+- Rule source: <a href="vocabulary.html#rule-respond-to-rule-rule-source-instructed">instructed</a>
+- Rule stability: <a href="vocabulary.html#rule-respond-to-rule-rule-stability-fixed">fixed</a>
+- Stream: <a href="vocabulary.html#rule-respond-to-rule-stream-discrete-trials">discrete trials</a>
+- Target stimulus rate: <a href="vocabulary.html#rule-respond-to-rule-target-stimulus-rate-rare">rare</a>
+- Incentive: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
+- Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
+- Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
+- Settings: <a href="vocabulary.html#setting-target-probability">target probability</a>
+- Material: A stream of frequent standard items and rare target items that differ in pitch, shape or another feature - usually tones through headphones, or shapes or letters on a screen - sometimes with novel non-target events.
 
-## Inclusion test
+An experiment is an instance of the task when it has the base form, varies at least
+one of the variables and records at least one of the measures below.
 
-An experiment is an instance of this task when its procedure matches, it manipulates at
-least one of the listed variables, and it records at least one of the listed measures.
+- Varies:
+  - Target probability (typically 10-20%)
+  - Stimulus modality (auditory, visual)
+  - Inclusion of novel non-target deviants
+  - ISI
+  - Response requirement (none vs. count or respond)
+  - Standard tone (roving vs. fixed)
+- Measures:
+  - P3b amplitude and latency to targets
+  - P3a to novels
+  - Target detection accuracy and RT
+  - N2 component
+
+## Cognitive processes
+
+Every variation of the task is designed to engage:
+
+- [Selective attention](../processes/selective_and_sustained_attention.md#hed-selective-attention)
+- [Temporal attention](../processes/selective_and_sustained_attention.md#hed-temporal-attention)
+- [Attentional capture](../processes/selective_and_sustained_attention.md#hed-attentional-capture)
+- [Sustained attention](../processes/selective_and_sustained_attention.md#hed-sustained-attention)
+- [Working memory updating](../processes/short_term_and_working_memory.md#hed-working-memory-updating)
+
+Each variation lists the further processes it engages.
+
+## Variations
+
+The forms of the task that studies use, each described in full.
 
 ```{list-table}
-:widths: 15 85
-:header-rows: 0
-
-* - **Procedure**
-  - 1. A sequence of frequent standard stimuli is occasionally interrupted by rare target (and sometimes novel) stimuli.
-    2. Participants count or respond to targets.
-* - **Manipulations**
-  - - Target probability (typically 10-20%)
-    - Stimulus modality (auditory, visual)
-    - Inclusion of novel non-target deviants
-    - ISI
-    - Response requirement (none vs. count or respond)
-    - Standard tone (roving vs. fixed)
-* - **Measurements**
-  - - P3b amplitude and latency to targets
-    - P3a to novels
-    - Target detection accuracy and RT
-    - N2 component
-```
-
-## Variants
-
-Attested forms of the task that change the participant's job: a rule, the phases, a
-second game combined in, or a change the vocabulary cannot yet code (said in the note).
-Each states only what differs from the base form above and inherits the rest. The
-identifier is `hedvar_<task>__<variant>`.
-
-```{list-table}
-:widths: 22 33 15 30
+:widths: 20 40 40
 :header-rows: 1
 
-* - Name
-  - What differs
-  - Processes added
-  - Note
-* - Active Counting vs. Button-Press Response
-
-    `hedvar_oddball__active_counting_vs_button_press_response`
-  - task I/O device: <a href="vocabulary.html#facet-task-io-device-headphones">headphones</a>; stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>; stimulus type: <a href="vocabulary.html#facet-stimulus-type-tones">tones</a>; rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-count">count</a>; response demand: <a href="vocabulary.html#rule-respond-to-rule-response-demand-covert-response">covert response</a>
-  - -
+* - Variation
+  - Description
+  - Variation differences
+* - <span id="variation-active-counting-vs-button-press-response"></span>Active Counting vs. Button-Press Response
   - The participant keeps a silent count of the rare events and reports the total at the end instead of pressing to each one; the standard procedure already allows either.
-* - Roving Paradigm
-
-    `hedvar_oddball__roving_paradigm`
-  - stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>; stimulus type: <a href="vocabulary.html#facet-stimulus-type-tones">tones</a>; task I/O device: <a href="vocabulary.html#facet-task-io-device-headphones">headphones</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>; rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-compare">compare</a>; reference: <a href="vocabulary.html#rule-respond-to-rule-reference-held-in-mind">held in mind</a>
-  - -
-  - A tone repeats and is then replaced by a new tone that becomes the new standard, so any response is to a change from the preceding tone rather than to a fixed rare stimulus; the description does not say whether a response is required.
-```
-
-## Versions
-
-Named ways of running the base form with the same job: another sense, material or
-device, or a named instrument. Each states only what differs from the base form and
-inherits the rest; a named instrument may differ in name only. A paper's task is
-compared with the base form or a variant, never with a version.
-
-```{list-table}
-:widths: 22 33 15 30
-:header-rows: 1
-
-* - Name
-  - What differs
-  - Processes added
-  - Note
-* - Three-Stimulus Novelty Oddball
-
-    `hedvar_oddball__three_stimulus_novelty_oddball`
-  - stimulus type: <a href="vocabulary.html#facet-stimulus-type-tones">tones</a>, <a href="vocabulary.html#facet-stimulus-type-nonvocal-sounds">nonvocal sounds</a>; stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>; task I/O device: <a href="vocabulary.html#facet-task-io-device-headphones">headphones</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>
-  - -
-  - Rare, varied novel sounds are added as a third event type that the participant ignores while still responding to the rare target.
-* - Visual Oddball
-
-    `hedvar_oddball__visual_oddball`
-  - stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>; stimulus type: <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>, <a href="vocabulary.html#facet-stimulus-type-letters">letters</a>; task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>
-  - [Visual perception](../processes/face_and_object_perception.md#hed-visual-perception)
-  - The common and rare events are shapes or letters on a screen instead of tones.
-* - Passive Oddball
-
-    `hedvar_oddball__passive_oddball`
-  - task I/O device: <a href="vocabulary.html#facet-task-io-device-headphones">headphones</a>; stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>; stimulus type: <a href="vocabulary.html#facet-stimulus-type-tones">tones</a>
-  - -
-  - No response or count is required and the participant may do something else while the sounds play, so there is no job at all.
-* - Duration Deviance Oddball
-
-    `hedvar_oddball__duration_deviance_oddball`
-  - stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>; stimulus type: <a href="vocabulary.html#facet-stimulus-type-tones">tones</a>; task I/O device: <a href="vocabulary.html#facet-task-io-device-headphones">headphones</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>
-  - -
-  - The rare tone differs from the common one in duration rather than pitch.
-* - Cross-Modal Oddball
-
-    `hedvar_oddball__cross_modal_oddball`
-  - stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>, <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>; task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-headphones">headphones</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>; stimulus type: <a href="vocabulary.html#facet-stimulus-type-tones">tones</a>
-  - [Visual perception](../processes/face_and_object_perception.md#hed-visual-perception)
+  - - Response demand: <a href="vocabulary.html#rule-respond-to-rule-response-demand-covert-response">covert response</a>
+    - Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-count">count</a>
+    - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>
+    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-tones">tones</a>
+    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-headphones">headphones</a>
+* - <span id="variation-cross-modal-oddball"></span>Cross-Modal Oddball
   - Common and rare events come in different senses, or the stream mixes senses and the participant responds to rare events in either.
-* - Emotional Oddball
-
-    `hedvar_oddball__emotional_oddball`
-  - stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>; stimulus type: <a href="vocabulary.html#facet-stimulus-type-pictures">pictures</a>, <a href="vocabulary.html#facet-stimulus-type-faces">faces</a>; emotional aspect: <a href="vocabulary.html#facet-emotional-aspect-emotional-stimuli">emotional stimuli</a>; social aspect: <a href="vocabulary.html#facet-social-aspect-social-stimuli">social stimuli</a>; task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>
-  - [Visual perception](../processes/face_and_object_perception.md#hed-visual-perception)
+  - - Response demand: <a href="vocabulary.html#rule-respond-to-rule-response-demand-withhold-on-some">withhold on some</a>
+    - Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-detect">detect</a>
+    - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>, <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
+    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-tones">tones</a>
+    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-headphones">headphones</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>
+    - Also engages: [Visual perception](../processes/face_and_object_perception.md#hed-visual-perception)
+* - <span id="variation-duration-deviance-oddball"></span>Duration Deviance Oddball
+  - The rare tone differs from the common one in duration rather than pitch.
+  - - Response demand: <a href="vocabulary.html#rule-respond-to-rule-response-demand-withhold-on-some">withhold on some</a>
+    - Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-detect">detect</a>
+    - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>
+    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-tones">tones</a>
+    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-headphones">headphones</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>
+* - <span id="variation-emotional-oddball"></span>Emotional Oddball
   - The rare events are emotional pictures or faces in a stream of neutral ones, shown on a screen.
+  - - Response demand: <a href="vocabulary.html#rule-respond-to-rule-response-demand-withhold-on-some">withhold on some</a>
+    - Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-detect">detect</a>
+    - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
+    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-pictures">pictures</a>, <a href="vocabulary.html#facet-stimulus-type-faces">faces</a>
+    - Emotional aspect: <a href="vocabulary.html#facet-emotional-aspect-emotional-stimuli">emotional stimuli</a>
+    - Social aspect: <a href="vocabulary.html#facet-social-aspect-social-stimuli">social stimuli</a>
+    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>
+    - Also engages: [Visual perception](../processes/face_and_object_perception.md#hed-visual-perception)
+* - <span id="variation-oddball-task-original-form"></span>Oddball Task, original form
+  - Provisional record of the form the task record described before 2026-12-12; its name and description are still to be written.
+  - - Response demand: <a href="vocabulary.html#rule-respond-to-rule-response-demand-withhold-on-some">withhold on some</a>
+    - Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-detect">detect</a>
+* - <span id="variation-passive-oddball"></span>Passive Oddball
+  - No response or count is required and the participant may do something else while the sounds play, so there is no job at all.
+  - - Response demand: <a href="vocabulary.html#rule-respond-to-rule-response-demand-withhold-on-some">withhold on some</a>
+    - Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-detect">detect</a>
+    - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>
+    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-tones">tones</a>
+    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-headphones">headphones</a>
+* - <span id="variation-roving-paradigm"></span>Roving Paradigm
+  - A tone repeats and is then replaced by a new tone that becomes the new standard, so any response is to a change from the preceding tone rather than to a fixed rare stimulus; the description does not say whether a response is required.
+  - - Reference: <a href="vocabulary.html#rule-respond-to-rule-reference-held-in-mind">held in mind</a>
+    - Response demand: <a href="vocabulary.html#rule-respond-to-rule-response-demand-withhold-on-some">withhold on some</a>
+    - Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-compare">compare</a>
+    - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>
+    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-tones">tones</a>
+    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-headphones">headphones</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>
+* - <span id="variation-three-stimulus-novelty-oddball"></span>Three-Stimulus Novelty Oddball
+  - Rare, varied novel sounds are added as a third event type that the participant ignores while still responding to the rare target.
+  - - Response demand: <a href="vocabulary.html#rule-respond-to-rule-response-demand-withhold-on-some">withhold on some</a>
+    - Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-detect">detect</a>
+    - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>
+    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-tones">tones</a>, <a href="vocabulary.html#facet-stimulus-type-nonvocal-sounds">nonvocal sounds</a>
+    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-headphones">headphones</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>
+* - <span id="variation-visual-oddball"></span>Visual Oddball
+  - The common and rare events are shapes or letters on a screen instead of tones.
+  - - Response demand: <a href="vocabulary.html#rule-respond-to-rule-response-demand-withhold-on-some">withhold on some</a>
+    - Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-detect">detect</a>
+    - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
+    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>, <a href="vocabulary.html#facet-stimulus-type-letters">letters</a>
+    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>
+    - Also engages: [Visual perception](../processes/face_and_object_perception.md#hed-visual-perception)
 ```
 
 ## Studies compared with this task
@@ -190,4 +183,72 @@ This task is designed to engage the following processes:
 - Cognitive Atlas: [oddball task](https://www.cognitiveatlas.org/task/id/tsk_4a57abb949bf6)
 
 - CogPO: [Oddball Discrimination Paradigm](http://www.wiki.cogpo.org/index.php?title=Oddball_Discrimination_Paradigm)
+
+### Datasets
+
+Datasets on [NEMAR](https://nemar.org) that run the task, from the task models of their papers:
+
+- ERP CORE: [10.82901/nemar.nm000132](https://doi.org/10.82901/nemar.nm000132)
+- Guttmann-Flury et al. 2025 (P300) - Dataset combining EEG, eye-tracking, and high-speed video for ocular activity analysis across BCI paradigms: [10.82901/nemar.nm000136](https://doi.org/10.82901/nemar.nm000136)
+- M3CV: Multi-subject, Multi-session, Multi-task EEG Database: [10.82901/nemar.nm000166](https://doi.org/10.82901/nemar.nm000166)
+- Cross-modal Oddball Task.: [10.82901/nemar.on004574](https://doi.org/10.82901/nemar.on004574)
+- Pilot data for Loneliness in the Brain: Distinguishing Between Hypersensitivity and Hyperalertness: [10.82901/nemar.on004802](https://doi.org/10.82901/nemar.on004802)
+- Pilot data for Loneliness in the Brain: Distinguishing Between Hypersensitivity and Hyperalertness: [10.82901/nemar.on004802](https://doi.org/10.82901/nemar.on004802)
+- The NIMH Healthy Research Volunteer Dataset: [10.82901/nemar.on005752](https://doi.org/10.82901/nemar.on005752)
+- Cognitive Electrophysiology in Socioeconomic Context in Adulthood: [10.82901/nemar.on005863](https://doi.org/10.82901/nemar.on005863)
+- Cognitive Electrophysiology in Socioeconomic Context in Adulthood: An EEG dataset: [10.82901/nemar.on006018](https://doi.org/10.82901/nemar.on006018)
+- PURSUE P300 Visual Oddball: [10.82901/nemar.on007056](https://doi.org/10.82901/nemar.on007056)
+- EEG-Asymmetries Dataset: [10.82901/nemar.on007172](https://doi.org/10.82901/nemar.on007172)
+- EEG-Asymmetries Dataset: [10.82901/nemar.on007172](https://doi.org/10.82901/nemar.on007172)
+- EEG-Asymmetries Dataset: [10.82901/nemar.on007172](https://doi.org/10.82901/nemar.on007172)
+- EEG-Asymmetries Dataset: [10.82901/nemar.on007172](https://doi.org/10.82901/nemar.on007172)
+- EEG-Asymmetries Dataset: [10.82901/nemar.on007172](https://doi.org/10.82901/nemar.on007172)
+- Loneliness EEG - Roving Oddball Task: [10.18112/openneuro.ds007827.v1.0.0](https://doi.org/10.18112/openneuro.ds007827.v1.0.0)
+
+Datasets that may run the task, not yet checked:
+
+- MDD Patients and Healthy Controls EEG Data: [10.82901/nemar.nm000114](https://doi.org/10.82901/nemar.nm000114)
+- BCI Competition 2020 Track 5 - ERP during walking (scalp, ear-EEG, and IMU): [10.82901/nemar.nm000184](https://doi.org/10.82901/nemar.nm000184)
+- BigP3BCI Study N - 9x8 dry/wet electrode comparison (8 ALS subjects): [10.82901/nemar.nm000187](https://doi.org/10.82901/nemar.nm000187)
+- BNCI 2014-009 P300 dataset: [10.82901/nemar.nm000188](https://doi.org/10.82901/nemar.nm000188)
+- BNCI 2015-003 P300 dataset: [10.82901/nemar.nm000189](https://doi.org/10.82901/nemar.nm000189)
+- BNCI 2015-012 PASS2D P300 dataset: [10.82901/nemar.nm000190](https://doi.org/10.82901/nemar.nm000190)
+- BigP3BCI Study F - 6x6 multi-paradigm, 3 sessions (10 healthy subjects): [10.82901/nemar.nm000191](https://doi.org/10.82901/nemar.nm000191)
+- BNCI 2015-006 Music BCI dataset: [10.82901/nemar.nm000192](https://doi.org/10.82901/nemar.nm000192)
+- Kojima et al. 2024 (Dataset A) - An auditory brain-computer interface based on selective attention to multiple tone streams: [10.82901/nemar.nm000193](https://doi.org/10.82901/nemar.nm000193)
+- BNCI 2015-010 RSVP P300 dataset: [10.82901/nemar.nm000194](https://doi.org/10.82901/nemar.nm000194)
+- Mixture of LLP and EM for a visual matrix speller (ERP) dataset from: [10.82901/nemar.nm000195](https://doi.org/10.82901/nemar.nm000195)
+- BigP3BCI Study M - 9x8 adaptive/checkerboard (21 ALS subjects): [10.82901/nemar.nm000197](https://doi.org/10.82901/nemar.nm000197)
+- BNCI 2015-008 Center Speller P300 dataset: [10.82901/nemar.nm000198](https://doi.org/10.82901/nemar.nm000198)
+- Learning from label proportions for a visual matrix speller (ERP): [10.82901/nemar.nm000199](https://doi.org/10.82901/nemar.nm000199)
+- BigP3BCI Study I - 9x8 checkerboard/performance-based (13 healthy subjects): [10.82901/nemar.nm000200](https://doi.org/10.82901/nemar.nm000200)
+- ERP paradigm of the Mobile BCI dataset: [10.82901/nemar.nm000201](https://doi.org/10.82901/nemar.nm000201)
+- P300 dataset BI2012 from a "Brain Invaders" experiment: [10.82901/nemar.nm000202](https://doi.org/10.82901/nemar.nm000202)
+- P300 dataset from initial spot study: [10.82901/nemar.nm000203](https://doi.org/10.82901/nemar.nm000203)
+- Bluetooth speaker experiment (14 subjects, 6 classes, 31 EEG ch): [10.82901/nemar.nm000204](https://doi.org/10.82901/nemar.nm000204)
+- RSVP collaborative BCI dataset from Zheng et al 2020: [10.82901/nemar.nm000205](https://doi.org/10.82901/nemar.nm000205)
+- Kojima et al. 2024 (Dataset B) - Four-class ASME BCI: investigation of the feasibility and comparison of two strategies for multiclassing: [10.82901/nemar.nm000207](https://doi.org/10.82901/nemar.nm000207)
+- Door lock control experiment (15 subjects, 4 classes, 31 EEG ch): [10.82901/nemar.nm000208](https://doi.org/10.82901/nemar.nm000208)
+- BCIAUT-P300 dataset for autism from Simoes et al 2020: [10.82901/nemar.nm000210](https://doi.org/10.82901/nemar.nm000210)
+- RSVP ERP dataset for authentication from Zhang et al 2025: [10.82901/nemar.nm000211](https://doi.org/10.82901/nemar.nm000211)
+- BNCI 2015-007 Motion VEP (mVEP) Speller dataset: [10.82901/nemar.nm000212](https://doi.org/10.82901/nemar.nm000212)
+- Television control experiment (30 subjects, 4 classes, 31 EEG ch): [10.82901/nemar.nm000213](https://doi.org/10.82901/nemar.nm000213)
+- P300 dataset BI2014b from a "Brain Invaders" experiment: [10.82901/nemar.nm000215](https://doi.org/10.82901/nemar.nm000215)
+- P300 dataset BI2015a from a "Brain Invaders" experiment: [10.82901/nemar.nm000216](https://doi.org/10.82901/nemar.nm000216)
+- P300 dataset BI2015b from a "Brain Invaders" experiment: [10.82901/nemar.nm000217](https://doi.org/10.82901/nemar.nm000217)
+- Air conditioner control experiment (10 subjects, 4 classes, 25 EEG ch): [10.82901/nemar.nm000222](https://doi.org/10.82901/nemar.nm000222)
+- Electric light control experiment (15 subjects, 4 classes, 31 EEG ch): [10.82901/nemar.nm000223](https://doi.org/10.82901/nemar.nm000223)
+- P300 dataset from Hoffmann et al 2008: [10.82901/nemar.nm000231](https://doi.org/10.82901/nemar.nm000231)
+- BNCI 2015-009 AMUSE (Auditory Multi-class Spatial ERP) dataset: [10.82901/nemar.nm000234](https://doi.org/10.82901/nemar.nm000234)
+- P300 dataset BI2014a from a "Brain Invaders" experiment: [10.82901/nemar.nm000244](https://doi.org/10.82901/nemar.nm000244)
+- Van Veen, Barachant & Andreev 2012 - Building Brain Invaders: EEG data of an experimental validation (BI2012): [10.82901/nemar.nm000260](https://doi.org/10.82901/nemar.nm000260)
+- Vaineau, Barachant & Andreev 2013 - Brain Invaders Adaptive versus Non-Adaptive P300 Brain-Computer Interface dataset (BI2013a): [10.82901/nemar.nm000264](https://doi.org/10.82901/nemar.nm000264)
+- Sosulski et al. 2019 - Online Optimization of Stimulation Speed in an Auditory Brain-Computer Interface under Time Constraints: [10.82901/nemar.nm000266](https://doi.org/10.82901/nemar.nm000266)
+- MEG-BIDS Brainstorm data sample: [10.82901/nemar.on000246](https://doi.org/10.82901/nemar.on000246)
+- Visual Oddball Task (256 channels): [10.82901/nemar.on002578](https://doi.org/10.82901/nemar.on002578)
+- Auditory-Visual Shift Study: [10.82901/nemar.on002893](https://doi.org/10.82901/nemar.on002893)
+- EEG data from an auditory oddball task: [10.82901/nemar.on003061](https://doi.org/10.82901/nemar.on003061)
+- The Nencki-Symfonia EEG/ERP dataset: [10.82901/nemar.on004621](https://doi.org/10.82901/nemar.on004621)
+- Auditory oddball comparison (Optimum-1, Learning-oddball, and the local-global paradigm): [10.82901/nemar.on005429](https://doi.org/10.82901/nemar.on005429)
+- Young Adult Resting State and Auditory Oddball Task EEG Data: [10.82901/nemar.on006480](https://doi.org/10.82901/nemar.on006480)
 

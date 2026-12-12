@@ -1,98 +1,85 @@
 (hedtsk_psychomotor_vigilance)=
 # Psychomotor Vigilance Task
 
-**HED task ID:** `hedtsk_psychomotor_vigilance`
-
 **Family:** [Oddball, vigilance and continuous performance tasks](families/oddball_and_vigilance.md)
 
-**Also known as:** PVT, Psychomotor Vigilance
-
-Simple reaction to visual or auditory stimuli appearing at random intervals over 5-10 minutes; mean RT, lapses, and false starts index sustained attention.
-
-## Description
+**Also known as:** PVT, Psychomotor Vigilance, Brief PVT, PVT-B
 
 The Psychomotor Vigilance Task is a sustained-attention reaction time task widely used in sleep research and fatigue monitoring. Participants monitor a display and respond as quickly as possible to a visual stimulus (typically a millisecond counter) that appears at random inter-stimulus intervals (2-10 seconds) over a 5-10 minute period. The primary measure is the number of lapses (responses >500 ms), reflecting momentary failures of sustained attention. The PVT is considered the gold-standard behavioral measure of vigilance and sleepiness because it is simple, has minimal learning effects, and is highly sensitive to sleep deprivation, circadian misalignment, and time-on-task.
 
-## Game model
+## Base form
 
-The base form of the task, the one the inclusion test defines, as a game, in the terms
-of the [game vocabulary](vocabulary.md). [The task model](../task_model.md) explains the
-parts. A variant states only what it changes.
+What every variation of the task has. The terms of the game are defined in the
+[game vocabulary](vocabulary.md).
 
-- **Game type:** <a href="vocabulary.html#game-respond-to-rule">Respond under a rule</a> (`respond_to_rule`)
-- **Game rules:** the answers that differ from the defaults of the game type
-  - *What does the rule ask about each stimulus?* <a href="vocabulary.html#rule-respond-to-rule-rule-asks-detect">detect</a>
-- **Game motivators:**
-  - *Is there an incentive or motivating factor beyond being asked?* <a href="vocabulary.html#motivator-incentive-instructed-emphasis">instructed emphasis</a>
-- **Game phases:** none beyond the game's own structure
-- **Game facets:**
-  - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
-  - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-numbers">numbers</a>
-  - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
-  - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
-  - Feedback: <a href="vocabulary.html#facet-feedback-trial-feedback">trial feedback</a>
-  - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
-- **Settings:** <a href="vocabulary.html#setting-block-duration">block duration</a>
-- **Material:** A millisecond counter (or a light) that appears at random intervals of 2-10 seconds.
+- Does: A visual stimulus (counter or light) appears at random intervals (2-10 s). Participants press a button as quickly as possible upon detection. The task runs for 10 minutes.
+- Game type: <a href="vocabulary.html#game-respond-to-rule">Respond under a rule</a>
+- Response demand: <a href="vocabulary.html#rule-respond-to-rule-response-demand-always-respond">always respond</a>
+- Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-detect">detect</a>
+- Rule source: <a href="vocabulary.html#rule-respond-to-rule-rule-source-instructed">instructed</a>
+- Rule stability: <a href="vocabulary.html#rule-respond-to-rule-rule-stability-fixed">fixed</a>
+- Stream: <a href="vocabulary.html#rule-respond-to-rule-stream-discrete-trials">discrete trials</a>
+- Target stimulus rate: <a href="vocabulary.html#rule-respond-to-rule-target-stimulus-rate-frequent">frequent</a>
+- Incentive: <a href="vocabulary.html#motivator-incentive-instructed-emphasis">instructed emphasis</a>
+- Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
+- Feedback: <a href="vocabulary.html#facet-feedback-trial-feedback">trial feedback</a>
+- Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
+- Settings: <a href="vocabulary.html#setting-block-duration">block duration</a>
+- Material: A millisecond counter (or a light) that appears at random intervals of 2-10 seconds.
 
-## Inclusion test
+An experiment is an instance of the task when it has the base form, varies at least
+one of the variables and records at least one of the measures below.
 
-An experiment is an instance of this task when its procedure matches, it manipulates at
-least one of the listed variables, and it records at least one of the listed measures.
+- Varies:
+  - Test duration
+  - Inter-stimulus interval range
+  - Time of day
+  - Sleep deprivation condition
+- Measures:
+  - Mean RT
+  - Number of lapses (RT > 500 ms)
+  - Fastest 10% RT
+  - Reciprocal RT transformation
 
-```{list-table}
-:widths: 15 85
-:header-rows: 0
+## Cognitive processes
 
-* - **Procedure**
-  - 1. A visual stimulus (counter or light) appears at random intervals (2-10 s).
-    2. Participants press a button as quickly as possible upon detection.
-    3. The task runs for 10 minutes.
-* - **Manipulations**
-  - - Test duration
-    - Inter-stimulus interval range
-    - Time of day
-    - Sleep deprivation condition
-* - **Measurements**
-  - - Mean RT
-    - Number of lapses (RT > 500 ms)
-    - Fastest 10% RT
-    - Reciprocal RT transformation
-```
+Every variation of the task is designed to engage:
 
-## Versions
+- [Sustained attention](../processes/selective_and_sustained_attention.md#hed-sustained-attention)
+- [Alerting](../processes/selective_and_sustained_attention.md#hed-alerting)
+- [Response execution](../processes/motor_preparation_timing_and_execution.md#hed-response-execution)
+- [Spontaneous thought](../processes/awareness_agency_and_metacognition.md#hed-mind-wandering)
 
-Named ways of running the base form with the same job: another sense, material or
-device, or a named instrument. Each states only what differs from the base form and
-inherits the rest; a named instrument may differ in name only. A paper's task is
-compared with the base form or a variant, never with a version.
+Each variation lists the further processes it engages.
+
+## Variations
+
+The forms of the task that studies use, each described in full.
 
 ```{list-table}
-:widths: 22 33 15 30
+:widths: 20 40 40
 :header-rows: 1
 
-* - Name
-  - What differs
-  - Processes added
-  - Note
-* - Brief PVT (PVT-B)
-
-    `hedvar_psychomotor_vigilance__brief_pvt_pvt_b`
-  - named form
-  - -
-  - A named three-minute instrument with shorter intervals and a lower lapse threshold; settings of the duration and interval-range manipulations.
-* - Palm PVT / Mobile PVT
-
-    `hedvar_psychomotor_vigilance__palm_pvt_mobile_pvt`
-  - task I/O device: <a href="vocabulary.html#facet-task-io-device-touch-surface">touch surface</a>; experimental environment: <a href="vocabulary.html#facet-experimental-environment-real-world">real world</a>
-  - -
-  - The same task on a handheld device with a screen tap as the response, usable outside the laboratory.
-* - Auditory PVT
-
-    `hedvar_psychomotor_vigilance__auditory_pvt`
-  - stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>; stimulus type: <a href="vocabulary.html#facet-stimulus-type-tones">tones</a>; task I/O device: <a href="vocabulary.html#facet-task-io-device-headphones">headphones</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>
-  - [Auditory perception](../processes/auditory_and_pre_attentive_deviance_processing.md#hed-auditory-perception)
+* - Variation
+  - Description
+  - Variation differences
+* - <span id="variation-auditory-pvt"></span>Auditory PVT
   - A tone through headphones replaces the visual signal; the participant presses as soon as it is heard.
+  - - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>
+    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-tones">tones</a>
+    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-headphones">headphones</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>
+    - Also engages: [Auditory perception](../processes/auditory_and_pre_attentive_deviance_processing.md#hed-auditory-perception)
+* - <span id="variation-palm-pvt-mobile-pvt"></span>Palm PVT / Mobile PVT
+  - The same task on a handheld device with a screen tap as the response, usable outside the laboratory.
+  - - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
+    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-numbers">numbers</a>
+    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-touch-surface">touch surface</a>
+    - Experimental environment: <a href="vocabulary.html#facet-experimental-environment-real-world">real world</a>
+* - <span id="variation-psychomotor-vigilance-task-original-form"></span>Psychomotor Vigilance Task, original form
+  - Provisional record of the form the task record described before 2026-12-12; its name and description are still to be written.
+  - - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
+    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-numbers">numbers</a>
+    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
 ```
 
 ## Cognitive processes
@@ -119,4 +106,12 @@ This task is designed to engage the following processes:
 ## External links
 
 - Cognitive Atlas: [PEBL Perceptual Vigilance Task](https://www.cognitiveatlas.org/task/id/trm_50b55d8a6da00) (close match)
+
+### Datasets
+
+Datasets that may run the task, not yet checked:
+
+- MultisensoryFlickerHealthyYoungAdults_AllSubjectsRawData: [10.82901/nemar.on006222](https://doi.org/10.82901/nemar.on006222)
+- 1hrPVTdataset_allSubjects: [10.82901/nemar.on007509](https://doi.org/10.82901/nemar.on007509)
+- EPOC: [10.82901/nemar.on007605](https://doi.org/10.82901/nemar.on007605)
 

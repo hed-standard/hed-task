@@ -1,123 +1,84 @@
 (hedtsk_virtual_radial_arm_maze)=
 # Virtual Radial Arm Maze Task
 
-**HED task ID:** `hedtsk_virtual_radial_arm_maze`
-
 **Family:** [Spatial cognition and navigation tasks](families/spatial_navigation.md)
 
 **Also known as:** Radial Arm Maze, vRAM, Virtual Radial Arm Maze, RAM
 
-Virtual multi-arm maze in which participants retrieve rewards from each arm once; working-memory and reference-memory errors index spatial memory.
-
-## Description
-
 The Virtual Radial Arm Maze is a spatial memory task adapted from the rodent paradigm. Participants navigate a central platform connected to 8 (or more) radial arms, some of which contain rewards. They must visit all rewarded arms while avoiding revisits (working memory errors) and unbaited arms (reference memory errors). The task dissociates reference memory (knowing which arms are baited across trials) from working memory (remembering which arms have been visited within a trial). Virtual versions rendered on computer screens or in VR maintain the spatial navigation demands while enabling human testing with precise measurement. The task engages hippocampal spatial memory systems and has been used extensively in pharmacological and developmental research.
 
-## Game model
+## Base form
 
-The base form of the task, the one the inclusion test defines, as a game, in the terms
-of the [game vocabulary](vocabulary.md). [The task model](../task_model.md) explains the
-parts. A variant states only what it changes.
+What every variation of the task has. The terms of the game are defined in the
+[game vocabulary](vocabulary.md).
 
-- **Game type:** <a href="vocabulary.html#game-navigate">Find the way</a> (`navigate`)
-- **Game rules:** none are defined for this game type
-- **Game motivators:**
-  - *Is there an incentive or motivating factor beyond being asked?* <a href="vocabulary.html#motivator-incentive-outcome">outcome</a>
-  - *Can the player gain, lose, or both?* <a href="vocabulary.html#motivator-sign-gain">gain</a>
-  - *What earns the outcome, as the task is presented to the player?* <a href="vocabulary.html#motivator-earned-by-performance">performance</a>
-  - *What is the outcome?* <a href="vocabulary.html#motivator-what-points">points</a>
-  - *Is the outcome real?* <a href="vocabulary.html#motivator-real-hypothetical">hypothetical</a>
-- **Game phases:** none beyond the game's own structure
-- **Game facets:**
-  - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
-  - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-scenes">scenes</a>
-  - Task I/O device: <a href="vocabulary.html#facet-task-io-device-joystick">joystick</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
-  - Trial structure: <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self paced trials</a>
-  - Experimental environment: <a href="vocabulary.html#facet-experimental-environment-virtual-world">virtual world</a>
-  - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
-- **Settings:** <a href="vocabulary.html#setting-number-of-alternatives">number of alternatives</a>, <a href="vocabulary.html#setting-number-of-targets">number of targets</a>
-- **Material:** A virtual maze of eight or more arms radiating from a central platform, some baited with rewards, with cues inside or outside the maze.
+- Does: In a virtual radial arm maze (typically 8 arms radiating from a center), some arms are baited with reward. Participants visit arms to collect rewards, using spatial cues to remember which arms have been visited.
+- Game type: <a href="vocabulary.html#game-navigate">Find the way</a>
+- Incentive: <a href="vocabulary.html#motivator-incentive-outcome">outcome</a>
+- Sign: <a href="vocabulary.html#motivator-sign-gain">gain</a>
+- Earned by: <a href="vocabulary.html#motivator-earned-by-performance">performance</a>
+- What: <a href="vocabulary.html#motivator-what-points">points</a>
+- Real: <a href="vocabulary.html#motivator-real-hypothetical">hypothetical</a>
+- Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
+- Stimulus type: <a href="vocabulary.html#facet-stimulus-type-scenes">scenes</a>
+- Trial structure: <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self paced trials</a>
+- Experimental environment: <a href="vocabulary.html#facet-experimental-environment-virtual-world">virtual world</a>
+- Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
+- Settings: <a href="vocabulary.html#setting-number-of-alternatives">number of alternatives</a>, <a href="vocabulary.html#setting-number-of-targets">number of targets</a>
+- Material: A virtual maze of eight or more arms radiating from a central platform, some baited with rewards, with cues inside or outside the maze.
 
-## Inclusion test
+An experiment is an instance of the task when it has the base form, varies at least
+one of the variables and records at least one of the measures below.
 
-An experiment is an instance of this task when its procedure matches, it manipulates at
-least one of the listed variables, and it records at least one of the listed measures.
+- Varies:
+  - Number of arms
+  - Number of baited arms
+  - Intra-maze vs. extra-maze cues
+  - Delay between visits
+  - Reward schedule (probabilistic vs. deterministic arm baiting)
+- Measures:
+  - Reference memory errors (entering never-baited arms)
+  - Working memory errors (re-entering already-visited baited arms)
+  - Total errors to criterion
 
-```{list-table}
-:widths: 15 85
-:header-rows: 0
+## Cognitive processes
 
-* - **Procedure**
-  - 1. In a virtual radial arm maze (typically 8 arms radiating from a center), some arms are baited with reward.
-    2. Participants visit arms to collect rewards, using spatial cues to remember which arms have been visited.
-* - **Manipulations**
-  - - Number of arms
-    - Number of baited arms
-    - Intra-maze vs. extra-maze cues
-    - Delay between visits
-    - Reward schedule (probabilistic vs. deterministic arm baiting)
-* - **Measurements**
-  - - Reference memory errors (entering never-baited arms)
-    - Working memory errors (re-entering already-visited baited arms)
-    - Total errors to criterion
-```
+Every variation of the task is designed to engage:
 
-## Variants
+- [Spatial memory](../processes/spatial_cognition_and_navigation.md#hed-spatial-memory)
+- [Spatial working memory](../processes/short_term_and_working_memory.md#hed-spatial-working-memory)
+- [Encoding](../processes/long_term_memory.md#hed-encoding)
+- [Retrieval](../processes/long_term_memory.md#hed-retrieval)
 
-Attested forms of the task that change the participant's job: a rule, the phases, a
-second game combined in, or a change the vocabulary cannot yet code (said in the note).
-Each states only what differs from the base form above and inherits the rest. The
-identifier is `hedvar_<task>__<variant>`.
+Each variation lists the further processes it engages.
+
+## Variations
+
+The forms of the task that studies use, each described in full.
 
 ```{list-table}
-:widths: 22 33 15 30
+:widths: 20 40 40
 :header-rows: 1
 
-* - Name
-  - What differs
-  - Processes added
-  - Note
-* - Partially Baited Maze (4 of 8)
-
-    `hedvar_virtual_radial_arm_maze__partially_baited_maze_4_of_8`
-  - named form
-  - -
-  - Only the same four arms are ever baited, so the participant must also learn across trials which arms are worth entering, on top of remembering which arms were already visited in the trial.
-* - Probabilistic Reward Maze
-
-    `hedvar_virtual_radial_arm_maze__probabilistic_reward_maze`
-  - named form
-  - [Reinforcement learning](../processes/associative_learning_and_reinforcement.md#hed-reinforcement-learning)
-  - Each arm pays off only some of the time, so the participant learns across trials which arms are most often rewarded rather than avoiding arms already emptied.
-```
-
-## Versions
-
-Named ways of running the base form with the same job: another sense, material or
-device, or a named instrument. Each states only what differs from the base form and
-inherits the rest; a named instrument may differ in name only. A paper's task is
-compared with the base form or a variant, never with a version.
-
-```{list-table}
-:widths: 22 33 15 30
-:header-rows: 1
-
-* - Name
-  - What differs
-  - Processes added
-  - Note
-* - Virtual Reality (Immersive VR)
-
-    `hedvar_virtual_radial_arm_maze__virtual_reality_immersive_vr`
-  - task I/O device: <a href="vocabulary.html#facet-task-io-device-immersive-display">immersive display</a>, <a href="vocabulary.html#facet-task-io-device-motion-capture">motion capture</a>
-  - -
-  - The maze is shown in a head-mounted display that tracks head and body movement instead of on a monitor steered by joystick.
-* - Maze with Landmarks
-
-    `hedvar_virtual_radial_arm_maze__maze_with_landmarks`
-  - named form
-  - -
+* - Variation
+  - Description
+  - Variation differences
+* - <span id="variation-maze-with-landmarks"></span>Maze with Landmarks
   - Distinctive objects are placed on the room walls (far) or inside the arms (near), so arms can be told apart by both distal and proximal cues.
+  - - Task I/O device: <a href="vocabulary.html#facet-task-io-device-joystick">joystick</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
+* - <span id="variation-partially-baited-maze-4-of-8"></span>Partially Baited Maze (4 of 8)
+  - Only the same four arms are ever baited, so the participant must also learn across trials which arms are worth entering, on top of remembering which arms were already visited in the trial.
+  - - Task I/O device: <a href="vocabulary.html#facet-task-io-device-joystick">joystick</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
+* - <span id="variation-probabilistic-reward-maze"></span>Probabilistic Reward Maze
+  - Each arm pays off only some of the time, so the participant learns across trials which arms are most often rewarded rather than avoiding arms already emptied.
+  - - Task I/O device: <a href="vocabulary.html#facet-task-io-device-joystick">joystick</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
+    - Also engages: [Reinforcement learning](../processes/associative_learning_and_reinforcement.md#hed-reinforcement-learning)
+* - <span id="variation-virtual-radial-arm-maze-task-original-form"></span>Virtual Radial Arm Maze Task, original form
+  - Provisional record of the form the task record described before 2026-12-12; its name and description are still to be written.
+  - - Task I/O device: <a href="vocabulary.html#facet-task-io-device-joystick">joystick</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
+* - <span id="variation-virtual-reality-immersive-vr"></span>Virtual Reality (Immersive VR)
+  - The maze is shown in a head-mounted display that tracks head and body movement instead of on a monitor steered by joystick.
+  - - Task I/O device: <a href="vocabulary.html#facet-task-io-device-immersive-display">immersive display</a>, <a href="vocabulary.html#facet-task-io-device-motion-capture">motion capture</a>
 ```
 
 ## Cognitive processes

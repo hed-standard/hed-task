@@ -41,7 +41,7 @@ The words red, green and blue appear one at a time in red or green font. The par
 
 ### Relation to the catalog
 
-**Base form of [Stroop Color-Word Task](../tasks/hedtsk_stroop_color_word.md).** A manual color-word Stroop: the font color is reported by button press, one button per color, which is the button-press version. The computed differences are the mouse (its buttons are the response keys; the 2026-12-08 device rule names it mouse) and interleaved trials, which the version leaves unsaid rather than excludes; the third word, blue, never a font color, is a stimulus detail. Run as in the catalog version "Manual (Button-Press) Stroop" (hedvar_stroop_color_word__manual_button_press_stroop).
+**Base form of [Stroop Task](../tasks/hedtsk_stroop.md).** A manual color-word Stroop: the font color is reported by button press, one button per color, which is the button-press version. The computed differences are the mouse (its buttons are the response keys; the 2026-12-08 device rule names it mouse) and interleaved trials, which the version leaves unsaid rather than excludes; the third word, blue, never a font color, is a stimulus detail. Run as in the catalog version "Manual (Button-Press) Stroop" (hedvar_stroop__manual_button_press_stroop).
 
 The model differs from the base form on 2 answers; they are marked in the table below.
 
@@ -141,6 +141,6 @@ Not stated in the paper: the proportions of congruent, incongruent and blue-word
 What `python src/paper_models.py check` reports for this file. Notes do not make a model invalid.
 
 - Modified Stroop task (Gehring et al., 2000 version): 2 answers are still `assumed`
-- Modified Stroop task (Gehring et al., 2000 version): 2 differences from the base form of hedtsk_stroop_color_word
+- Modified Stroop task (Gehring et al., 2000 version): 2 differences from the base form of hedtsk_stroop
 - Modified Stroop task (Gehring et al., 2000 version):   facet task_io_device: ['computer_screen', 'mouse'], catalog ['computer_screen', 'microphone']
 - Modified Stroop task (Gehring et al., 2000 version):   facet trial_structure: ['fixed_time_trials', 'interleaved_trials'], catalog ['fixed_time_trials']

@@ -1,96 +1,95 @@
 (hedtsk_probabilistic_selection)=
 # Probabilistic Selection Task
 
-**HED task ID:** `hedtsk_probabilistic_selection`
-
 **Family:** [Conditioning, reinforcement and implicit learning tasks](families/conditioning_and_reinforcement.md)
 
 **Also known as:** PST, Probabilistic Stimulus Selection Task, PSS, Frank Task, Probabilistic Selection
 
-Learn to choose between stimulus pairs through probabilistic feedback, then select among novel recombinations; choose-A vs. avoid-B accuracy dissociates positive and negative reinforcement learning.
-
-## Description
-
 The Probabilistic Selection Task, developed by Frank and colleagues, assesses the separable contributions of positive and negative reinforcement learning, linked to striatal Go and NoGo pathway function respectively. During training, participants learn to choose between pairs of stimuli (AB, CD, EF) where each stimulus has a fixed probability of reward (e.g., A=80%, B=20%). At test, stimuli are recombined into novel pairs (e.g., A vs. C, B vs. D). Choosing A in novel contexts indexes Go learning (approach from positive feedback), while avoiding B indexes NoGo learning (avoidance from negative feedback). The task was specifically designed to probe basal ganglia dopaminergic mechanisms and is sensitive to dopaminergic medication effects in Parkinson's disease.
 
-## Game model
+## Base form
 
-The base form of the task, the one the inclusion test defines, as a game, in the terms
-of the [game vocabulary](vocabulary.md). [The task model](../task_model.md) explains the
-parts. A variant states only what it changes.
+What every variation of the task has. The terms of the game are defined in the
+[game vocabulary](vocabulary.md).
 
-- **Game type:** <a href="vocabulary.html#game-choose-for-payoff">Choose for a payoff</a> (`choose_for_payoff`)
-- **Game rules:** the answers that differ from the defaults of the game type
-  - *What are the options?* <a href="vocabulary.html#rule-choose-for-payoff-option-set-stimulus-pairs">stimulus pairs</a>
-  - *What is traded against what?* <a href="vocabulary.html#rule-choose-for-payoff-tradeoff-probability-learning">probability learning</a>
-- **Game motivators:**
-  - *Is there an incentive or motivating factor beyond being asked?* <a href="vocabulary.html#motivator-incentive-outcome">outcome</a>
-  - *Can the player gain, lose, or both?* <a href="vocabulary.html#motivator-sign-both">both</a>
-  - *What earns the outcome, as the task is presented to the player?* <a href="vocabulary.html#motivator-earned-by-choice">choice</a>
-  - *What is the outcome?* <a href="vocabulary.html#motivator-what-signal-only">signal only</a>
-- **Game phases:** <a href="vocabulary.html#phase-acquisition">acquisition</a>, <a href="vocabulary.html#phase-transfer">transfer</a>
-- **Game facets:**
-  - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
-  - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-symbols">symbols</a>
-  - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
-  - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
-  - Feedback: <a href="vocabulary.html#facet-feedback-trial-feedback">trial feedback</a>
-  - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
-- **Settings:** <a href="vocabulary.html#setting-feedback-reliability">feedback reliability</a>, <a href="vocabulary.html#setting-number-of-trials">number of trials</a>, <a href="vocabulary.html#setting-set-size">set size</a>
-- **Material:** Pairs of stimuli (AB, CD, EF), each stimulus rewarded with a fixed probability such as 80 or 20 percent.
+- Does: Participants learn to choose between stimulus pairs through probabilistic feedback (80/20 or 70/30 contingencies), then are tested on novel recombinations without feedback to dissociate Go learning (choose A) from NoGo learning (avoid B).
+- Game type: <a href="vocabulary.html#game-choose-for-payoff">Choose for a payoff</a>
+- Contingency stability: Depends on the variation
+- Option set: <a href="vocabulary.html#rule-choose-for-payoff-option-set-stimulus-pairs">stimulus pairs</a>
+- Outcome knowledge: <a href="vocabulary.html#rule-choose-for-payoff-outcome-knowledge-experienced">experienced</a>
+- Tradeoff: <a href="vocabulary.html#rule-choose-for-payoff-tradeoff-probability-learning">probability learning</a>
+- Incentive: <a href="vocabulary.html#motivator-incentive-outcome">outcome</a>
+- Sign: <a href="vocabulary.html#motivator-sign-both">both</a>
+- Earned by: <a href="vocabulary.html#motivator-earned-by-choice">choice</a>
+- What: Depends on the variation
+- Real: Depends on the variation
+- Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
+- Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
+- Feedback: <a href="vocabulary.html#facet-feedback-trial-feedback">trial feedback</a>
+- Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
+- Settings: <a href="vocabulary.html#setting-feedback-reliability">feedback reliability</a>, <a href="vocabulary.html#setting-number-of-trials">number of trials</a>, <a href="vocabulary.html#setting-set-size">set size</a>
+- Phases: <a href="vocabulary.html#phase-acquisition">acquisition</a>, <a href="vocabulary.html#phase-transfer">transfer</a>
+- Material: Pairs of stimuli (AB, CD, EF), each stimulus rewarded with a fixed probability such as 80 or 20 percent.
 
-## Inclusion test
+An experiment is an instance of the task when it has the base form, varies at least
+one of the variables and records at least one of the measures below.
 
-An experiment is an instance of this task when its procedure matches, it manipulates at
-least one of the listed variables, and it records at least one of the listed measures.
+- Varies:
+  - Feedback probability
+  - Number of training pairs
+  - Transfer test composition
+  - Dopaminergic manipulation (medication status in Parkinson's)
+  - Amount of training (extended or to criterion)
+  - Feedback type (win-only vs. loss-only vs. correct/incorrect)
+  - Probability stability (volatile vs. stable)
+- Measures:
+  - Training accuracy
+  - Transfer test accuracy (choose-A vs. avoid-B dissociation)
+  - Fit to actor-critic or opponent-actor learning models
 
-```{list-table}
-:widths: 15 85
-:header-rows: 0
+## Cognitive processes
 
-* - **Procedure**
-  - Participants learn to choose between stimulus pairs through probabilistic feedback (80/20 or 70/30 contingencies), then are tested on novel recombinations without feedback to dissociate Go learning (choose A) from NoGo learning (avoid B).
-* - **Manipulations**
-  - - Feedback probability
-    - Number of training pairs
-    - Transfer test composition
-    - Dopaminergic manipulation (medication status in Parkinson's)
-    - Amount of training (extended or to criterion)
-    - Feedback type (win-only vs. loss-only vs. correct/incorrect)
-    - Probability stability (volatile vs. stable)
-* - **Measurements**
-  - - Training accuracy
-    - Transfer test accuracy (choose-A vs. avoid-B dissociation)
-    - Fit to actor-critic or opponent-actor learning models
-```
+Every variation of the task is designed to engage:
 
-## Variants
+- [Reinforcement learning](../processes/associative_learning_and_reinforcement.md#hed-reinforcement-learning)
+- [Reward prediction error](../processes/associative_learning_and_reinforcement.md#hed-reward-prediction-error)
+- [Approach motivation](../processes/reward_anticipation_and_motivation.md#hed-approach-motivation)
+- [Avoidance motivation](../processes/reward_anticipation_and_motivation.md#hed-avoidance-motivation)
+- [Value learning](../processes/associative_learning_and_reinforcement.md#hed-value-learning)
 
-Attested forms of the task that change the participant's job: a rule, the phases, a
-second game combined in, or a change the vocabulary cannot yet code (said in the note).
-Each states only what differs from the base form above and inherits the rest. The
-identifier is `hedvar_<task>__<variant>`.
+Each variation lists the further processes it engages.
+
+## Variations
+
+The forms of the task that studies use, each described in full.
 
 ```{list-table}
-:widths: 22 33 15 30
+:widths: 20 40 40
 :header-rows: 1
 
-* - Name
-  - What differs
-  - Processes added
-  - Note
-* - Gain-Only and Loss-Only Variants
-
-    `hedvar_probabilistic_selection__gain_only_and_loss_only_variants`
-  - stimulus type: <a href="vocabulary.html#facet-stimulus-type-symbols">symbols</a>, <a href="vocabulary.html#facet-stimulus-type-value-amounts">value amounts</a>; trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>, <a href="vocabulary.html#facet-trial-structure-blocked-trials">blocked trials</a>; what: <a href="vocabulary.html#motivator-what-money">money</a>; real: <a href="vocabulary.html#motivator-real-paid">paid</a>
-  - -
+* - Variation
+  - Description
+  - Variation differences
+* - <span id="variation-gain-only-and-loss-only-variants"></span>Gain-Only and Loss-Only Variants
   - Feedback is win-or-nothing in some blocks and lose-or-nothing in others instead of "correct" and "incorrect".
-* - PST with Volatility
-
-    `hedvar_probabilistic_selection__pst_with_volatility`
-  - contingency stability: <a href="vocabulary.html#rule-choose-for-payoff-contingency-stability-reversal">reversal</a>
-  - [Reversal learning](../processes/associative_learning_and_reinforcement.md#hed-reversal-learning)
+  - - Contingency stability: <a href="vocabulary.html#rule-choose-for-payoff-contingency-stability-fixed">fixed</a>
+    - What: <a href="vocabulary.html#motivator-what-money">money</a>
+    - Real: <a href="vocabulary.html#motivator-real-paid">paid</a>
+    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-symbols">symbols</a>, <a href="vocabulary.html#facet-stimulus-type-value-amounts">value amounts</a>
+    - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>, <a href="vocabulary.html#facet-trial-structure-blocked-trials">blocked trials</a>
+* - <span id="variation-probabilistic-selection-task-original-form"></span>Probabilistic Selection Task, original form
+  - Provisional record of the form the task record described before 2026-12-12; its name and description are still to be written.
+  - - Contingency stability: <a href="vocabulary.html#rule-choose-for-payoff-contingency-stability-fixed">fixed</a>
+    - What: <a href="vocabulary.html#motivator-what-signal-only">signal only</a>
+    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-symbols">symbols</a>
+    - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
+* - <span id="variation-pst-with-volatility"></span>PST with Volatility
   - The probabilities attached to the symbols change partway through training.
+  - - Contingency stability: <a href="vocabulary.html#rule-choose-for-payoff-contingency-stability-reversal">reversal</a>
+    - What: <a href="vocabulary.html#motivator-what-signal-only">signal only</a>
+    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-symbols">symbols</a>
+    - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
+    - Also engages: [Reversal learning](../processes/associative_learning_and_reinforcement.md#hed-reversal-learning)
 ```
 
 ## Studies compared with this task
@@ -127,4 +126,21 @@ This task is designed to engage the following processes:
 ## External links
 
 - Cognitive Atlas: [Probabilistic Selection Task](https://www.cognitiveatlas.org/task/id/trm_5667483dcc371)
+
+### Datasets
+
+Datasets on [NEMAR](https://nemar.org) that run the task, from the task models of their papers:
+
+- Neural interactions in the human frontal cortex dissociate reward and punishment learning (Combrisson et al., 2024): preprocessed SEEG high-gamma power, 16 patients (derivative): [10.82901/nemar.nm000375](https://doi.org/10.82901/nemar.nm000375)
+- EEG: Probabilistic Selection and Depression: [10.82901/nemar.on003474](https://doi.org/10.82901/nemar.on003474)
+- EEG: Reinforcement Learning in Parkinson's: [10.82901/nemar.on003506](https://doi.org/10.82901/nemar.on003506)
+- MEG: Major Depression & Probabilistic Learning Task: [10.82901/nemar.on005356](https://doi.org/10.82901/nemar.on005356)
+
+Datasets that may run the task, not yet checked:
+
+- EEG: Probabilistic Learning with Affective Feedback: Exp #2: [10.82901/nemar.on003753](https://doi.org/10.82901/nemar.on003753)
+- EEG: Probabilistic Learning with Affective Feedback: Exp #1: [10.82901/nemar.on003822](https://doi.org/10.82901/nemar.on003822)
+- Mood Manipulation and PST, Experiment 1: [10.82901/nemar.on004315](https://doi.org/10.82901/nemar.on004315)
+- Mood Manipulation and PST, Experiment 2: [10.82901/nemar.on004317](https://doi.org/10.82901/nemar.on004317)
+- EEG: Alcohol imagery reinforcement learning task with light and heavy drinker participants: [10.82901/nemar.on004515](https://doi.org/10.82901/nemar.on004515)
 

@@ -43,7 +43,7 @@ Color words printed in colored letters appear on a black screen, in 18-s blocks 
 
 ### Relation to the catalog
 
-**New variant of [Stroop Color-Word Task](../tasks/hedtsk_stroop_color_word.md).** A manual Stroop (hedvar_stroop_color_word__manual_button_press_stroop: keys, not speech) in a color-word matching form after Jahani et al.: the participant picks, by the arrow key for its position, which of two or three displayed words meets the rule, so the key-to-color mapping changes on every trial. The congruent condition is not congruent trials of the catalog form: each display holds one congruent and one incongruent word, and the task is to find the congruent one. Blocked design of 18-s blocks for fNIRS. No catalog variant has option words chosen by position.
+**New variant of [Stroop Task](../tasks/hedtsk_stroop.md).** A manual Stroop (hedvar_stroop__manual_button_press_stroop: keys, not speech) in a color-word matching form after Jahani et al.: the participant picks, by the arrow key for its position, which of two or three displayed words meets the rule, so the key-to-color mapping changes on every trial. The congruent condition is not congruent trials of the catalog form: each display holds one congruent and one incongruent word, and the task is to find the congruent one. Blocked design of 18-s blocks for fNIRS. No catalog variant has option words chosen by position.
 
 The model differs from the base form on 2 answers; they are marked in the table below.
 
@@ -150,7 +150,7 @@ What `python src/paper_models.py check` reports for this file. Notes do not make
 
 - Word-color Stroop (WCS) task: 2 answers are still `assumed`
 - Word-color Stroop (WCS) task: 1 answers use the nearest value
-- Word-color Stroop (WCS) task: 2 differences from the base form of hedtsk_stroop_color_word
+- Word-color Stroop (WCS) task: 2 differences from the base form of hedtsk_stroop
 - Word-color Stroop (WCS) task:   facet task_io_device: ['computer_screen', 'keys_or_buttons'], catalog ['computer_screen', 'microphone']
 - Word-color Stroop (WCS) task:   facet trial_structure: ['blocked_trials', 'fixed_time_trials'], catalog ['fixed_time_trials']
 - Word-color Stroop (WCS) task: relation is `new_variant` but no coded part of the job differs; keep it only for a change of job the vocabulary cannot code, said in the note

@@ -27,7 +27,6 @@
 | [Dual N-Back Task](../tasks/hedtsk_dual_n_back.md) | `none` | - | No Atlas entry names the dual n-back |
 | [Effort-Based Decision-Making Task](../tasks/hedtsk_effort_based_decision_making.md) | `none` | - | No effort-based entry; value-based decision making is a different construct |
 | [Emotion Regulation Task](../tasks/hedtsk_emotion_regulation.md) | `exact` | [Emotion Regulation Task](https://www.cognitiveatlas.org/task/id/trm_56bbea82c12bb) | 510-char definition but zero concepts |
-| [Emotional Stroop Task](../tasks/hedtsk_emotional_stroop.md) | `related` | [Stroop task](https://www.cognitiveatlas.org/task/id/tsk_4a57abb949e27) | Atlas has eight Stroop entries but no emotional or affective Stroop |
 | [Eriksen Flanker Task](../tasks/hedtsk_eriksen_flanker.md) | `exact` | [Eriksen flanker task](https://www.cognitiveatlas.org/task/id/tsk_4a57abb949a4f) | - |
 | [Face Processing Task](../tasks/hedtsk_face_processing.md) | `none` | - | Atlas has generic fMRI localizer entries but no face or FFA localizer |
 | [Facial Emotion Recognition Task](../tasks/hedtsk_facial_emotion_recognition.md) | `close` | [Emotion Recognition Task](https://www.cognitiveatlas.org/task/id/trm_50f734f86b11a) | Atlas Emotion Recognition Task is not Ekman-faces specific |
@@ -92,7 +91,7 @@
 | [Source Memory Task](../tasks/hedtsk_source_memory.md) | `exact` | [source memory test](https://www.cognitiveatlas.org/task/id/tsk_4a57abb949dd6) | - |
 | [Sternberg Item Recognition Task](../tasks/hedtsk_sternberg_item_recognition.md) | `exact` | [Sternberg Item Recognition Task](https://www.cognitiveatlas.org/task/id/trm_551f0a8b5ba2c) | Four Sternberg variants exist; none is marked canonical |
 | [Stop-Signal Task](../tasks/hedtsk_stop_signal.md) | `exact` | [stop signal task](https://www.cognitiveatlas.org/task/id/tsk_4a57abb949e1a) | Eight stop-signal entries exist |
-| [Stroop Color-Word Task](../tasks/hedtsk_stroop_color_word.md) | `exact` | [color-word stroop task](https://www.cognitiveatlas.org/task/id/trm_4b1968619b00b) | Generic Stroop task tsk_4a57abb949e27 also exists |
+| [Stroop Task](../tasks/hedtsk_stroop.md) | `exact` | [Stroop task](https://www.cognitiveatlas.org/task/id/tsk_4a57abb949e27) | The Atlas's general Stroop task; its color-word stroop task (trm_4b1968619b00b) matches the Color-Word Stroop variation |
 | [Sustained Attention to Response Task](../tasks/hedtsk_sustained_attention_to_response.md) | `exact` | [sustained attention to response task](https://www.cognitiveatlas.org/task/id/trm_4da86cfe8cf1b) | - |
 | [Take Questionnaire Task](../tasks/hedtsk_take_questionnaire.md) | `close` | - | Atlas lists self-report instruments, not the act of answering one; each instrument is narrower than the task |
 | [Task Switching Task](../tasks/hedtsk_task_switching.md) | `exact` | [task-switching](https://www.cognitiveatlas.org/task/id/tsk_4a57abb949e8a) | Set-shifting and alternating-runs exist as separate entries |

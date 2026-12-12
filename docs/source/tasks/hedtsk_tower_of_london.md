@@ -1,100 +1,75 @@
 (hedtsk_tower_of_london)=
 # Tower of London Task
 
-**HED task ID:** `hedtsk_tower_of_london`
-
 **Family:** [Rule use, planning and reasoning tasks](families/executive_and_reasoning.md)
 
-**Also known as:** TOL, Shallice Tower Task, Tower of London
-
-Rearrange colored beads on pegs to match a goal state in the minimum number of moves; pre-execution latency and move efficiency index planning.
-
-## Description
+**Also known as:** TOL, Shallice Tower Task, Tower of London, Tower of London - Drexel, TOL-DX
 
 The Tower of London Task is a planning and problem-solving task. Participants are presented with two configurations of colored beads on pegs: a start state and a goal state. They must plan and execute a sequence of moves to transform the start state into the goal state in the minimum number of moves, following movement constraints (one bead at a time, peg capacity limits). Problem difficulty is manipulated by the minimum number of moves required (2-7). Performance is measured by moves to solution, planning time, and accuracy. The task is a key measure of prefrontal executive function, particularly planning and look-ahead.
 
-## Game model
+## Base form
 
-The base form of the task, the one the inclusion test defines, as a game, in the terms
-of the [game vocabulary](vocabulary.md). [The task model](../task_model.md) explains the
-parts. A variant states only what it changes.
+What every variation of the task has. The terms of the game are defined in the
+[game vocabulary](vocabulary.md).
 
-- **Game type:** <a href="vocabulary.html#game-solve-problem">Solve a puzzle</a> (`solve_problem`)
-- **Game rules:** none are defined for this game type
-- **Game motivators:**
-  - *Is there an incentive or motivating factor beyond being asked?* <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
-- **Game phases:** none beyond the game's own structure
-- **Game facets:**
-  - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
-  - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-game-objects">game objects</a>
-  - Trial structure: <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self paced trials</a>
-  - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
-- **Settings:** <a href="vocabulary.html#setting-set-size">set size</a>
-- **Material:** Colored beads on three pegs, in a start configuration and a goal configuration.
+- Does: Three pegs hold colored discs in a start configuration. Participants move discs one at a time to reach a goal configuration in the minimum number of moves.
+- Game type: <a href="vocabulary.html#game-solve-problem">Solve a puzzle</a>
+- Incentive: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
+- Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
+- Stimulus type: <a href="vocabulary.html#facet-stimulus-type-game-objects">game objects</a>
+- Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
+- Settings: <a href="vocabulary.html#setting-set-size">set size</a>
+- Material: Colored beads on three pegs, in a start configuration and a goal configuration.
 
-## Inclusion test
+An experiment is an instance of the task when it has the base form, varies at least
+one of the variables and records at least one of the measures below.
 
-An experiment is an instance of this task when its procedure matches, it manipulates at
-least one of the listed variables, and it records at least one of the listed measures.
+- Varies:
+  - Problem difficulty (minimum moves: 2-7)
+  - Number of discs
+  - Time constraints
+  - One-touch (planning only) vs. execution versions
+- Measures:
+  - Number of problems solved in minimum moves
+  - Excess moves
+  - Planning time (first-move latency)
+  - Total solution time
 
-```{list-table}
-:widths: 15 85
-:header-rows: 0
+## Cognitive processes
 
-* - **Procedure**
-  - 1. Three pegs hold colored discs in a start configuration.
-    2. Participants move discs one at a time to reach a goal configuration in the minimum number of moves.
-* - **Manipulations**
-  - - Problem difficulty (minimum moves: 2-7)
-    - Number of discs
-    - Time constraints
-    - One-touch (planning only) vs. execution versions
-* - **Measurements**
-  - - Number of problems solved in minimum moves
-    - Excess moves
-    - Planning time (first-move latency)
-    - Total solution time
-```
+Every variation of the task is designed to engage:
 
-## Versions
+- [Planning](../processes/reasoning_and_problem_solving.md#hed-planning)
+- [Means-ends analysis](../processes/reasoning_and_problem_solving.md#hed-means-ends-analysis)
+- [Subgoaling](../processes/reasoning_and_problem_solving.md#hed-subgoaling)
+- [Working memory](../processes/short_term_and_working_memory.md#hed-working-memory)
+- [Strategy use](../processes/cognitive_flexibility_and_higher_order_executive_function.md#hed-strategy-use)
 
-Named ways of running the base form with the same job: another sense, material or
-device, or a named instrument. Each states only what differs from the base form and
-inherits the rest; a named instrument may differ in name only. A paper's task is
-compared with the base form or a variant, never with a version.
+## Variations
+
+The forms of the task that studies use, each described in full.
 
 ```{list-table}
-:widths: 22 33 15 30
+:widths: 20 40 40
 :header-rows: 1
 
-* - Name
-  - What differs
-  - Processes added
-  - Note
-* - Tower of London - Drexel (TOL-DX)
-
-    `hedvar_tower_of_london__tower_of_london_drexel_tol_dx`
-  - named form
-  - -
-  - A named clinical instrument with ten standard problems and norms.
-* - Tower of London - Freiburg (TOL-F)
-
-    `hedvar_tower_of_london__tower_of_london_freiburg_tol_f`
-  - task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-mouse">mouse</a>
-  - -
-  - A named computerized research version with problems selected to control difficulty features.
-* - Computerized vs. Physical Versions
-
-    `hedvar_tower_of_london__computerized_vs_physical_versions`
-  - task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-mouse">mouse</a>
-  - -
+* - Variation
+  - Description
+  - Variation differences
+* - <span id="variation-computerized-vs-physical-versions"></span>Computerized vs. Physical Versions
   - The balls and pegs are shown on a screen and moved by mouse rather than being handled; the problem itself is unchanged.
-* - Tower with Time Pressure
-
-    `hedvar_tower_of_london__tower_with_time_pressure`
-  - trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
-  - -
+  - - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-mouse">mouse</a>
+    - Trial structure: <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self paced trials</a>
+* - <span id="variation-tower-of-london-freiburg-tol-f"></span>Tower of London - Freiburg (TOL-F)
+  - A named computerized research version with problems selected to control difficulty features.
+  - - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-mouse">mouse</a>
+    - Trial structure: <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self paced trials</a>
+* - <span id="variation-tower-of-london-task-original-form"></span>Tower of London Task, original form
+  - Provisional record of the form the task record described before 2026-12-12; its name and description are still to be written.
+  - - Trial structure: <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self paced trials</a>
+* - <span id="variation-tower-with-time-pressure"></span>Tower with Time Pressure
   - A time limit per problem or an instruction to be fast is added on top of the requirement to use the fewest moves.
+  - - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
 ```
 
 ## Cognitive processes

@@ -1,148 +1,126 @@
 (hedtsk_delay_discounting)=
 # Delay Discounting Task
 
-**HED task ID:** `hedtsk_delay_discounting`
-
 **Family:** [Reward, risk and value-based choice tasks](families/reward_and_value_choice.md)
 
-**Also known as:** Temporal Discounting, Delay of Gratification
-
-Repeated choices between smaller-sooner and larger-later rewards at varying delays; indifference points estimate a temporal discount function.
-
-## Description
+**Also known as:** Temporal Discounting, Delay of Gratification, 5-Trial Adjusting Delay, Five-Trial Adjusting Delay Discounting Task
 
 Participants make repeated choices between a smaller immediate reward and a larger delayed reward (e.g., "$10 now or $25 in 1 week"). The immediate amount or delay is systematically varied to estimate indifference points, yielding a discount rate reflecting how steeply the subjective value of rewards declines with delay. Steeper discounting reflects greater impulsivity. fMRI reveals differential activation of ventromedial PFC and nucleus accumbens (immediate preference) versus dorsolateral PFC and posterior parietal cortex (delayed preference), supporting dual-system valuation models.
 
-## Game model
+## Base form
 
-The base form of the task, the one the inclusion test defines, as a game, in the terms
-of the [game vocabulary](vocabulary.md). [The task model](../task_model.md) explains the
-parts. A variant states only what it changes.
+What every variation of the task has. The terms of the game are defined in the
+[game vocabulary](vocabulary.md).
 
-- **Game type:** <a href="vocabulary.html#game-choose-for-payoff">Choose for a payoff</a> (`choose_for_payoff`)
-- **Game rules:** the answers that differ from the defaults of the game type
-  - *What are the options?* <a href="vocabulary.html#rule-choose-for-payoff-option-set-two-described">two described</a>
-  - *How does the player learn what pays?* <a href="vocabulary.html#rule-choose-for-payoff-outcome-knowledge-described">described</a>
-  - *What is traded against what?* <a href="vocabulary.html#rule-choose-for-payoff-tradeoff-amount-vs-delay">amount vs delay</a>
-- **Game motivators:**
-  - *Is there an incentive or motivating factor beyond being asked?* <a href="vocabulary.html#motivator-incentive-outcome">outcome</a>
-  - *Can the player gain, lose, or both?* <a href="vocabulary.html#motivator-sign-gain">gain</a>
-  - *What earns the outcome, as the task is presented to the player?* <a href="vocabulary.html#motivator-earned-by-choice">choice</a>
-  - *What is the outcome?* <a href="vocabulary.html#motivator-what-money">money</a>
-  - *Is the outcome real?* <a href="vocabulary.html#motivator-real-paid">paid</a>, <a href="vocabulary.html#motivator-real-hypothetical">hypothetical</a>
-- **Game phases:** none beyond the game's own structure
-- **Game facets:**
-  - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
-  - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-value-amounts">value amounts</a>
-  - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
-  - Trial structure: <a href="vocabulary.html#facet-trial-structure-adaptive-trials">adaptive trials</a>, <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self paced trials</a>
-  - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
-- **Settings:** <a href="vocabulary.html#setting-reward-magnitude">reward magnitude</a>
-- **Material:** Pairs of money offers, a smaller amount now against a larger amount after a delay (such as $10 now or $25 in 1 week).
+- Does: Participants choose between a smaller immediate reward and a larger delayed reward across many trials with varying amounts and delays.
+- Game type: <a href="vocabulary.html#game-choose-for-payoff">Choose for a payoff</a>
+- Contingency stability: <a href="vocabulary.html#rule-choose-for-payoff-contingency-stability-fixed">fixed</a>
+- Option set: <a href="vocabulary.html#rule-choose-for-payoff-option-set-two-described">two described</a>
+- Outcome knowledge: Depends on the variation
+- Tradeoff: Depends on the variation
+- Incentive: <a href="vocabulary.html#motivator-incentive-outcome">outcome</a>
+- Sign: Depends on the variation
+- Earned by: <a href="vocabulary.html#motivator-earned-by-choice">choice</a>
+- What: <a href="vocabulary.html#motivator-what-money">money</a>
+- Real: <a href="vocabulary.html#motivator-real-paid">paid</a>, <a href="vocabulary.html#motivator-real-hypothetical">hypothetical</a>
+- Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
+- Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
+- Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
+- Settings: <a href="vocabulary.html#setting-reward-magnitude">reward magnitude</a>
+- Material: Pairs of money offers, a smaller amount now against a larger amount after a delay (such as $10 now or $25 in 1 week).
 
-## Inclusion test
+An experiment is an instance of the task when it has the base form, varies at least
+one of the variables and records at least one of the measures below.
 
-An experiment is an instance of this task when its procedure matches, it manipulates at
-least one of the listed variables, and it records at least one of the listed measures.
+- Varies:
+  - Reward magnitude
+  - Delay duration
+  - Ascending vs. descending adjustment procedures
+  - Choice procedure (adjusting amount, adjusting delay, fixed list)
+  - Real vs. hypothetical rewards
+  - Delay type (experienced, waited out vs. described)
+  - Outcome domain (gain vs. loss framing)
+  - Reward uncertainty (probability vs. delay)
+  - Reward type (money vs. other commodities)
+- Measures:
+  - Indifference point at each delay
+  - Discount rate k (hyperbolic model)
+  - Area under the discount curve (AUC)
 
-```{list-table}
-:widths: 15 85
-:header-rows: 0
+## Cognitive processes
 
-* - **Procedure**
-  - Participants choose between a smaller immediate reward and a larger delayed reward across many trials with varying amounts and delays.
-* - **Manipulations**
-  - - Reward magnitude
-    - Delay duration
-    - Ascending vs. descending adjustment procedures
-    - Choice procedure (adjusting amount, adjusting delay, fixed list)
-    - Real vs. hypothetical rewards
-    - Delay type (experienced, waited out vs. described)
-    - Outcome domain (gain vs. loss framing)
-    - Reward uncertainty (probability vs. delay)
-    - Reward type (money vs. other commodities)
-* - **Measurements**
-  - - Indifference point at each delay
-    - Discount rate k (hyperbolic model)
-    - Area under the discount curve (AUC)
-```
+Every variation of the task is designed to engage:
 
-## Variants
+- [Delay discounting](../processes/value_based_decision_making_under_risk_and_uncertainty.md#hed-delay-discounting)
+- [Intertemporal choice](../processes/value_based_decision_making_under_risk_and_uncertainty.md#hed-intertemporal-choice)
+- [Valuation](../processes/value_based_decision_making_under_risk_and_uncertainty.md#hed-valuation)
+- [Value-based decision making](../processes/value_based_decision_making_under_risk_and_uncertainty.md#hed-value-based-decision-making)
+- [Response inhibition](../processes/inhibitory_control_and_conflict_monitoring.md#hed-response-inhibition)
 
-Attested forms of the task that change the participant's job: a rule, the phases, a
-second game combined in, or a change the vocabulary cannot yet code (said in the note).
-Each states only what differs from the base form above and inherits the rest. The
-identifier is `hedvar_<task>__<variant>`.
+Each variation lists the further processes it engages.
+
+## Variations
+
+The forms of the task that studies use, each described in full.
 
 ```{list-table}
-:widths: 22 33 15 30
+:widths: 20 40 40
 :header-rows: 1
 
-* - Name
-  - What differs
-  - Processes added
-  - Note
-* - Experiential Discounting Task
-
-    `hedvar_delay_discounting__experiential_discounting`
-  - feedback: <a href="vocabulary.html#facet-feedback-trial-feedback">trial feedback</a>; outcome knowledge: <a href="vocabulary.html#rule-choose-for-payoff-outcome-knowledge-experienced">experienced</a>
-  - -
-  - Delays are seconds to a minute and are actually waited out, with the reward delivered after each wait, so outcomes are experienced rather than only described.
-* - Gain vs. Loss Framing
-
-    `hedvar_delay_discounting__gain_vs_loss_framing`
-  - sign: <a href="vocabulary.html#motivator-sign-both">both</a>
-  - -
-  - Choices between paying a smaller amount now or a larger amount later are added alongside the usual gain choices.
-* - Probabilistic Discounting
-
-    `hedvar_delay_discounting__probabilistic_discounting`
-  - tradeoff: <a href="vocabulary.html#rule-choose-for-payoff-tradeoff-amount-vs-risk">amount vs risk</a>
-  - [Risk processing](../processes/value_based_decision_making_under_risk_and_uncertainty.md#hed-risk-processing)
-  - The larger reward is uncertain rather than delayed, so the choice trades amount against probability instead of against delay.
-```
-
-## Versions
-
-Named ways of running the base form with the same job: another sense, material or
-device, or a named instrument. Each states only what differs from the base form and
-inherits the rest; a named instrument may differ in name only. A paper's task is
-compared with the base form or a variant, never with a version.
-
-```{list-table}
-:widths: 22 33 15 30
-:header-rows: 1
-
-* - Name
-  - What differs
-  - Processes added
-  - Note
-* - 5-Trial Adjusting Delay
-
-    `hedvar_delay_discounting__5_trial_adjusting_delay`
-
-    Cognitive Atlas: [Five-Trial Adjusting Delay Discounting Task](https://www.cognitiveatlas.org/task/id/tsk_qBdQueJHSouuF)
-  - named form
-  - -
-  - A named one-minute instrument that bisects the delay range in five fixed choices.
-* - Fixed-Choice Discrete Trials
-
-    `hedvar_delay_discounting__fixed_choice_discrete_trials`
-  - trial structure: <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self paced trials</a>
-  - -
-  - A fixed list of now-versus-later questions (for example the 27-item Monetary Choice Questionnaire) with no adjustment based on earlier answers.
-* - Magnitude Manipulation
-
-    `hedvar_delay_discounting__magnitude_manipulation`
-  - trial structure: <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self paced trials</a>, <a href="vocabulary.html#facet-trial-structure-adaptive-trials">adaptive trials</a>, <a href="vocabulary.html#facet-trial-structure-blocked-trials">blocked trials</a>
-  - -
-  - The whole procedure is run in separate blocks for small, medium and large reward magnitudes.
-* - Cross-Commodity Discounting
-
-    `hedvar_delay_discounting__cross_commodity_discounting`
-  - stimulus type: <a href="vocabulary.html#facet-stimulus-type-value-amounts">value amounts</a>, <a href="vocabulary.html#facet-stimulus-type-words">words</a>
-  - -
+* - Variation
+  - Description
+  - Variation differences
+* - <span id="variation-cross-commodity-discounting"></span>Cross-Commodity Discounting
   - The rewards are something other than money, or the two options are in different commodities, described in words.
+  - - Outcome knowledge: <a href="vocabulary.html#rule-choose-for-payoff-outcome-knowledge-described">described</a>
+    - Tradeoff: <a href="vocabulary.html#rule-choose-for-payoff-tradeoff-amount-vs-delay">amount vs delay</a>
+    - Sign: <a href="vocabulary.html#motivator-sign-gain">gain</a>
+    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-value-amounts">value amounts</a>, <a href="vocabulary.html#facet-stimulus-type-words">words</a>
+    - Trial structure: <a href="vocabulary.html#facet-trial-structure-adaptive-trials">adaptive trials</a>, <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self paced trials</a>
+* - <span id="variation-delay-discounting-task-original-form"></span>Delay Discounting Task, original form
+  - Provisional record of the form the task record described before 2026-12-12; its name and description are still to be written.
+  - - Outcome knowledge: <a href="vocabulary.html#rule-choose-for-payoff-outcome-knowledge-described">described</a>
+    - Tradeoff: <a href="vocabulary.html#rule-choose-for-payoff-tradeoff-amount-vs-delay">amount vs delay</a>
+    - Sign: <a href="vocabulary.html#motivator-sign-gain">gain</a>
+    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-value-amounts">value amounts</a>
+    - Trial structure: <a href="vocabulary.html#facet-trial-structure-adaptive-trials">adaptive trials</a>, <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self paced trials</a>
+* - <span id="variation-experiential-discounting-task"></span>Experiential Discounting Task
+  - Delays are seconds to a minute and are actually waited out, with the reward delivered after each wait, so outcomes are experienced rather than only described.
+  - - Outcome knowledge: <a href="vocabulary.html#rule-choose-for-payoff-outcome-knowledge-experienced">experienced</a>
+    - Tradeoff: <a href="vocabulary.html#rule-choose-for-payoff-tradeoff-amount-vs-delay">amount vs delay</a>
+    - Sign: <a href="vocabulary.html#motivator-sign-gain">gain</a>
+    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-value-amounts">value amounts</a>
+    - Trial structure: <a href="vocabulary.html#facet-trial-structure-adaptive-trials">adaptive trials</a>, <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self paced trials</a>
+    - Feedback: <a href="vocabulary.html#facet-feedback-trial-feedback">trial feedback</a>
+* - <span id="variation-fixed-choice-discrete-trials"></span>Fixed-Choice Discrete Trials
+  - A fixed list of now-versus-later questions (for example the 27-item Monetary Choice Questionnaire) with no adjustment based on earlier answers.
+  - - Outcome knowledge: <a href="vocabulary.html#rule-choose-for-payoff-outcome-knowledge-described">described</a>
+    - Tradeoff: <a href="vocabulary.html#rule-choose-for-payoff-tradeoff-amount-vs-delay">amount vs delay</a>
+    - Sign: <a href="vocabulary.html#motivator-sign-gain">gain</a>
+    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-value-amounts">value amounts</a>
+    - Trial structure: <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self paced trials</a>
+* - <span id="variation-gain-vs-loss-framing"></span>Gain vs. Loss Framing
+  - Choices between paying a smaller amount now or a larger amount later are added alongside the usual gain choices.
+  - - Outcome knowledge: <a href="vocabulary.html#rule-choose-for-payoff-outcome-knowledge-described">described</a>
+    - Tradeoff: <a href="vocabulary.html#rule-choose-for-payoff-tradeoff-amount-vs-delay">amount vs delay</a>
+    - Sign: <a href="vocabulary.html#motivator-sign-both">both</a>
+    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-value-amounts">value amounts</a>
+    - Trial structure: <a href="vocabulary.html#facet-trial-structure-adaptive-trials">adaptive trials</a>, <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self paced trials</a>
+* - <span id="variation-magnitude-manipulation"></span>Magnitude Manipulation
+  - The whole procedure is run in separate blocks for small, medium and large reward magnitudes.
+  - - Outcome knowledge: <a href="vocabulary.html#rule-choose-for-payoff-outcome-knowledge-described">described</a>
+    - Tradeoff: <a href="vocabulary.html#rule-choose-for-payoff-tradeoff-amount-vs-delay">amount vs delay</a>
+    - Sign: <a href="vocabulary.html#motivator-sign-gain">gain</a>
+    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-value-amounts">value amounts</a>
+    - Trial structure: <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self paced trials</a>, <a href="vocabulary.html#facet-trial-structure-adaptive-trials">adaptive trials</a>, <a href="vocabulary.html#facet-trial-structure-blocked-trials">blocked trials</a>
+* - <span id="variation-probabilistic-discounting"></span>Probabilistic Discounting
+  - The larger reward is uncertain rather than delayed, so the choice trades amount against probability instead of against delay.
+  - - Outcome knowledge: <a href="vocabulary.html#rule-choose-for-payoff-outcome-knowledge-described">described</a>
+    - Tradeoff: <a href="vocabulary.html#rule-choose-for-payoff-tradeoff-amount-vs-risk">amount vs risk</a>
+    - Sign: <a href="vocabulary.html#motivator-sign-gain">gain</a>
+    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-value-amounts">value amounts</a>
+    - Trial structure: <a href="vocabulary.html#facet-trial-structure-adaptive-trials">adaptive trials</a>, <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self paced trials</a>
+    - Also engages: [Risk processing](../processes/value_based_decision_making_under_risk_and_uncertainty.md#hed-risk-processing)
 ```
 
 ## Studies compared with this task
@@ -175,4 +153,14 @@ This task is designed to engage the following processes:
 - Cognitive Atlas: [temporal discounting task](https://www.cognitiveatlas.org/task/id/tsk_4a57abb949e98)
 
 - CogPO: [Delay Discounting Task Paradigm](http://www.wiki.cogpo.org/index.php?title=Delay_Discounting_Task_Paradigm)
+
+### Datasets
+
+Datasets on [NEMAR](https://nemar.org) that run the task, from the task models of their papers:
+
+- Probability Decision-making Task with ambiguity: [10.82901/nemar.on004917](https://doi.org/10.82901/nemar.on004917) (variation [Probabilistic Discounting](#variation-probabilistic-discounting))
+
+Datasets that may run the task, not yet checked:
+
+- Cueing the future to reduce temporal discounting: [10.82901/nemar.on006446](https://doi.org/10.82901/nemar.on006446)
 

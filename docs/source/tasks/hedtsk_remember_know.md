@@ -1,88 +1,80 @@
 (hedtsk_remember_know)=
 # Remember/Know Task
 
-**HED task ID:** `hedtsk_remember_know`
-
 **Family:** [Recall and recognition memory tests](families/recall_and_recognition.md)
 
 **Also known as:** R/K Paradigm, Remember-Know
 
-Classify recognition hits as 'remember' (vivid recollection) or 'know' (familiarity without context); proportions index the relative contributions of recollection and familiarity to recognition memory.
-
-## Description
-
 During a recognition memory test, participants classify each item they judge as "old" according to the subjective quality of their memory: "remember" if they can recollect specific contextual details from the encoding episode (e.g., what they were thinking, where the item appeared), or "know" if the item feels familiar but retrieval of contextual details fails. Tulving (1985) introduced this distinction to operationalize the difference between episodic recollection and noetic familiarity. The paradigm has become the primary behavioral tool for dual-process theories of recognition memory and has been extensively validated with neuroimaging, revealing dissociable hippocampal (recollection) and perirhinal (familiarity) contributions.
 
-## Game model
+## Base form
 
-The base form of the task, the one the inclusion test defines, as a game, in the terms
-of the [game vocabulary](vocabulary.md). [The task model](../task_model.md) explains the
-parts. A variant states only what it changes.
+What every variation of the task has. The terms of the game are defined in the
+[game vocabulary](vocabulary.md).
 
-- **Game type:** <a href="vocabulary.html#game-study-then-test">Study, then be tested</a> (`study_then_test`)
-- **Game rules:** the answers that differ from the defaults of the game type
-  - *What form does the test take?* <a href="vocabulary.html#rule-study-then-test-test-form-old-new-remember-know">old new remember know</a>
-- **Game motivators:**
-  - *Is there an incentive or motivating factor beyond being asked?* <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
-- **Game phases:** none beyond the game's own structure
-- **Game facets:**
-  - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
-  - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-words">words</a>
-  - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
-  - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
-  - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
-- **Material:** Studied items, typically words (or faces or scenes), mixed at test with new ones.
+- Does: During a recognition memory test, participants first judge each item as old or new, then classify old responses as 'remember' (vivid recollection of encoding context) or 'know' (familiarity without recollection). Optional: After the remember or know judgment the participant also answers a source question about the item. Optional: Items are studied as pairs, and the intact or rearranged judgment and the remember or know judgment are made on the pairing.
+- Game type: <a href="vocabulary.html#game-study-then-test">Study, then be tested</a>
+- Cycles: <a href="vocabulary.html#rule-study-then-test-cycles-one">one</a>
+- Interval filler: <a href="vocabulary.html#rule-study-then-test-interval-filler-nothing">nothing</a>
+- Study and test: <a href="vocabulary.html#rule-study-then-test-study-and-test-separate">separate</a>
+- Retention interval: <a href="vocabulary.html#rule-study-then-test-retention-interval-minutes">minutes</a>
+- Studied material: Depends on the variation
+- Study instruction: <a href="vocabulary.html#rule-study-then-test-study-instruction-remember-all">remember all</a>
+- Study job: <a href="vocabulary.html#rule-study-then-test-study-job-view">view</a>
+- Test form: <a href="vocabulary.html#rule-study-then-test-test-form-old-new-remember-know">old new remember know</a>
+- Incentive: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
+- Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
+- Stimulus type: <a href="vocabulary.html#facet-stimulus-type-words">words</a>
+- Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
+- Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
+- Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
+- Material: Studied items, typically words (or faces or scenes), mixed at test with new ones.
 
-## Inclusion test
+An experiment is an instance of the task when it has the base form, varies at least
+one of the variables and records at least one of the measures below.
 
-An experiment is an instance of this task when its procedure matches, it manipulates at
-least one of the listed variables, and it records at least one of the listed measures.
+- Varies:
+  - Encoding depth (deep vs. shallow processing)
+  - Divided attention at encoding
+  - Item type (words, faces, scenes)
+  - Response options (remember, know, guess)
+- Measures:
+  - Proportion remember and know responses for hits and false alarms
+  - Estimates of recollection and familiarity (dual-process model parameters)
+
+## Cognitive processes
+
+Every variation of the task is designed to engage:
+
+- [Recollection](../processes/long_term_memory.md#hed-recollection)
+- [Familiarity](../processes/long_term_memory.md#hed-familiarity)
+- [Recognition](../processes/long_term_memory.md#hed-recognition)
+- [Episodic memory](../processes/long_term_memory.md#hed-episodic-memory)
+- [Metacognitive monitoring](../processes/awareness_agency_and_metacognition.md#hed-metacognitive-monitoring)
+
+Each variation lists the further processes it engages.
+
+## Variations
+
+The forms of the task that studies use, each described in full.
 
 ```{list-table}
-:widths: 15 85
-:header-rows: 0
-
-* - **Procedure**
-  - 1. During a recognition memory test, participants first judge each item as old or new, then classify old responses as 'remember' (vivid recollection of encoding context) or 'know' (familiarity without recollection).
-    2. Optional: After the remember or know judgment the participant also answers a source question about the item.
-    3. Optional: Items are studied as pairs, and the intact or rearranged judgment and the remember or know judgment are made on the pairing.
-* - **Manipulations**
-  - - Encoding depth (deep vs. shallow processing)
-    - Divided attention at encoding
-    - Item type (words, faces, scenes)
-    - Response options (remember, know, guess)
-* - **Measurements**
-  - - Proportion remember and know responses for hits and false alarms
-    - Estimates of recollection and familiarity (dual-process model parameters)
-```
-
-## Variants
-
-Attested forms of the task that change the participant's job: a rule, the phases, a
-second game combined in, or a change the vocabulary cannot yet code (said in the note).
-Each states only what differs from the base form above and inherits the rest. The
-identifier is `hedvar_<task>__<variant>`.
-
-```{list-table}
-:widths: 22 33 15 30
+:widths: 20 40 40
 :header-rows: 1
 
-* - Name
-  - What differs
-  - Processes added
-  - Note
-* - Remember/Know with Source Memory
-
-    `hedvar_remember_know__remember_know_with_source_memory`
-  - named form
-  - [Source memory](../processes/long_term_memory.md#hed-source-memory)
-  - After the remember or know judgment the participant also answers a source question about the item, such as which list or which voice.
-* - Associative Remember/Know
-
-    `hedvar_remember_know__associative_remember_know`
-  - studied material: <a href="vocabulary.html#rule-study-then-test-studied-material-pairs">pairs</a>
-  - -
+* - Variation
+  - Description
+  - Variation differences
+* - <span id="variation-associative-remember-know"></span>Associative Remember/Know
   - Items are studied as pairs, and the intact/rearranged judgment and the remember/know judgment are made on the pairing.
+  - - Studied material: <a href="vocabulary.html#rule-study-then-test-studied-material-pairs">pairs</a>
+* - <span id="variation-remember-know-task-original-form"></span>Remember/Know Task, original form
+  - Provisional record of the form the task record described before 2026-12-12; its name and description are still to be written.
+  - - Studied material: <a href="vocabulary.html#rule-study-then-test-studied-material-items">items</a>
+* - <span id="variation-remember-know-with-source-memory"></span>Remember/Know with Source Memory
+  - After the remember or know judgment the participant also answers a source question about the item, such as which list or which voice.
+  - - Studied material: <a href="vocabulary.html#rule-study-then-test-studied-material-items">items</a>
+    - Also engages: [Source memory](../processes/long_term_memory.md#hed-source-memory)
 ```
 
 ## Cognitive processes

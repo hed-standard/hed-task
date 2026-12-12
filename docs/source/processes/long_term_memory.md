@@ -37,7 +37,7 @@ Memory for personally experienced events across the lifespan, integrating episod
 
 Post-encoding stabilization of memory traces, dependent on time and often on sleep; includes synaptic and systems consolidation.
 
-**Tasks that engage this process:** [Motor Sequence Learning Task](../tasks/hedtsk_motor_sequence_learning.md), [Rest Task](../tasks/hedtsk_rest.md)
+**Tasks that engage this process:** [Motor Sequence Learning Task](../tasks/hedtsk_motor_sequence_learning.md), [Pavlovian Fear Conditioning Task](../tasks/hedtsk_pavlovian_fear_conditioning.md), [Rest Task](../tasks/hedtsk_rest.md)
 
 **Fundamental references**
 
@@ -187,7 +187,7 @@ Transformation of similar input patterns into distinct, non-overlapping memory r
 
 Disruption of new learning by previously learned material.
 
-**Tasks that engage this process:** [Rey Auditory Verbal Learning Task](../tasks/hedtsk_rey_auditory_verbal_learning.md)
+**Tasks that engage this process:** [Paired Associates Learning Task](../tasks/hedtsk_paired_associates_learning.md), [Rey Auditory Verbal Learning Task](../tasks/hedtsk_rey_auditory_verbal_learning.md), [Sternberg Item Recognition Task](../tasks/hedtsk_sternberg_item_recognition.md)
 
 **Further references**
 
@@ -217,7 +217,7 @@ Memory for intentions to act at a future time or on a future event.
 
 Retrieval of items without an external cue provided at test (free or cued recall).
 
-**Tasks that engage this process:** [Free Recall Task](../tasks/hedtsk_free_recall.md), [Rey Auditory Verbal Learning Task](../tasks/hedtsk_rey_auditory_verbal_learning.md), [Think/No-Think Task](../tasks/hedtsk_think_no_think.md)
+**Tasks that engage this process:** [Digit Symbol Substitution Task](../tasks/hedtsk_digit_symbol_substitution.md), [Free Recall Task](../tasks/hedtsk_free_recall.md), [Rey Auditory Verbal Learning Task](../tasks/hedtsk_rey_auditory_verbal_learning.md), [Think/No-Think Task](../tasks/hedtsk_think_no_think.md)
 
 (hed-recognition)=
 ## Recognition
@@ -228,7 +228,7 @@ Retrieval of items without an external cue provided at test (free or cued recall
 
 Judgment that a test item has been previously encountered; supported by familiarity and recollection.
 
-**Tasks that engage this process:** [Cambridge Face Memory Task](../tasks/hedtsk_cambridge_face_memory.md), [Delayed Match-to-Sample Task](../tasks/hedtsk_delayed_match_to_sample.md), [Mnemonic Similarity Task](../tasks/hedtsk_mnemonic_similarity.md), [Old/New Recognition Memory Task](../tasks/hedtsk_old_new_recognition_memory.md), [Remember/Know Task](../tasks/hedtsk_remember_know.md)
+**Tasks that engage this process:** [Cambridge Face Memory Task](../tasks/hedtsk_cambridge_face_memory.md), [Delayed Match-to-Sample Task](../tasks/hedtsk_delayed_match_to_sample.md), [Directed Forgetting Task](../tasks/hedtsk_directed_forgetting.md), [Mnemonic Similarity Task](../tasks/hedtsk_mnemonic_similarity.md), [Old/New Recognition Memory Task](../tasks/hedtsk_old_new_recognition_memory.md), [Remember/Know Task](../tasks/hedtsk_remember_know.md), [Rey Auditory Verbal Learning Task](../tasks/hedtsk_rey_auditory_verbal_learning.md), [Visual Search Task](../tasks/hedtsk_visual_search.md)
 
 **Fundamental references**
 
@@ -260,7 +260,7 @@ Retrieval of contextual detail about a prior event, including source information
 
 Destabilization and re-stabilization of a memory upon retrieval, creating a window for modification.
 
-**Tasks that engage this process:** none in the current Catalog.
+**Tasks that engage this process:** [Pavlovian Fear Conditioning Task](../tasks/hedtsk_pavlovian_fear_conditioning.md)
 
 **Fundamental references**
 
@@ -296,7 +296,7 @@ Reactivation of a stored memory representation; dissociable into cue-driven and 
 
 Disruption of older memories by newly learned material.
 
-**Tasks that engage this process:** [Rey Auditory Verbal Learning Task](../tasks/hedtsk_rey_auditory_verbal_learning.md)
+**Tasks that engage this process:** [Paired Associates Learning Task](../tasks/hedtsk_paired_associates_learning.md), [Rey Auditory Verbal Learning Task](../tasks/hedtsk_rey_auditory_verbal_learning.md)
 
 **Further references**
 
@@ -329,7 +329,7 @@ Long-term store of general knowledge about the world - facts, concepts, and word
 
 Memory for the contextual origin of information (e.g., who said it, where it was seen).
 
-**Tasks that engage this process:** [Source Memory Task](../tasks/hedtsk_source_memory.md)
+**Tasks that engage this process:** [Directed Forgetting Task](../tasks/hedtsk_directed_forgetting.md), [Remember/Know Task](../tasks/hedtsk_remember_know.md), [Self-Referential Encoding Task](../tasks/hedtsk_self_referential_encoding.md), [Source Memory Task](../tasks/hedtsk_source_memory.md)
 
 **Fundamental references**
 

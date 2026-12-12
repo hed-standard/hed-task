@@ -27,7 +27,6 @@
 | [Dual N-Back Task](../tasks/hedtsk_dual_n_back.md) | none | - | No CogPO class names this task. |
 | [Effort-Based Decision-Making Task](../tasks/hedtsk_effort_based_decision_making.md) | related | [Reward Task Paradigm](http://www.wiki.cogpo.org/index.php?title=Reward_Task_Paradigm) | Falls in the Reward Task class; no effort paradigm in CogPO. |
 | [Emotion Regulation Task](../tasks/hedtsk_emotion_regulation.md) | none | - | No emotion-regulation class in CogPO. |
-| [Emotional Stroop Task](../tasks/hedtsk_emotional_stroop.md) | close | [Stroop Task Paradigm](http://www.wiki.cogpo.org/index.php?title=Stroop_Task_Paradigm) | CogPO folds Emotional Stroop into Stroop Task Paradigm. |
 | [Eriksen Flanker Task](../tasks/hedtsk_eriksen_flanker.md) | exact | [Flanker Task Paradigm](http://www.wiki.cogpo.org/index.php?title=Flanker_Task_Paradigm) | Same paradigm. |
 | [Face Processing Task](../tasks/hedtsk_face_processing.md) | close | [Face Monitor or Discrimination Paradigm](http://www.wiki.cogpo.org/index.php?title=Face_Monitor_or_Discrimination_Paradigm) | Passive face viewing is the first case of Face Monitor or Discrimination. |
 | [Facial Emotion Recognition Task](../tasks/hedtsk_facial_emotion_recognition.md) | close | [Face Monitor or Discrimination Paradigm](http://www.wiki.cogpo.org/index.php?title=Face_Monitor_or_Discrimination_Paradigm) | Emotion discrimination is one case of Face Monitor or Discrimination. |
@@ -92,7 +91,7 @@
 | [Source Memory Task](../tasks/hedtsk_source_memory.md) | related | [Cued Explicit Recognition Paradigm](http://www.wiki.cogpo.org/index.php?title=Cued_Explicit_Recognition_Paradigm) | A recognition test with a source judgement; Cued Explicit Recognition is the nearest class. |
 | [Sternberg Item Recognition Task](../tasks/hedtsk_sternberg_item_recognition.md) | exact | [Sternberg Task Paradigm](http://www.wiki.cogpo.org/index.php?title=Sternberg_Task_Paradigm) | Same paradigm. |
 | [Stop-Signal Task](../tasks/hedtsk_stop_signal.md) | close | [Go/No-Go Paradigm](http://www.wiki.cogpo.org/index.php?title=Go%2FNo-Go_Paradigm) | Response inhibition with a stop signal; CogPO has Go/No-Go only. |
-| [Stroop Color-Word Task](../tasks/hedtsk_stroop_color_word.md) | exact | [Stroop Task Paradigm](http://www.wiki.cogpo.org/index.php?title=Stroop_Task_Paradigm) | Same paradigm. |
+| [Stroop Task](../tasks/hedtsk_stroop.md) | exact | [Stroop Task Paradigm](http://www.wiki.cogpo.org/index.php?title=Stroop_Task_Paradigm) | Same paradigm; CogPO folds in the emotional forms as well. |
 | [Sustained Attention to Response Task](../tasks/hedtsk_sustained_attention_to_response.md) | close | [Go/No-Go Paradigm](http://www.wiki.cogpo.org/index.php?title=Go%2FNo-Go_Paradigm) | A go/no-go with rare no-go trials; CogPO has no SART or vigilance class. |
 | [Take Questionnaire Task](../tasks/hedtsk_take_questionnaire.md) | none | - | CogPO has no questionnaire class. |
 | [Task Switching Task](../tasks/hedtsk_task_switching.md) | exact | [Task Switching Paradigm](http://www.wiki.cogpo.org/index.php?title=Task_Switching_Paradigm) | Same paradigm. |

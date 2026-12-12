@@ -1,89 +1,74 @@
 (hedtsk_wason_selection)=
 # Wason Selection Task
 
-**HED task ID:** `hedtsk_wason_selection`
-
 **Family:** [Rule use, planning and reasoning tasks](families/executive_and_reasoning.md)
 
 **Also known as:** Wason, Card Selection Task
 
-Four cards with letters and numbers under a conditional rule; participants choose cards to turn over to test the rule. Indexes conditional reasoning and content effects.
-
-## Description
-
 The Wason Selection Task is the classic test of conditional reasoning. Participants see four cards, each showing information on both sides. A conditional rule is stated (e.g., "If a card has an A on one side, then it has a 2 on the other"). Cards show one side each (e.g., A, B, 2, 7), and participants must select which cards need to be turned over to test the rule. The correct answer is the card showing A (potentially confirming) and the card showing 7 (potentially falsifying), but most participants incorrectly select A and 2 (confirmation bias). When the rule is reframed in terms of social contracts (e.g., "If you drink alcohol, you must be over 21"), performance dramatically improves, supporting evolutionary theories of cheater-detection modules.
 
-## Game model
+## Base form
 
-The base form of the task, the one the inclusion test defines, as a game, in the terms
-of the [game vocabulary](vocabulary.md). [The task model](../task_model.md) explains the
-parts. A variant states only what it changes.
+What every variation of the task has. The terms of the game are defined in the
+[game vocabulary](vocabulary.md).
 
-- **Game type:** <a href="vocabulary.html#game-solve-problem">Solve a puzzle</a> (`solve_problem`)
-- **Game rules:** none are defined for this game type
-- **Game motivators:**
-  - *Is there an incentive or motivating factor beyond being asked?* <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
-- **Game phases:** none beyond the game's own structure
-- **Game facets:**
-  - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
-  - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-game-objects">game objects</a>, <a href="vocabulary.html#facet-stimulus-type-text">text</a>
-  - Task I/O device: <a href="vocabulary.html#facet-task-io-device-writing-device">writing device</a>
-  - Trial structure: <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self paced trials</a>
-  - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
-- **Settings:** <a href="vocabulary.html#setting-number-of-rules">number of rules</a>
-- **Material:** Four cards showing one side each (such as A, B, 2, 7) and a conditional rule, abstract or framed as a social contract.
+- Does: Participants see four cards showing one side each and a conditional rule (if P then Q). They select which cards must be turned over to test the rule.
+- Game type: <a href="vocabulary.html#game-solve-problem">Solve a puzzle</a>
+- Incentive: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
+- Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
+- Task I/O device: <a href="vocabulary.html#facet-task-io-device-writing-device">writing device</a>
+- Trial structure: <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self paced trials</a>
+- Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
+- Settings: <a href="vocabulary.html#setting-number-of-rules">number of rules</a>
+- Material: Four cards showing one side each (such as A, B, 2, 7) and a conditional rule, abstract or framed as a social contract.
 
-## Inclusion test
+An experiment is an instance of the task when it has the base form, varies at least
+one of the variables and records at least one of the measures below.
 
-An experiment is an instance of this task when its procedure matches, it manipulates at
-least one of the listed variables, and it records at least one of the listed measures.
+- Varies:
+  - Rule content (abstract vs. deontic/social contract)
+  - Rule polarity
+  - Number of rules
+  - Thematic context
+  - Task type (rule discovery by proposing triples)
+- Measures:
+  - Proportion selecting logically correct cards (P and not-Q)
+  - Error patterns
+  - Facilitation from social-contract framing
 
-```{list-table}
-:widths: 15 85
-:header-rows: 0
+## Cognitive processes
 
-* - **Procedure**
-  - 1. Participants see four cards showing one side each and a conditional rule (if P then Q).
-    2. They select which cards must be turned over to test the rule.
-* - **Manipulations**
-  - - Rule content (abstract vs. deontic/social contract)
-    - Rule polarity
-    - Number of rules
-    - Thematic context
-    - Task type (rule discovery by proposing triples)
-* - **Measurements**
-  - - Proportion selecting logically correct cards (P and not-Q)
-    - Error patterns
-    - Facilitation from social-contract framing
-```
+Every variation of the task is designed to engage:
 
-## Versions
+- [Deductive reasoning](../processes/reasoning_and_problem_solving.md#hed-deductive-reasoning)
+- [Hypothesis testing](../processes/reasoning_and_problem_solving.md#hed-hypothesis-testing)
+- [Social perception](../processes/social_cognition_and_strategic_social_choice.md#hed-social-perception)
 
-Named ways of running the base form with the same job: another sense, material or
-device, or a named instrument. Each states only what differs from the base form and
-inherits the rest; a named instrument may differ in name only. A paper's task is
-compared with the base form or a variant, never with a version.
+Each variation lists the further processes it engages.
+
+## Variations
+
+The forms of the task that studies use, each described in full.
 
 ```{list-table}
-:widths: 22 33 15 30
+:widths: 20 40 40
 :header-rows: 1
 
-* - Name
-  - What differs
-  - Processes added
-  - Note
-* - Social Contract Versions
-
-    `hedvar_wason_selection__social_contract_versions`
-  - social aspect: <a href="vocabulary.html#facet-social-aspect-social-stimuli">social stimuli</a>
-  - -
+* - Variation
+  - Description
+  - Variation differences
+* - <span id="variation-social-contract-versions"></span>Social Contract Versions
   - The rule is a benefit-for-requirement exchange and the participant looks for cheaters.
-* - Wason 2-4-6 Task (Related)
-
-    `hedvar_wason_selection__wason_2_4_6_task_related`
-  - stimulus type: <a href="vocabulary.html#facet-stimulus-type-numbers">numbers</a>; feedback: <a href="vocabulary.html#facet-feedback-trial-feedback">trial feedback</a>
-  - [Inductive reasoning](../processes/reasoning_and_problem_solving.md#hed-inductive-reasoning)
+  - - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-game-objects">game objects</a>, <a href="vocabulary.html#facet-stimulus-type-text">text</a>
+    - Social aspect: <a href="vocabulary.html#facet-social-aspect-social-stimuli">social stimuli</a>
+* - <span id="variation-wason-2-4-6-task-related"></span>Wason 2-4-6 Task (Related)
   - A different rule-discovery task: the participant proposes number triples, is told whether each fits a hidden rule, and finally states the rule.
+  - - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-numbers">numbers</a>
+    - Feedback: <a href="vocabulary.html#facet-feedback-trial-feedback">trial feedback</a>
+    - Also engages: [Inductive reasoning](../processes/reasoning_and_problem_solving.md#hed-inductive-reasoning)
+* - <span id="variation-wason-selection-task-original-form"></span>Wason Selection Task, original form
+  - Provisional record of the form the task record described before 2026-12-12; its name and description are still to be written.
+  - - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-game-objects">game objects</a>, <a href="vocabulary.html#facet-stimulus-type-text">text</a>
 ```
 
 ## Cognitive processes

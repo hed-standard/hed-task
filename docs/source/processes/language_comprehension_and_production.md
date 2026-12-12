@@ -131,7 +131,7 @@ Assembly of phonological representations during language production.
 
 Visual processing of written text, integrating orthography, phonology, and meaning.
 
-**Tasks that engage this process:** [Lexical Decision Task](../tasks/hedtsk_lexical_decision.md), [Sentence Comprehension Task](../tasks/hedtsk_sentence_comprehension.md), [Stroop Color-Word Task](../tasks/hedtsk_stroop_color_word.md)
+**Tasks that engage this process:** [Lexical Decision Task](../tasks/hedtsk_lexical_decision.md), [Sentence Comprehension Task](../tasks/hedtsk_sentence_comprehension.md), [Stroop Task](../tasks/hedtsk_stroop.md)
 
 **Fundamental references**
 
@@ -184,7 +184,7 @@ Access and integration of word and phrase meaning, indexed by the N400.
 
 Integration of lexical, syntactic, and semantic information to derive sentence meaning.
 
-**Tasks that engage this process:** [Sentence Comprehension Task](../tasks/hedtsk_sentence_comprehension.md), [Take Questionnaire Task](../tasks/hedtsk_take_questionnaire.md)
+**Tasks that engage this process:** [Operation Span Task](../tasks/hedtsk_operation_span.md), [Sentence Comprehension Task](../tasks/hedtsk_sentence_comprehension.md), [Take Questionnaire Task](../tasks/hedtsk_take_questionnaire.md)
 
 **Fundamental references**
 
@@ -201,7 +201,7 @@ Integration of lexical, syntactic, and semantic information to derive sentence m
 
 Extraction of linguistic content from the acoustic speech signal, including phoneme categorization, word segmentation, and prosodic processing.
 
-**Tasks that engage this process:** [Phonological Awareness Task](../tasks/hedtsk_phonological_awareness.md)
+**Tasks that engage this process:** [Affective Priming Task](../tasks/hedtsk_affective_priming.md), [Auditory Masking Task](../tasks/hedtsk_auditory_masking.md), [Autobiographical Memory Task](../tasks/hedtsk_autobiographical_memory.md), [Imitation-Inhibition Task](../tasks/hedtsk_imitation_inhibition.md), [Lexical Decision Task](../tasks/hedtsk_lexical_decision.md), [Mismatch Negativity Task](../tasks/hedtsk_mismatch_negativity.md), [N-Back Task](../tasks/hedtsk_n_back.md), [Paired Associates Learning Task](../tasks/hedtsk_paired_associates_learning.md), [Phonological Awareness Task](../tasks/hedtsk_phonological_awareness.md), [Rapid Serial Visual Presentation Task](../tasks/hedtsk_rapid_serial_visual_presentation.md), [Self-Paced Reading Task](../tasks/hedtsk_self_paced_reading.md), [Semantic Priming Task](../tasks/hedtsk_semantic_priming.md), [Social Incentive Delay Task](../tasks/hedtsk_social_incentive_delay.md), [Sternberg Item Recognition Task](../tasks/hedtsk_sternberg_item_recognition.md), [Take Questionnaire Task](../tasks/hedtsk_take_questionnaire.md)
 
 **Fundamental references**
 
@@ -218,7 +218,7 @@ Extraction of linguistic content from the acoustic speech signal, including phon
 
 Planning and articulation of spoken output; the motor component of articulation is covered under vocal-motor control in Motor Preparation, Timing, and Execution.
 
-**Tasks that engage this process:** [Picture Naming Task](../tasks/hedtsk_picture_naming.md), [Picture-Word Interference Task](../tasks/hedtsk_picture_word_interference.md), [Verb Generation Task](../tasks/hedtsk_verb_generation.md)
+**Tasks that engage this process:** [Affective Priming Task](../tasks/hedtsk_affective_priming.md), [Digit Symbol Substitution Task](../tasks/hedtsk_digit_symbol_substitution.md), [Phonological Awareness Task](../tasks/hedtsk_phonological_awareness.md), [Picture Naming Task](../tasks/hedtsk_picture_naming.md), [Picture-Word Interference Task](../tasks/hedtsk_picture_word_interference.md), [Trail Making Task](../tasks/hedtsk_trail_making.md), [Verb Generation Task](../tasks/hedtsk_verb_generation.md)
 
 **Fundamental references**
 

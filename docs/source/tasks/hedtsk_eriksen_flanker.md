@@ -1,125 +1,99 @@
 (hedtsk_eriksen_flanker)=
 # Eriksen Flanker Task
 
-**HED task ID:** `hedtsk_eriksen_flanker`
-
 **Family:** [Conflict and interference tasks](families/conflict_and_interference.md)
 
 **Also known as:** Flanker, Flanker Task
 
-A central target flanked by congruent or incongruent distractors; RT and error differences index selective attention and conflict resolution.
-
-## Description
-
 The Eriksen Flanker Task measures selective attention and the ability to inhibit responses to irrelevant flanking stimuli. Participants view a brief display of five items arranged horizontally, with a central target flanked by two non-target items on each side. The central target requires a specific response, while flanking items may be congruent (same response), incongruent (opposite response), or neutral. Participants respond via speeded button press while ignoring flankers. The flanker compatibility effect (slowed RT and increased errors on incongruent trials) indexes the degree of response competition and the efficiency of attentional filtering.
 
-## Game model
+## Base form
 
-The base form of the task, the one the inclusion test defines, as a game, in the terms
-of the [game vocabulary](vocabulary.md). [The task model](../task_model.md) explains the
-parts. A variant states only what it changes.
+What every variation of the task has. The terms of the game are defined in the
+[game vocabulary](vocabulary.md).
 
-- **Game type:** <a href="vocabulary.html#game-respond-to-rule">Respond under a rule</a> (`respond_to_rule`)
-- **Game rules:** the answers that differ from the defaults of the game type
-  - *What competes with the correct response?* <a href="vocabulary.html#rule-respond-to-rule-competitor-neighbouring-items">neighbouring items</a>
-- **Game motivators:**
-  - *Is there an incentive or motivating factor beyond being asked?* <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
-- **Game phases:** none beyond the game's own structure
-- **Game facets:**
-  - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
-  - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
-  - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>, <a href="vocabulary.html#facet-trial-structure-deadline-trials">deadline trials</a>
-  - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
-- **Settings:** <a href="vocabulary.html#setting-proportion-congruent">proportion congruent</a>, <a href="vocabulary.html#setting-spatial-separation">spatial separation</a>
-- **Material:** A row of five items, a central arrow or letter between flankers that call for the same response, the opposite response or neither.
+- Does: Participants identify a central target (arrow or letter) flanked by congruent, incongruent, or neutral distractors.
+- Game type: <a href="vocabulary.html#game-respond-to-rule">Respond under a rule</a>
+- Competitor: <a href="vocabulary.html#rule-respond-to-rule-competitor-neighbouring-items">neighbouring items</a>
+- Response demand: Depends on the variation
+- Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-classify">classify</a>
+- Rule source: <a href="vocabulary.html#rule-respond-to-rule-rule-source-instructed">instructed</a>
+- Rule stability: <a href="vocabulary.html#rule-respond-to-rule-rule-stability-fixed">fixed</a>
+- Stream: <a href="vocabulary.html#rule-respond-to-rule-stream-discrete-trials">discrete trials</a>
+- Target stimulus rate: <a href="vocabulary.html#rule-respond-to-rule-target-stimulus-rate-frequent">frequent</a>
+- Incentive: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
+- Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
+- Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
+- Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>, <a href="vocabulary.html#facet-trial-structure-deadline-trials">deadline trials</a>
+- Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
+- Settings: <a href="vocabulary.html#setting-proportion-congruent">proportion congruent</a>, <a href="vocabulary.html#setting-spatial-separation">spatial separation</a>
+- Material: A row of five items, a central arrow or letter between flankers that call for the same response, the opposite response or neither.
 
-## Inclusion test
+An experiment is an instance of the task when it has the base form, varies at least
+one of the variables and records at least one of the measures below.
 
-An experiment is an instance of this task when its procedure matches, it manipulates at
-least one of the listed variables, and it records at least one of the listed measures.
+- Varies:
+  - Flanker congruency
+  - Flanker-target distance
+  - Proportion congruent
+  - Response deadline
+  - Stimulus type (arrows, letters, color patches, digits, emotional faces or pictures)
+  - Added no-go signal on a minority of trials
+- Measures:
+  - RT and accuracy
+  - Congruency effect (incongruent - congruent RT)
+  - Delta plots (interference across RT distribution)
+  - Conflict adaptation (Gratton effect)
+
+## Cognitive processes
+
+Every variation of the task is designed to engage:
+
+- [Interference control](../processes/inhibitory_control_and_conflict_monitoring.md#hed-interference-control)
+- [Selective attention](../processes/selective_and_sustained_attention.md#hed-selective-attention)
+- [Conflict monitoring](../processes/inhibitory_control_and_conflict_monitoring.md#hed-conflict-monitoring)
+- [Response conflict](../processes/inhibitory_control_and_conflict_monitoring.md#hed-response-conflict)
+- [Response selection](../processes/motor_preparation_timing_and_execution.md#hed-response-selection)
+
+Each variation lists the further processes it engages.
+
+## Variations
+
+The forms of the task that studies use, each described in full.
 
 ```{list-table}
-:widths: 15 85
-:header-rows: 0
-
-* - **Procedure**
-  - Participants identify a central target (arrow or letter) flanked by congruent, incongruent, or neutral distractors.
-* - **Manipulations**
-  - - Flanker congruency
-    - Flanker-target distance
-    - Proportion congruent
-    - Response deadline
-    - Stimulus type (arrows, letters, color patches, digits, emotional faces or pictures)
-    - Added no-go signal on a minority of trials
-* - **Measurements**
-  - - RT and accuracy
-    - Congruency effect (incongruent - congruent RT)
-    - Delta plots (interference across RT distribution)
-    - Conflict adaptation (Gratton effect)
-```
-
-## Variants
-
-Attested forms of the task that change the participant's job: a rule, the phases, a
-second game combined in, or a change the vocabulary cannot yet code (said in the note).
-Each states only what differs from the base form above and inherits the rest. The
-identifier is `hedvar_<task>__<variant>`.
-
-```{list-table}
-:widths: 22 33 15 30
+:widths: 20 40 40
 :header-rows: 1
 
-* - Name
-  - What differs
-  - Processes added
-  - Note
-* - Combined Flanker + Go/No-Go
-
-    `hedvar_eriksen_flanker__combined_flanker_go_no_go`
-  - response demand: <a href="vocabulary.html#rule-respond-to-rule-response-demand-withhold-on-some">withhold on some</a>
-  - [Response inhibition](../processes/inhibitory_control_and_conflict_monitoring.md#hed-response-inhibition)
-  - On a minority of trials a display feature signals that no response should be made, so responding is withheld under flanker conflict.
-```
-
-## Versions
-
-Named ways of running the base form with the same job: another sense, material or
-device, or a named instrument. Each states only what differs from the base form and
-inherits the rest; a named instrument may differ in name only. A paper's task is
-compared with the base form or a variant, never with a version.
-
-```{list-table}
-:widths: 22 33 15 30
-:header-rows: 1
-
-* - Name
-  - What differs
-  - Processes added
-  - Note
-* - Letter Flanker
-
-    `hedvar_eriksen_flanker__letter_flanker`
-  - stimulus type: <a href="vocabulary.html#facet-stimulus-type-letters">letters</a>
-  - -
-  - Letters replace arrows with an arbitrary letter-to-key mapping; the original 1974 form.
-* - Color Flanker
-
-    `hedvar_eriksen_flanker__color_flanker`
-  - stimulus type: <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>
-  - -
+* - Variation
+  - Description
+  - Variation differences
+* - <span id="variation-color-flanker"></span>Color Flanker
   - The response is to the color of a central patch while flanking patches share the color or carry the other response's color.
-* - Emotional Flanker
-
-    `hedvar_eriksen_flanker__emotional_flanker`
-  - stimulus type: <a href="vocabulary.html#facet-stimulus-type-faces">faces</a>, <a href="vocabulary.html#facet-stimulus-type-pictures">pictures</a>; emotional aspect: <a href="vocabulary.html#facet-emotional-aspect-emotional-stimuli">emotional stimuli</a>, <a href="vocabulary.html#facet-emotional-aspect-explicit-emotion-task">explicit emotion task</a>; social aspect: <a href="vocabulary.html#facet-social-aspect-social-stimuli">social stimuli</a>
-  - [Emotion recognition](../processes/emotion_perception_and_regulation.md#hed-emotion-recognition)
+  - - Response demand: <a href="vocabulary.html#rule-respond-to-rule-response-demand-always-respond">always respond</a>
+    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>
+* - <span id="variation-combined-flanker-go-no-go"></span>Combined Flanker + Go/No-Go
+  - On a minority of trials a display feature signals that no response should be made, so responding is withheld under flanker conflict.
+  - - Response demand: <a href="vocabulary.html#rule-respond-to-rule-response-demand-withhold-on-some">withhold on some</a>
+    - Also engages: [Response inhibition](../processes/inhibitory_control_and_conflict_monitoring.md#hed-response-inhibition)
+* - <span id="variation-emotional-flanker"></span>Emotional Flanker
   - The central item and flankers are expressive faces or pictures and the participant classifies the central emotion.
-* - Numerical Flanker
-
-    `hedvar_eriksen_flanker__numerical_flanker`
-  - stimulus type: <a href="vocabulary.html#facet-stimulus-type-numbers">numbers</a>
-  - -
+  - - Response demand: <a href="vocabulary.html#rule-respond-to-rule-response-demand-always-respond">always respond</a>
+    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-faces">faces</a>, <a href="vocabulary.html#facet-stimulus-type-pictures">pictures</a>
+    - Emotional aspect: <a href="vocabulary.html#facet-emotional-aspect-emotional-stimuli">emotional stimuli</a>, <a href="vocabulary.html#facet-emotional-aspect-explicit-emotion-task">explicit emotion task</a>
+    - Social aspect: <a href="vocabulary.html#facet-social-aspect-social-stimuli">social stimuli</a>
+    - Also engages: [Emotion recognition](../processes/emotion_perception_and_regulation.md#hed-emotion-recognition)
+* - <span id="variation-eriksen-flanker-task-original-form"></span>Eriksen Flanker Task, original form
+  - Provisional record of the form the task record described before 2026-12-12; its name and description are still to be written.
+  - - Response demand: <a href="vocabulary.html#rule-respond-to-rule-response-demand-always-respond">always respond</a>
+* - <span id="variation-letter-flanker"></span>Letter Flanker
+  - Letters replace arrows with an arbitrary letter-to-key mapping; the original 1974 form.
+  - - Response demand: <a href="vocabulary.html#rule-respond-to-rule-response-demand-always-respond">always respond</a>
+    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-letters">letters</a>
+* - <span id="variation-numerical-flanker"></span>Numerical Flanker
   - Digits replace arrows and the participant classifies the central digit against a boundary (larger or smaller than 5) while flanking digits fall on the same or the other side.
+  - - Response demand: <a href="vocabulary.html#rule-respond-to-rule-response-demand-always-respond">always respond</a>
+    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-numbers">numbers</a>
 ```
 
 ## Studies compared with this task
@@ -165,4 +139,17 @@ This task is designed to engage the following processes:
 - Cognitive Atlas: [Eriksen flanker task](https://www.cognitiveatlas.org/task/id/tsk_4a57abb949a4f)
 
 - CogPO: [Flanker Task Paradigm](http://www.wiki.cogpo.org/index.php?title=Flanker_Task_Paradigm)
+
+### Datasets
+
+Datasets on [NEMAR](https://nemar.org) that run the task, from the task models of their papers:
+
+- ERP CORE: [10.82901/nemar.nm000132](https://doi.org/10.82901/nemar.nm000132)
+- Registered Replication Report of ERN/Pe Psychometrics: [10.82901/nemar.on004602](https://doi.org/10.82901/nemar.on004602)
+- Registered Report of ERN During Three Versions of a Flanker Task: [10.82901/nemar.on004883](https://doi.org/10.82901/nemar.on004883)
+- Registered Report of ERN During Three Versions of a Flanker Task: [10.82901/nemar.on004883](https://doi.org/10.82901/nemar.on004883)
+- Registered Report of ERN During Three Versions of a Flanker Task: [10.82901/nemar.on004883](https://doi.org/10.82901/nemar.on004883)
+- Cognitive Electrophysiology in Socioeconomic Context in Adulthood: [10.82901/nemar.on005863](https://doi.org/10.82901/nemar.on005863)
+- Cognitive Electrophysiology in Socioeconomic Context in Adulthood: An EEG dataset: [10.82901/nemar.on006018](https://doi.org/10.82901/nemar.on006018)
+- PURSUE LRP/ERN Flanker: [10.82901/nemar.on007139](https://doi.org/10.82901/nemar.on007139)
 

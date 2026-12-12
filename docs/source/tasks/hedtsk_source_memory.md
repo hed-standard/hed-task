@@ -1,129 +1,111 @@
 (hedtsk_source_memory)=
 # Source Memory Task
 
-**HED task ID:** `hedtsk_source_memory`
-
 **Family:** [Recall and recognition memory tests](families/recall_and_recognition.md)
 
 **Also known as:** Source Monitoring Task, Reality Monitoring Task, Context Memory Task, Source Judgment Task
 
-After studying items presented in distinct contexts (speaker, location, modality, time), participants judge each item's encoding source; source accuracy dissociates contextual recollection from item familiarity.
-
-## Description
-
 Source memory tests assess the ability to remember the contextual details of an encoding episode - not just whether an item was encountered (item memory) but where, when, how, or from whom it was learned. In the standard paradigm, items are presented under two or more source conditions (e.g., spoken by a male vs. female voice; shown on the left vs. right of the screen; read vs. imagined). At test, participants first make an old/new recognition judgment, then indicate the source of each recognized item. Source accuracy (correct source attributions conditional on item recognition) is the primary measure, dissociating recollection-based contextual retrieval from familiarity-based item recognition. Johnson's source monitoring framework (Johnson, Hashtroudi, & Lindsay, 1993) distinguishes external source monitoring (which person said it), internal source monitoring (did I do it or imagine it), and reality monitoring (internal vs. external origin). Source memory failures underlie false memories, eyewitness misattributions, and confabulation. The paradigm recruits prefrontal cortex (especially right and medial PFC for monitoring) and hippocampus (binding items to contexts), with a characteristic dissociation from item memory in aging and frontal lesion patients.
 
-## Game model
+## Base form
 
-The base form of the task, the one the inclusion test defines, as a game, in the terms
-of the [game vocabulary](vocabulary.md). [The task model](../task_model.md) explains the
-parts. A variant states only what it changes.
+What every variation of the task has. The terms of the game are defined in the
+[game vocabulary](vocabulary.md).
 
-- **Game type:** <a href="vocabulary.html#game-study-then-test">Study, then be tested</a> (`study_then_test`)
-- **Game rules:** the answers that differ from the defaults of the game type
-  - *What is studied?* <a href="vocabulary.html#rule-study-then-test-studied-material-items-with-context">items with context</a>
-  - *What form does the test take?* <a href="vocabulary.html#rule-study-then-test-test-form-source-attribution">source attribution</a>
-- **Game motivators:**
-  - *Is there an incentive or motivating factor beyond being asked?* <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
-- **Game phases:** none beyond the game's own structure
-- **Game facets:**
-  - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>, <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>
-  - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-words">words</a>
-  - Task I/O device: <a href="vocabulary.html#facet-task-io-device-headphones">headphones</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
-  - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
-  - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
-- **Settings:** <a href="vocabulary.html#setting-number-of-alternatives">number of alternatives</a>, <a href="vocabulary.html#setting-stimulus-similarity">stimulus similarity</a>
-- **Material:** Studied items presented under two or more sources, such as a male or a female voice or the left or the right of the screen.
+- Does: Items are studied under two or more contextually distinct source conditions. At test, participants recognize studied items and judge the source (context) in which each item was encoded.
+- Game type: <a href="vocabulary.html#game-study-then-test">Study, then be tested</a>
+- Cycles: Depends on the variation
+- Interval filler: <a href="vocabulary.html#rule-study-then-test-interval-filler-nothing">nothing</a>
+- Study and test: <a href="vocabulary.html#rule-study-then-test-study-and-test-separate">separate</a>
+- Retention interval: <a href="vocabulary.html#rule-study-then-test-retention-interval-minutes">minutes</a>
+- Studied material: <a href="vocabulary.html#rule-study-then-test-studied-material-items-with-context">items with context</a>
+- Study instruction: <a href="vocabulary.html#rule-study-then-test-study-instruction-remember-all">remember all</a>
+- Study job: Depends on the variation
+- Test form: <a href="vocabulary.html#rule-study-then-test-test-form-source-attribution">source attribution</a>
+- Incentive: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
+- Stimulus type: <a href="vocabulary.html#facet-stimulus-type-words">words</a>
+- Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
+- Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
+- Settings: <a href="vocabulary.html#setting-number-of-alternatives">number of alternatives</a>, <a href="vocabulary.html#setting-stimulus-similarity">stimulus similarity</a>
+- Material: Studied items presented under two or more sources, such as a male or a female voice or the left or the right of the screen.
 
-## Inclusion test
+An experiment is an instance of the task when it has the base form, varies at least
+one of the variables and records at least one of the measures below.
 
-An experiment is an instance of this task when its procedure matches, it manipulates at
-least one of the listed variables, and it records at least one of the listed measures.
+- Varies:
+  - Source type (voice, spatial location, temporal position, modality, cognitive operation)
+  - Number of sources (2, 3, or more)
+  - Encoding depth
+  - Source similarity (easy-to-discriminate vs. similar sources)
+  - Response format (forced-choice source vs. source confidence rating)
+- Measures:
+  - Source accuracy (proportion of recognized items with correct source attribution)
+  - Source d' (signal detection)
+  - Item-source conditional analysis
+  - Remember/know x source interaction
+  - Source attribution errors (systematic misattributions)
+  - PFC and hippocampal activation differences
+
+## Cognitive processes
+
+Every variation of the task is designed to engage:
+
+- [Source memory](../processes/long_term_memory.md#hed-source-memory)
+- [Retrieval](../processes/long_term_memory.md#hed-retrieval)
+- [Recollection](../processes/long_term_memory.md#hed-recollection)
+- [Familiarity](../processes/long_term_memory.md#hed-familiarity)
+- [Self-monitoring](../processes/awareness_agency_and_metacognition.md#hed-self-monitoring)
+
+Each variation lists the further processes it engages.
+
+## Variations
+
+The forms of the task that studies use, each described in full.
 
 ```{list-table}
-:widths: 15 85
-:header-rows: 0
-
-* - **Procedure**
-  - 1. Items are studied under two or more contextually distinct source conditions.
-    2. At test, participants recognize studied items and judge the source (context) in which each item was encoded.
-* - **Manipulations**
-  - - Source type (voice, spatial location, temporal position, modality, cognitive operation)
-    - Number of sources (2, 3, or more)
-    - Encoding depth
-    - Source similarity (easy-to-discriminate vs. similar sources)
-    - Response format (forced-choice source vs. source confidence rating)
-* - **Measurements**
-  - - Source accuracy (proportion of recognized items with correct source attribution)
-    - Source d' (signal detection)
-    - Item-source conditional analysis
-    - remember/know x source interaction
-    - Source attribution errors (systematic misattributions)
-    - PFC and hippocampal activation differences
-```
-
-## Variants
-
-Attested forms of the task that change the participant's job: a rule, the phases, a
-second game combined in, or a change the vocabulary cannot yet code (said in the note).
-Each states only what differs from the base form above and inherits the rest. The
-identifier is `hedvar_<task>__<variant>`.
-
-```{list-table}
-:widths: 22 33 15 30
+:widths: 20 40 40
 :header-rows: 1
 
-* - Name
-  - What differs
-  - Processes added
-  - Note
-* - Temporal Source Monitoring
-
-    `hedvar_source_memory__temporal_source_monitoring`
-  - cycles: <a href="vocabulary.html#rule-study-then-test-cycles-repeated-lists">repeated lists</a>
-  - -
-  - Items are studied in two or more separate lists or sessions and the participant reports which list or session each came from, so the study phase must itself be repeated lists.
-* - Reality Monitoring
-
-    `hedvar_source_memory__reality_monitoring`
-  - named form
-  - -
-  - Some items are perceived and others are generated by the participant (for example completed from a word stem), and the test asks which was which.
-* - Internal Source Monitoring
-
-    `hedvar_source_memory__internal_source_monitoring`
-  - named form
-  - -
-  - All items are generated by the participant in one of two ways (said aloud or only thought, written or only imagined), and the test asks which way each was produced.
-* - Encoding Task Source Monitoring
-
-    `hedvar_source_memory__encoding_task_source_monitoring`
-  - study job: <a href="vocabulary.html#rule-study-then-test-study-job-incidental-judgment">incidental judgment</a>
-  - -
+* - Variation
+  - Description
+  - Variation differences
+* - <span id="variation-encoding-task-source-monitoring"></span>Encoding Task Source Monitoring
   - Each item is studied under one of two judgments (pleasantness, letter count) and the test asks which judgment was made.
-```
-
-## Versions
-
-Named ways of running the base form with the same job: another sense, material or
-device, or a named instrument. Each states only what differs from the base form and
-inherits the rest; a named instrument may differ in name only. A paper's task is
-compared with the base form or a variant, never with a version.
-
-```{list-table}
-:widths: 22 33 15 30
-:header-rows: 1
-
-* - Name
-  - What differs
-  - Processes added
-  - Note
-* - Spatial Source Monitoring
-
-    `hedvar_source_memory__spatial_source_monitoring`
-  - stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>; task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>
-  - [Spatial memory](../processes/spatial_cognition_and_navigation.md#hed-spatial-memory)
+  - - Cycles: <a href="vocabulary.html#rule-study-then-test-cycles-one">one</a>
+    - Study job: <a href="vocabulary.html#rule-study-then-test-study-job-incidental-judgment">incidental judgment</a>
+    - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>, <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>
+    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-headphones">headphones</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
+* - <span id="variation-internal-source-monitoring"></span>Internal Source Monitoring
+  - All items are generated by the participant in one of two ways (said aloud or only thought, written or only imagined), and the test asks which way each was produced.
+  - - Cycles: <a href="vocabulary.html#rule-study-then-test-cycles-one">one</a>
+    - Study job: <a href="vocabulary.html#rule-study-then-test-study-job-view">view</a>
+    - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>, <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>
+    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-headphones">headphones</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
+* - <span id="variation-reality-monitoring"></span>Reality Monitoring
+  - Some items are perceived and others are generated by the participant (for example completed from a word stem), and the test asks which was which.
+  - - Cycles: <a href="vocabulary.html#rule-study-then-test-cycles-one">one</a>
+    - Study job: <a href="vocabulary.html#rule-study-then-test-study-job-view">view</a>
+    - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>, <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>
+    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-headphones">headphones</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
+* - <span id="variation-source-memory-task-original-form"></span>Source Memory Task, original form
+  - Provisional record of the form the task record described before 2026-12-12; its name and description are still to be written.
+  - - Cycles: <a href="vocabulary.html#rule-study-then-test-cycles-one">one</a>
+    - Study job: <a href="vocabulary.html#rule-study-then-test-study-job-view">view</a>
+    - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>, <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>
+    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-headphones">headphones</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
+* - <span id="variation-spatial-source-monitoring"></span>Spatial Source Monitoring
   - Each item is studied at one of several screen positions or places and the participant reports where it was.
+  - - Cycles: <a href="vocabulary.html#rule-study-then-test-cycles-one">one</a>
+    - Study job: <a href="vocabulary.html#rule-study-then-test-study-job-view">view</a>
+    - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
+    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>
+    - Also engages: [Spatial memory](../processes/spatial_cognition_and_navigation.md#hed-spatial-memory)
+* - <span id="variation-temporal-source-monitoring"></span>Temporal Source Monitoring
+  - Items are studied in two or more separate lists or sessions and the participant reports which list or session each came from, so the study phase must itself be repeated lists.
+  - - Cycles: <a href="vocabulary.html#rule-study-then-test-cycles-repeated-lists">repeated lists</a>
+    - Study job: <a href="vocabulary.html#rule-study-then-test-study-job-view">view</a>
+    - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>, <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>
+    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-headphones">headphones</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
 ```
 
 ## Studies compared with this task

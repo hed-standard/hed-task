@@ -1,125 +1,98 @@
 (hedtsk_emotion_regulation)=
 # Emotion Regulation Task
 
-**HED task ID:** `hedtsk_emotion_regulation`
-
 **Family:** [Emotion elicitation and regulation tasks](families/emotion.md)
 
 **Also known as:** Cognitive Reappraisal Task, ER Task
 
-View affective images under instructions to reappraise or passively view; self-reported affect, physiological responses, and neural activity index emotion regulation ability.
-
-## Description
-
 Participants view emotionally evocative stimuli (typically IAPS images) and are instructed to either passively view them ("look" condition) or regulate their emotional response using cognitive reappraisal (e.g., reinterpreting a car accident as a movie scene). After each trial, participants rate their emotional experience. Reappraisal successfully reduces subjective negative affect and modulates neural activity: it increases dorsolateral and ventrolateral PFC activation while decreasing amygdala activation, demonstrating top-down prefrontal regulation of emotion generation systems.
 
-## Game model
+## Base form
 
-The base form of the task, the one the inclusion test defines, as a game, in the terms
-of the [game vocabulary](vocabulary.md). [The task model](../task_model.md) explains the
-parts. A variant states only what it changes.
+What every variation of the task has. The terms of the game are defined in the
+[game vocabulary](vocabulary.md).
 
-- **Game type:** <a href="vocabulary.html#game-experience-passively">Experience passively</a> (`experience_passively`)
-- **Game rules:** the answers that differ from the defaults of the game type
-  - *What is the player told to do while it runs?* <a href="vocabulary.html#rule-experience-passively-instruction-regulate">regulate</a>
-- **Game motivators:**
-  - *Is there an incentive or motivating factor beyond being asked?* <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
-- **Game phases:** none beyond the game's own structure
-- **Game facets:**
-  - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
-  - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-pictures">pictures</a>
-  - Emotional aspect: <a href="vocabulary.html#facet-emotional-aspect-regulation-instruction">regulation instruction</a>, <a href="vocabulary.html#facet-emotional-aspect-explicit-emotion-task">explicit emotion task</a>, <a href="vocabulary.html#facet-emotional-aspect-emotional-stimuli">emotional stimuli</a>
-  - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
-  - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
-  - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
-- **Material:** Emotionally evocative photographs, typically from the IAPS, of negative or positive valence.
+- Does: Participants view emotionally evocative images and are instructed to regulate their emotional response using a specified strategy (e.g., cognitive reappraisal, suppression, or distraction) or to simply attend.
+- Game type: <a href="vocabulary.html#game-experience-passively">Experience passively</a>
+- Instruction: Depends on the variation
+- Report after: <a href="vocabulary.html#rule-experience-passively-report-after-rating">rating</a>
+- Incentive: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
+- Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
+- Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
+- Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
+- Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
+- Material: Emotionally evocative photographs, typically from the IAPS, of negative or positive valence.
 
-## Inclusion test
+An experiment is an instance of the task when it has the base form, varies at least
+one of the variables and records at least one of the measures below.
 
-An experiment is an instance of this task when its procedure matches, it manipulates at
-least one of the listed variables, and it records at least one of the listed measures.
+- Varies:
+  - Regulation strategy (reappraise, distance, suppress, distract, accept, attend)
+  - Image valence (negative, positive)
+  - Regulation timing (before vs. during viewing)
+  - Exposure control (choice or early termination vs. assigned exposure)
+  - Regulation instruction (none vs. explicit)
+- Measures:
+  - Self-reported affect (valence, arousal)
+  - Physiological responses (SCR, corrugator EMG, startle)
+  - FMRI prefrontal-amygdala modulation
+  - ERP (LPP reduction)
 
-```{list-table}
-:widths: 15 85
-:header-rows: 0
+## Cognitive processes
 
-* - **Procedure**
-  - Participants view emotionally evocative images and are instructed to regulate their emotional response using a specified strategy (e.g., cognitive reappraisal, suppression, or distraction) or to simply attend.
-* - **Manipulations**
-  - - Regulation strategy (reappraise, distance, suppress, distract, accept, attend)
-    - Image valence (negative, positive)
-    - Regulation timing (before vs. during viewing)
-    - Exposure control (choice or early termination vs. assigned exposure)
-    - Regulation instruction (none vs. explicit)
-* - **Measurements**
-  - - Self-reported affect (valence, arousal)
-    - Physiological responses (SCR, corrugator EMG, startle)
-    - fMRI prefrontal-amygdala modulation
-    - ERP (LPP reduction)
-```
+Every variation of the task is designed to engage:
 
-## Variants
+- [Emotion regulation](../processes/emotion_perception_and_regulation.md#hed-emotion-regulation)
+- [Cognitive reappraisal](../processes/emotion_perception_and_regulation.md#hed-cognitive-reappraisal)
+- [Expressive suppression](../processes/emotion_perception_and_regulation.md#hed-expressive-suppression)
+- [Emotion recognition](../processes/emotion_perception_and_regulation.md#hed-emotion-recognition)
+- [Executive attention](../processes/inhibitory_control_and_conflict_monitoring.md#hed-executive-attention)
 
-Attested forms of the task that change the participant's job: a rule, the phases, a
-second game combined in, or a change the vocabulary cannot yet code (said in the note).
-Each states only what differs from the base form above and inherits the rest. The
-identifier is `hedvar_<task>__<variant>`.
+Each variation lists the further processes it engages.
+
+## Variations
+
+The forms of the task that studies use, each described in full.
 
 ```{list-table}
-:widths: 22 33 15 30
+:widths: 20 40 40
 :header-rows: 1
 
-* - Name
-  - What differs
-  - Processes added
-  - Note
-* - Distraction/Attentional Deployment
-
-    `hedvar_emotion_regulation__distraction_attentional_deployment`
-  - combined with: <a href="vocabulary.html#how-throughout">throughout</a>, <a href="vocabulary.html#game-respond-to-rule">respond to rule</a> (An arithmetic or letter task is done during viewing)
-  - [Divided attention](../processes/selective_and_sustained_attention.md#hed-divided-attention)
+* - Variation
+  - Description
+  - Variation differences
+* - <span id="variation-distraction-attentional-deployment"></span>Distraction/Attentional Deployment
   - A second task (mental arithmetic or letter memory) runs while the picture is on screen, so regulation works through the competing task rather than an instruction about the picture.
-* - Up-Regulation
-
-    `hedvar_emotion_regulation__up_regulation`
-  - named form
-  - -
-  - The participant is told to make the feeling stronger rather than weaker.
-* - Implicit Emotion Regulation
-
-    `hedvar_emotion_regulation__implicit_emotion_regulation`
-  - emotional aspect: <a href="vocabulary.html#facet-emotional-aspect-emotional-stimuli">emotional stimuli</a>, <a href="vocabulary.html#facet-emotional-aspect-explicit-emotion-task">explicit emotion task</a>; instruction: <a href="vocabulary.html#rule-experience-passively-instruction-none">none</a>
-  - -
-  - No regulation instruction is given; regulation is inferred from responses after a self-control prime or from spontaneous recovery.
-```
-
-## Versions
-
-Named ways of running the base form with the same job: another sense, material or
-device, or a named instrument. Each states only what differs from the base form and
-inherits the rest; a named instrument may differ in name only. A paper's task is
-compared with the base form or a variant, never with a version.
-
-```{list-table}
-:widths: 22 33 15 30
-:header-rows: 1
-
-* - Name
-  - What differs
-  - Processes added
-  - Note
-* - Expressive Suppression
-
-    `hedvar_emotion_regulation__expressive_suppression`
-  - stimulus type: <a href="vocabulary.html#facet-stimulus-type-pictures">pictures</a>, <a href="vocabulary.html#facet-stimulus-type-video">video</a>
-  - -
+  - - Instruction: <a href="vocabulary.html#rule-experience-passively-instruction-regulate">regulate</a>
+    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-pictures">pictures</a>
+    - Emotional aspect: <a href="vocabulary.html#facet-emotional-aspect-regulation-instruction">regulation instruction</a>, <a href="vocabulary.html#facet-emotional-aspect-explicit-emotion-task">explicit emotion task</a>, <a href="vocabulary.html#facet-emotional-aspect-emotional-stimuli">emotional stimuli</a>
+    - Combined with: <a href="vocabulary.html#how-throughout">throughout</a>, <a href="vocabulary.html#game-respond-to-rule">respond to rule</a> (An arithmetic or letter task is done during viewing)
+    - Also engages: [Divided attention](../processes/selective_and_sustained_attention.md#hed-divided-attention)
+* - <span id="variation-emotion-regulation-task-original-form"></span>Emotion Regulation Task, original form
+  - Provisional record of the form the task record described before 2026-12-12; its name and description are still to be written.
+  - - Instruction: <a href="vocabulary.html#rule-experience-passively-instruction-regulate">regulate</a>
+    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-pictures">pictures</a>
+    - Emotional aspect: <a href="vocabulary.html#facet-emotional-aspect-regulation-instruction">regulation instruction</a>, <a href="vocabulary.html#facet-emotional-aspect-explicit-emotion-task">explicit emotion task</a>, <a href="vocabulary.html#facet-emotional-aspect-emotional-stimuli">emotional stimuli</a>
+* - <span id="variation-expressive-suppression"></span>Expressive Suppression
   - The instruction is to keep face and body still while viewing a picture or film clip.
-* - Situation Selection/Modification
-
-    `hedvar_emotion_regulation__situation_selection_modification`
-  - stimulus type: <a href="vocabulary.html#facet-stimulus-type-pictures">pictures</a>, <a href="vocabulary.html#facet-stimulus-type-video">video</a>
-  - -
+  - - Instruction: <a href="vocabulary.html#rule-experience-passively-instruction-regulate">regulate</a>
+    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-pictures">pictures</a>, <a href="vocabulary.html#facet-stimulus-type-video">video</a>
+    - Emotional aspect: <a href="vocabulary.html#facet-emotional-aspect-regulation-instruction">regulation instruction</a>, <a href="vocabulary.html#facet-emotional-aspect-explicit-emotion-task">explicit emotion task</a>, <a href="vocabulary.html#facet-emotional-aspect-emotional-stimuli">emotional stimuli</a>
+* - <span id="variation-implicit-emotion-regulation"></span>Implicit Emotion Regulation
+  - No regulation instruction is given; regulation is inferred from responses after a self-control prime or from spontaneous recovery.
+  - - Instruction: <a href="vocabulary.html#rule-experience-passively-instruction-none">none</a>
+    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-pictures">pictures</a>
+    - Emotional aspect: <a href="vocabulary.html#facet-emotional-aspect-emotional-stimuli">emotional stimuli</a>, <a href="vocabulary.html#facet-emotional-aspect-explicit-emotion-task">explicit emotion task</a>
+* - <span id="variation-situation-selection-modification"></span>Situation Selection/Modification
   - The participant chooses which picture or clip to be exposed to or ends a clip early, so regulation happens through choice over exposure rather than through a stance toward a stimulus already present.
+  - - Instruction: <a href="vocabulary.html#rule-experience-passively-instruction-regulate">regulate</a>
+    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-pictures">pictures</a>, <a href="vocabulary.html#facet-stimulus-type-video">video</a>
+    - Emotional aspect: <a href="vocabulary.html#facet-emotional-aspect-regulation-instruction">regulation instruction</a>, <a href="vocabulary.html#facet-emotional-aspect-explicit-emotion-task">explicit emotion task</a>, <a href="vocabulary.html#facet-emotional-aspect-emotional-stimuli">emotional stimuli</a>
+* - <span id="variation-up-regulation"></span>Up-Regulation
+  - The participant is told to make the feeling stronger rather than weaker.
+  - - Instruction: <a href="vocabulary.html#rule-experience-passively-instruction-regulate">regulate</a>
+    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-pictures">pictures</a>
+    - Emotional aspect: <a href="vocabulary.html#facet-emotional-aspect-regulation-instruction">regulation instruction</a>, <a href="vocabulary.html#facet-emotional-aspect-explicit-emotion-task">explicit emotion task</a>, <a href="vocabulary.html#facet-emotional-aspect-emotional-stimuli">emotional stimuli</a>
 ```
 
 ## Studies compared with this task
@@ -153,4 +126,11 @@ This task is designed to engage the following processes:
 ## External links
 
 - Cognitive Atlas: [Emotion Regulation Task](https://www.cognitiveatlas.org/task/id/trm_56bbea82c12bb)
+
+### Datasets
+
+Datasets on [NEMAR](https://nemar.org) that run the task, from the task models of their papers:
+
+- Targeted Neuromodulation of the Left Dorsolateral Prefrontal Cortex Alleviates Altered Affective Response Evaluation in Lonely Individuals: [10.82901/nemar.on006861](https://doi.org/10.82901/nemar.on006861)
+- Discrepancy between self-report and neurophysiological markers of socio-affective responses in lonely individuals: [10.82901/nemar.on006866](https://doi.org/10.82901/nemar.on006866)
 

@@ -1,99 +1,84 @@
 (hedtsk_face_processing)=
 # Face Processing Task
 
-**HED task ID:** `hedtsk_face_processing`
-
 **Family:** [Perceptual judgment and psychophysics tasks](families/perceptual_judgment.md)
 
 **Also known as:** FFA Localizer, Face Localizer
 
-Blocked or event-related presentation of faces vs. objects (or scrambled faces) to localize face-selective cortical regions (FFA, OFA, pSTS).
-
-## Description
-
 The FFA Localizer presents alternating blocks of faces and non-face objects (houses, cars, scrambled images) while participants perform passive viewing or a simple task (one-back matching, gender judgment). The contrast of faces > objects identifies face-selective regions, particularly the fusiform face area (FFA) in ventral temporal cortex. The task provides an individually-defined localizer for face-selective cortex and has been fundamental to understanding the neural basis of face perception and the question of domain-specific processing modules.
 
-## Game model
+## Base form
 
-The base form of the task, the one the inclusion test defines, as a game, in the terms
-of the [game vocabulary](vocabulary.md). [The task model](../task_model.md) explains the
-parts. A variant states only what it changes.
+What every variation of the task has. The terms of the game are defined in the
+[game vocabulary](vocabulary.md).
 
-- **Game type:** <a href="vocabulary.html#game-experience-passively">Experience passively</a> (`experience_passively`)
-- **Game rules:** the answers that differ from the defaults of the game type
-  - *Is anything asked afterwards?* <a href="vocabulary.html#rule-experience-passively-report-after-none">none</a>
-- **Game motivators:**
-  - *Is there an incentive or motivating factor beyond being asked?* <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
-- **Game phases:** none beyond the game's own structure
-- **Game facets:**
-  - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
-  - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-pictures">pictures</a>, <a href="vocabulary.html#facet-stimulus-type-faces">faces</a>
-  - Social aspect: <a href="vocabulary.html#facet-social-aspect-social-stimuli">social stimuli</a>
-  - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
-  - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>, <a href="vocabulary.html#facet-trial-structure-blocked-trials">blocked trials</a>
-  - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
-- **Settings:** <a href="vocabulary.html#setting-block-duration">block duration</a>
-- **Material:** Blocks of face photographs alternating with blocks of non-face objects such as houses, cars or scrambled images.
-- **Combined with:** <a href="vocabulary.html#how-throughout">throughout</a>, <a href="vocabulary.html#game-respond-to-rule">respond to rule</a> (A repetition-detection job is done on the items while they are viewed)
+- Does: Blocks of faces alternate with blocks of non-face objects (houses, scrambled images) while participants perform a simple repetition-detection task. The contrast localizes face-selective cortex.
+- Game type: <a href="vocabulary.html#game-experience-passively">Experience passively</a>
+- Instruction: <a href="vocabulary.html#rule-experience-passively-instruction-attend">attend</a>
+- Report after: <a href="vocabulary.html#rule-experience-passively-report-after-none">none</a>
+- Incentive: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
+- Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
+- Social aspect: <a href="vocabulary.html#facet-social-aspect-social-stimuli">social stimuli</a>
+- Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
+- Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
+- Settings: <a href="vocabulary.html#setting-block-duration">block duration</a>
+- Combined with: <a href="vocabulary.html#how-throughout">throughout</a>, <a href="vocabulary.html#game-respond-to-rule">respond to rule</a> (A repetition-detection job is done on the items while they are viewed)
+- Material: Blocks of face photographs alternating with blocks of non-face objects such as houses, cars or scrambled images.
 
-## Inclusion test
+An experiment is an instance of the task when it has the base form, varies at least
+one of the variables and records at least one of the measures below.
 
-An experiment is an instance of this task when its procedure matches, it manipulates at
-least one of the listed variables, and it records at least one of the listed measures.
+- Varies:
+  - Stimulus category (faces, objects, scrambled, scenes, inverted faces, face parts)
+  - Block duration
+  - Task (1-back, passive viewing)
+  - Stimulus format (dynamic video vs. still photograph)
+  - Identity repetition between faces (adaptation)
+  - Face familiarity (known or famous vs. unknown)
+- Measures:
+  - FMRI contrast (faces > objects) identifying FFA, OFA, STS
+  - Extent and magnitude of face-selective activation
+  - Lateralization index
 
-```{list-table}
-:widths: 15 85
-:header-rows: 0
+## Cognitive processes
 
-* - **Procedure**
-  - 1. Blocks of faces alternate with blocks of non-face objects (houses, scrambled images) while participants perform a simple repetition-detection task.
-    2. The contrast localizes face-selective cortex.
-* - **Manipulations**
-  - - Stimulus category (faces, objects, scrambled, scenes, inverted faces, face parts)
-    - Block duration
-    - Task (1-back, passive viewing)
-    - Stimulus format (dynamic video vs. still photograph)
-    - Identity repetition between faces (adaptation)
-    - Face familiarity (known or famous vs. unknown)
-* - **Measurements**
-  - - fMRI contrast (faces > objects) identifying FFA, OFA, STS
-    - Extent and magnitude of face-selective activation
-    - Lateralization index
-```
+Every variation of the task is designed to engage:
 
-## Versions
+- [Face perception](../processes/face_and_object_perception.md#hed-face-perception)
+- [Visual object recognition](../processes/face_and_object_perception.md#hed-visual-object-recognition)
+- [Visual perception](../processes/face_and_object_perception.md#hed-visual-perception)
 
-Named ways of running the base form with the same job: another sense, material or
-device, or a named instrument. Each states only what differs from the base form and
-inherits the rest; a named instrument may differ in name only. A paper's task is
-compared with the base form or a variant, never with a version.
+Each variation lists the further processes it engages.
+
+## Variations
+
+The forms of the task that studies use, each described in full.
 
 ```{list-table}
-:widths: 22 33 15 30
+:widths: 20 40 40
 :header-rows: 1
 
-* - Name
-  - What differs
-  - Processes added
-  - Note
-* - Dynamic Face Localizer
-
-    `hedvar_face_processing__dynamic_face_localizer`
-  - stimulus type: <a href="vocabulary.html#facet-stimulus-type-faces">faces</a>, <a href="vocabulary.html#facet-stimulus-type-video">video</a>
-  - -
+* - Variation
+  - Description
+  - Variation differences
+* - <span id="variation-dynamic-face-localizer"></span>Dynamic Face Localizer
   - Short video clips of moving faces and moving objects replace still photographs.
-* - Identity Adaptation
-
-    `hedvar_face_processing__identity_adaptation`
-  - trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>, <a href="vocabulary.html#facet-trial-structure-interleaved-trials">interleaved trials</a>
-  - [Face identity recognition](../processes/face_and_object_perception.md#hed-face-identity-recognition)
-  - Faces are shown in pairs or short runs in which identity repeats or changes trial by trial, and the response reduction to a repeat is the measure instead of a block contrast.
-* - Familiar vs. Unfamiliar Faces
-
-    `hedvar_face_processing__familiar_vs_unfamiliar_faces`
-  - named form
-  - [Face identity recognition](../processes/face_and_object_perception.md#hed-face-identity-recognition)
+  - - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-faces">faces</a>, <a href="vocabulary.html#facet-stimulus-type-video">video</a>
+    - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>, <a href="vocabulary.html#facet-trial-structure-blocked-trials">blocked trials</a>
+* - <span id="variation-face-processing-task-original-form"></span>Face Processing Task, original form
+  - Provisional record of the form the task record described before 2026-12-12; its name and description are still to be written.
+  - - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-pictures">pictures</a>, <a href="vocabulary.html#facet-stimulus-type-faces">faces</a>
+    - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>, <a href="vocabulary.html#facet-trial-structure-blocked-trials">blocked trials</a>
+* - <span id="variation-familiar-vs-unfamiliar-faces"></span>Familiar vs. Unfamiliar Faces
   - Some faces belong to people the participant knows or to famous people, and responses to known and unknown faces are compared.
+  - - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-pictures">pictures</a>, <a href="vocabulary.html#facet-stimulus-type-faces">faces</a>
+    - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>, <a href="vocabulary.html#facet-trial-structure-blocked-trials">blocked trials</a>
+    - Also engages: [Face identity recognition](../processes/face_and_object_perception.md#hed-face-identity-recognition)
+* - <span id="variation-identity-adaptation"></span>Identity Adaptation
+  - Faces are shown in pairs or short runs in which identity repeats or changes trial by trial, and the response reduction to a repeat is the measure instead of a block contrast.
+  - - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-pictures">pictures</a>, <a href="vocabulary.html#facet-stimulus-type-faces">faces</a>
+    - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>, <a href="vocabulary.html#facet-trial-structure-interleaved-trials">interleaved trials</a>
+    - Also engages: [Face identity recognition](../processes/face_and_object_perception.md#hed-face-identity-recognition)
 ```
 
 ## Studies compared with this task
@@ -126,4 +111,13 @@ This task is designed to engage the following processes:
 ## External links
 
 - CogPO: [Face Monitor or Discrimination Paradigm](http://www.wiki.cogpo.org/index.php?title=Face_Monitor_or_Discrimination_Paradigm) (close match)
+
+### Datasets
+
+Datasets on [NEMAR](https://nemar.org) that run the task, from the task models of their papers:
+
+- ERP CORE: [10.82901/nemar.nm000132](https://doi.org/10.82901/nemar.nm000132)
+- s500-literature-164: Face-selective SEEG across the ventral occipito-temporal cortex in 140 participants, fast periodic visual stimulation (Jacques et al., 2025) (derivative): [10.82901/nemar.nm000487](https://doi.org/10.82901/nemar.nm000487)
+- Face processing MEEG dataset with HED annotation: [10.82901/nemar.on003645](https://doi.org/10.82901/nemar.on003645)
+- PURSUE N170 Face Perception: [10.82901/nemar.on007096](https://doi.org/10.82901/nemar.on007096)
 

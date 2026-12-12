@@ -1,120 +1,89 @@
 (hedtsk_two_stage_decision)=
 # Two-Stage Decision Task
 
-**HED task ID:** `hedtsk_two_stage_decision`
-
 **Family:** [Conditioning, reinforcement and implicit learning tasks](families/conditioning_and_reinforcement.md)
 
 **Also known as:** Two-Step Task, Daw Task, MB/MF Task
 
-Sequential two-choice task with probabilistic transitions to second-stage states and drifting rewards; choice patterns dissociate model-based from model-free control.
-
-## Description
-
 Participants make two sequential choices per trial. The first-stage choice leads (with fixed transition probabilities - 70% common, 30% rare) to one of two second-stage states, each containing its own pair of options. Second-stage options yield rewards with slowly drifting probabilities. Daw et al. (2011) designed this task to dissociate model-based reinforcement learning (using knowledge of the transition structure to plan) from model-free reinforcement learning (repeating previously rewarded actions regardless of transition type). The diagnostic signature is the interaction between reward and transition type on subsequent first-stage choices: model-based agents show opposite stay/switch patterns after common vs. rare transitions, while model-free agents show the same pattern regardless of transition type.
 
-## Game model
+## Base form
 
-The base form of the task, the one the inclusion test defines, as a game, in the terms
-of the [game vocabulary](vocabulary.md). [The task model](../task_model.md) explains the
-parts. A variant states only what it changes.
+What every variation of the task has. The terms of the game are defined in the
+[game vocabulary](vocabulary.md).
 
-- **Game type:** <a href="vocabulary.html#game-choose-for-payoff">Choose for a payoff</a> (`choose_for_payoff`)
-- **Game rules:** the answers that differ from the defaults of the game type
-  - *What is traded against what?* <a href="vocabulary.html#rule-choose-for-payoff-tradeoff-explore-vs-exploit">explore vs exploit</a>
-  - *Does what pays change?* <a href="vocabulary.html#rule-choose-for-payoff-contingency-stability-drifting">drifting</a>
-- **Game motivators:**
-  - *Is there an incentive or motivating factor beyond being asked?* <a href="vocabulary.html#motivator-incentive-outcome">outcome</a>
-  - *Can the player gain, lose, or both?* <a href="vocabulary.html#motivator-sign-gain">gain</a>
-  - *What earns the outcome, as the task is presented to the player?* <a href="vocabulary.html#motivator-earned-by-choice">choice</a>
-  - *What is the outcome?* <a href="vocabulary.html#motivator-what-money">money</a>
-  - *Is the outcome real?* <a href="vocabulary.html#motivator-real-paid">paid</a>
-- **Game phases:** none beyond the game's own structure
-- **Game facets:**
-  - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
-  - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-value-amounts">value amounts</a>, <a href="vocabulary.html#facet-stimulus-type-symbols">symbols</a>
-  - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
-  - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
-  - Feedback: <a href="vocabulary.html#facet-feedback-trial-feedback">trial feedback</a>
-  - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
-- **Settings:** <a href="vocabulary.html#setting-reward-magnitude">reward magnitude</a>
-- **Material:** A pair of first-stage options leading by common (70%) or rare (30%) transitions to one of two second-stage pairs whose reward probabilities drift slowly.
+- Does: First stage: choose between two options that lead probabilistically (70/30) to one of two second-stage choice sets. Second stage: choose between two options with drifting reward probabilities. This separates model-based from model-free learning. Optional: After learning, the reward in one second-stage state is declared worthless and first-stage choice is retested.
+- Game type: <a href="vocabulary.html#game-choose-for-payoff">Choose for a payoff</a>
+- Contingency stability: <a href="vocabulary.html#rule-choose-for-payoff-contingency-stability-drifting">drifting</a>
+- Option set: <a href="vocabulary.html#rule-choose-for-payoff-option-set-k-hidden-outcome">k hidden outcome</a>
+- Outcome knowledge: <a href="vocabulary.html#rule-choose-for-payoff-outcome-knowledge-experienced">experienced</a>
+- Tradeoff: <a href="vocabulary.html#rule-choose-for-payoff-tradeoff-explore-vs-exploit">explore vs exploit</a>
+- Incentive: <a href="vocabulary.html#motivator-incentive-outcome">outcome</a>
+- Sign: <a href="vocabulary.html#motivator-sign-gain">gain</a>
+- Earned by: <a href="vocabulary.html#motivator-earned-by-choice">choice</a>
+- What: <a href="vocabulary.html#motivator-what-money">money</a>
+- Real: <a href="vocabulary.html#motivator-real-paid">paid</a>
+- Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
+- Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
+- Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
+- Feedback: <a href="vocabulary.html#facet-feedback-trial-feedback">trial feedback</a>
+- Settings: <a href="vocabulary.html#setting-reward-magnitude">reward magnitude</a>
+- Material: A pair of first-stage options leading by common (70%) or rare (30%) transitions to one of two second-stage pairs whose reward probabilities drift slowly.
 
-## Inclusion test
+An experiment is an instance of the task when it has the base form, varies at least
+one of the variables and records at least one of the measures below.
 
-An experiment is an instance of this task when its procedure matches, it manipulates at
-least one of the listed variables, and it records at least one of the listed measures.
+- Varies:
+  - Transition structure (common vs. rare)
+  - Reward probability drift rate
+  - Reward magnitude
+  - Simplified version (fewer trials or options, cover story)
+- Measures:
+  - Stay probability as a function of previous trial outcome x transition type
+  - Model-based index
+  - Computational model fits (hybrid MB/MF learning rates, mixing weight)
 
-```{list-table}
-:widths: 15 85
-:header-rows: 0
+## Cognitive processes
 
-* - **Procedure**
-  - 1. First stage: choose between two options that lead probabilistically (70/30) to one of two second-stage choice sets.
-    2. Second stage: choose between two options with drifting reward probabilities.
-    3. This separates model-based from model-free learning.
-    4. Optional: After learning, the reward in one second-stage state is declared worthless and first-stage choice is retested.
-* - **Manipulations**
-  - - Transition structure (common vs. rare)
-    - Reward probability drift rate
-    - Reward magnitude
-    - Simplified version (fewer trials or options, cover story)
-* - **Measurements**
-  - - Stay probability as a function of previous trial outcome x transition type
-    - Model-based index
-    - Computational model fits (hybrid MB/MF learning rates, mixing weight)
-```
+Every variation of the task is designed to engage:
 
-## Variants
+- [Model-based learning](../processes/associative_learning_and_reinforcement.md#hed-model-based-learning)
+- [Model-free learning](../processes/associative_learning_and_reinforcement.md#hed-model-free-learning)
+- [Reinforcement learning](../processes/associative_learning_and_reinforcement.md#hed-reinforcement-learning)
+- [Reward prediction error](../processes/associative_learning_and_reinforcement.md#hed-reward-prediction-error)
+- [Value-based decision making](../processes/value_based_decision_making_under_risk_and_uncertainty.md#hed-value-based-decision-making)
 
-Attested forms of the task that change the participant's job: a rule, the phases, a
-second game combined in, or a change the vocabulary cannot yet code (said in the note).
-Each states only what differs from the base form above and inherits the rest. The
-identifier is `hedvar_<task>__<variant>`.
+Each variation lists the further processes it engages.
+
+## Variations
+
+The forms of the task that studies use, each described in full.
 
 ```{list-table}
-:widths: 22 33 15 30
+:widths: 20 40 40
 :header-rows: 1
 
-* - Name
-  - What differs
-  - Processes added
-  - Note
-* - Devaluation Manipulation
-
-    `hedvar_two_stage_decision__devaluation_manipulation`
-  - phases: <a href="vocabulary.html#phase-acquisition">acquisition</a>, <a href="vocabulary.html#phase-devaluation">devaluation</a>, <a href="vocabulary.html#phase-test">test</a>
-  - [Goal-directed behavior](../processes/associative_learning_and_reinforcement.md#hed-goal-directed-behavior)
+* - Variation
+  - Description
+  - Variation differences
+* - <span id="variation-devaluation-manipulation"></span>Devaluation Manipulation
   - After learning, the reward in one second-stage state is declared worthless and the first-stage choice is tested again.
-* - Two-Stage with Instructed Knowledge
-
-    `hedvar_two_stage_decision__two_stage_with_instructed_knowledge`
-  - named form
-  - -
-  - The transition probabilities are taught before the task, while the second-stage reward probabilities are still learned by experience.
-```
-
-## Versions
-
-Named ways of running the base form with the same job: another sense, material or
-device, or a named instrument. Each states only what differs from the base form and
-inherits the rest; a named instrument may differ in name only. A paper's task is
-compared with the base form or a variant, never with a version.
-
-```{list-table}
-:widths: 22 33 15 30
-:header-rows: 1
-
-* - Name
-  - What differs
-  - Processes added
-  - Note
-* - Shortened/Simplified Versions
-
-    `hedvar_two_stage_decision__shortened_simplified_versions`
-  - stimulus type: <a href="vocabulary.html#facet-stimulus-type-pictures">pictures</a>, <a href="vocabulary.html#facet-stimulus-type-value-amounts">value amounts</a>; population: <a href="vocabulary.html#facet-population-children">children</a>, <a href="vocabulary.html#facet-population-patients">patients</a>
-  - -
+  - - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-value-amounts">value amounts</a>, <a href="vocabulary.html#facet-stimulus-type-symbols">symbols</a>
+    - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
+    - Phases: <a href="vocabulary.html#phase-acquisition">acquisition</a>, <a href="vocabulary.html#phase-devaluation">devaluation</a>, <a href="vocabulary.html#phase-test">test</a>
+    - Also engages: [Goal-directed behavior](../processes/associative_learning_and_reinforcement.md#hed-goal-directed-behavior)
+* - <span id="variation-shortened-simplified-versions"></span>Shortened/Simplified Versions
   - Fewer trials, fewer options or a cover story (spaceships and planets) for children or patients; trial count is not a listed manipulation of this task.
+  - - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-pictures">pictures</a>, <a href="vocabulary.html#facet-stimulus-type-value-amounts">value amounts</a>
+    - Population: <a href="vocabulary.html#facet-population-children">children</a>, <a href="vocabulary.html#facet-population-patients">patients</a>
+* - <span id="variation-two-stage-decision-task-original-form"></span>Two-Stage Decision Task, original form
+  - Provisional record of the form the task record described before 2026-12-12; its name and description are still to be written.
+  - - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-value-amounts">value amounts</a>, <a href="vocabulary.html#facet-stimulus-type-symbols">symbols</a>
+    - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
+* - <span id="variation-two-stage-with-instructed-knowledge"></span>Two-Stage with Instructed Knowledge
+  - The transition probabilities are taught before the task, while the second-stage reward probabilities are still learned by experience.
+  - - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-value-amounts">value amounts</a>, <a href="vocabulary.html#facet-stimulus-type-symbols">symbols</a>
+    - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
 ```
 
 ## Studies compared with this task
@@ -147,4 +116,10 @@ This task is designed to engage the following processes:
 ## External links
 
 - Cognitive Atlas: [2-stage decision task](https://www.cognitiveatlas.org/task/id/trm_5667451917a34)
+
+### Datasets
+
+Datasets on [NEMAR](https://nemar.org) that run the task, from the task models of their papers:
+
+- planmemreplay: [10.82901/nemar.on004398](https://doi.org/10.82901/nemar.on004398)
 

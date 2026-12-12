@@ -64,6 +64,7 @@ from generators import (  # noqa: E402
     vocabulary_pages,
 )
 from generators.utils import load_json, primary_category, primary_family, read_tsv  # noqa: E402
+from paper_models import Vocabulary  # noqa: E402
 
 # Everything the generator owns, relative to docs/source/. Nothing outside this list is
 # ever deleted or written.
@@ -346,8 +347,12 @@ def check_game_records(tasks: list[dict], vocab: dict, process_ids: set[str], pr
         if motivators is None:
             problems.append(f"{tid}: motivators is missing")
         else:
+            # A required motivator may be stated by the task (all its forms share it) or by
+            # every one of its forms.
+            forms = t.get("variants") or [{}]
             for question in sorted(vocab["required_motivators"] - set(motivators)):
-                problems.append(f"{tid}: motivators {question} is missing")
+                if not all(question in (v.get("motivators") or {}) for v in forms):
+                    problems.append(f"{tid}: motivators {question} is missing")
         if "task_facets" not in t:
             problems.append(f"{tid}: task_facets is missing")
         _check_game_layer(tid, t, game_type, vocab, ctx, problems)
@@ -365,10 +370,6 @@ def check_game_records(tasks: list[dict], vocab: dict, process_ids: set[str], pr
                 problems.append(f"{label}: duplicate variant_id")
             seen_variant_ids.add(vid)
             _check_game_layer(label, v, game_type, vocab, ctx, problems, base=t)
-            if v.get("kind") == "version":
-                job = [k for k in ("rules", "motivators", "phases", "combined_with") if v.get(k)]
-                if job:
-                    problems.append(f"{label}: a version changes no part of the job, but it sets {', '.join(job)}")
             for pid in v.get("hed_process_ids") or []:
                 if pid not in process_ids:
                     problems.append(f"{label}: hed_process_ids names unknown process {pid!r}")
@@ -440,10 +441,14 @@ def validate_catalog(data_dir: Path, tasks: list[dict], proc_data: dict) -> None
         problems.append(f"category {cid}: no process is filed under it")
 
     # Derived fields must agree with their sources: a process's tasks[] with the tasks
-    # that name it, task_count with tasks[], and the category and header counts.
+    # that name it (in the base form or in any variation), task_count with tasks[], and the
+    # category and header counts.
     derived: dict[str, list[str]] = collections.defaultdict(list)
     for t in tasks:
-        for pid in t.get("hed_process_ids", []):
+        named = set(t.get("hed_process_ids", []))
+        for v in t.get("variants") or []:
+            named.update(v.get("hed_process_ids") or [])
+        for pid in named:
             derived[pid].append(t["hedtsk_id"])
     for p in processes:
         listed = [x["hedtsk_id"] for x in p.get("tasks", [])]
@@ -492,14 +497,16 @@ def validate_catalog(data_dir: Path, tasks: list[dict], proc_data: dict) -> None
     for cand, task_list in shared.items():
         print(f"  note: candidate {cand} is cited by {len(task_list)} tasks ({', '.join(task_list)}); consider promoting it")
 
-    # ASCII only, apart from letters in author names and published titles. The TSV
-    # tables have no such fields, so they are ASCII throughout; the Atlas tables are
-    # cleaned when src/build_atlas_maps.py writes them.
+    # ASCII only, apart from letters in author names and published titles. Of the TSV
+    # tables only mappings/nemar_datasets.tsv has such a field (the dataset titles); the
+    # others are ASCII throughout, and the Atlas tables are cleaned when
+    # src/build_atlas_maps.py writes them.
     _check_ascii("task_details.json", tasks, problems)
     _check_ascii("process_details.json", proc_data, problems)
     for tsv in sorted(data_dir.rglob("*.tsv")):
         for n, line in enumerate(tsv.read_text(encoding="utf-8").splitlines(), 1):
-            bad = sorted({c for c in line if ord(c) > 127})
+            titled = tsv.name == "nemar_datasets.tsv"
+            bad = sorted({c for c in line if ord(c) > 127 and not (titled and c.isalpha())})
             if bad:
                 chars = ", ".join(f"U+{ord(c):04X}" for c in bad)
                 problems.append(f"{tsv.relative_to(data_dir).as_posix()}:{n}: non-ASCII {chars}")
@@ -605,6 +612,13 @@ def main() -> None:
         row["cogpo_wiki_title"] = wiki_titles.get(row["cogpo_id"], "")
         cogpo_map[row["hedtsk_id"]] = row
 
+    # The NEMAR datasets linked to each catalog task, with their titles and DOIs.
+    dataset_info = {r["dataset_id"]: r for r in read_tsv(data_dir / "mappings" / "nemar_datasets.tsv")}
+    datasets: dict[str, list[dict]] = collections.defaultdict(list)
+    for row in read_tsv(data_dir / "mappings" / "nemar_task_to_hed.tsv"):
+        if row["hedtsk_id"]:
+            datasets[row["hedtsk_id"]].append({**dataset_info.get(row["dataset_id"], {}), **row})
+
     tasks_by_id: dict[str, dict] = {t["hedtsk_id"]: t for t in tasks}
     processes_by_id: dict[str, dict] = {p["process_id"]: p for p in processes}
 
@@ -625,14 +639,17 @@ def main() -> None:
         atlas_variant_map,
         game_defs,
         paper_pages.study_lines(paper_models),
+        Vocabulary(data_dir),
+        datasets,
     )
     total += n
     print(
-        f"  Wrote {n} task files (index, tasks_by_family, {len(families)} family pages, tasks_alphabetically, {len(tasks)} task pages)."
+        f"  Wrote {n} task files (index, tasks_by_family, {len(families)} family pages, tasks_alphabetically, "
+        f"by_base_task, {len(tasks)} task pages)."
     )
     n = vocabulary_pages.generate(docs_dir, data_dir, tasks)
     total += n
-    print(f"  Wrote {n} vocabulary files (vocabulary, by_game_type, by_facet).")
+    print(f"  Wrote {n} vocabulary files (vocabulary, by_facet).")
 
     print("Generating docs/source/processes/ ...")
     n = process_pages.generate(docs_dir, processes, categories, tasks_by_id)

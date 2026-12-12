@@ -1,127 +1,110 @@
 (hedtsk_old_new_recognition_memory)=
 # Old/New Recognition Memory Task
 
-**HED task ID:** `hedtsk_old_new_recognition_memory`
-
 **Family:** [Recall and recognition memory tests](families/recall_and_recognition.md)
 
 **Also known as:** Recognition Memory Test, Yes/No Recognition
 
-Studied items mixed with new lures at test; hit and false-alarm rates yield d' and can be decomposed into recollection and familiarity via ROC or remember/know.
-
-## Description
-
 Participants study a list of stimuli (words, pictures, or faces) during an encoding phase. In the test phase, they view a mixture of studied (old) and unstudied (new) items and make binary old/new recognition judgments. Performance is analyzed using signal detection measures (hits, false alarms, d') and can be further decomposed into familiarity-based (rapid, automatic) and recollection-based (slower, effortful) processes using confidence ratings or remember/know judgments. Neuroimaging consistently implicates the hippocampus, angular gyrus, and default mode network in successful recognition.
 
-## Game model
+## Base form
 
-The base form of the task, the one the inclusion test defines, as a game, in the terms
-of the [game vocabulary](vocabulary.md). [The task model](../task_model.md) explains the
-parts. A variant states only what it changes.
+What every variation of the task has. The terms of the game are defined in the
+[game vocabulary](vocabulary.md).
 
-- **Game type:** <a href="vocabulary.html#game-study-then-test">Study, then be tested</a> (`study_then_test`)
-- **Game rules:** the answers that differ from the defaults of the game type
-  - *What form does the test take?* <a href="vocabulary.html#rule-study-then-test-test-form-old-new">old new</a>
-- **Game motivators:**
-  - *Is there an incentive or motivating factor beyond being asked?* <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
-- **Game phases:** none beyond the game's own structure
-- **Game facets:**
-  - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
-  - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-words">words</a>
-  - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
-  - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>, <a href="vocabulary.html#facet-trial-structure-deadline-trials">deadline trials</a>
-  - Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
-- **Settings:** <a href="vocabulary.html#setting-list-length">list length</a>
-- **Material:** A studied list of words (or pictures or faces), and at test the studied items mixed with new ones.
+- Does: Participants study a list of items, then view a test list containing studied (old) items and unstudied (new) items and classify each as old or new. Optional: Items are studied in pairs and the old/new judgment is made on pairs, with rearranged pairs of studied items as lures.
+- Game type: <a href="vocabulary.html#game-study-then-test">Study, then be tested</a>
+- Cycles: <a href="vocabulary.html#rule-study-then-test-cycles-one">one</a>
+- Interval filler: <a href="vocabulary.html#rule-study-then-test-interval-filler-nothing">nothing</a>
+- Study and test: Depends on the variation
+- Retention interval: Depends on the variation
+- Studied material: Depends on the variation
+- Study instruction: <a href="vocabulary.html#rule-study-then-test-study-instruction-remember-all">remember all</a>
+- Study job: <a href="vocabulary.html#rule-study-then-test-study-job-view">view</a>
+- Test form: Depends on the variation
+- Incentive: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
+- Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
+- Stimulus type: <a href="vocabulary.html#facet-stimulus-type-words">words</a>
+- Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
+- Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>, <a href="vocabulary.html#facet-trial-structure-deadline-trials">deadline trials</a>
+- Population: <a href="vocabulary.html#facet-population-young-adults">young adults</a>
+- Settings: <a href="vocabulary.html#setting-list-length">list length</a>
+- Material: A studied list of words (or pictures or faces), and at test the studied items mixed with new ones.
 
-## Inclusion test
+An experiment is an instance of the task when it has the base form, varies at least
+one of the variables and records at least one of the measures below.
 
-An experiment is an instance of this task when its procedure matches, it manipulates at
-least one of the listed variables, and it records at least one of the listed measures.
+- Varies:
+  - Study list length
+  - Encoding depth (levels of processing)
+  - Retention interval
+  - Confidence judgment
+  - Response deadline
+  - Study and test structure (continuous vs. separate lists)
+- Measures:
+  - Hit rate
+  - False alarm rate
+  - D-prime (discriminability)
+  - Criterion (response bias)
+  - Confidence ratings
+  - ROC curves
+  - ERP old/new effects (FN400, LPC)
+  - RT
+
+## Cognitive processes
+
+Every variation of the task is designed to engage:
+
+- [Recognition](../processes/long_term_memory.md#hed-recognition)
+- [Recollection](../processes/long_term_memory.md#hed-recollection)
+- [Familiarity](../processes/long_term_memory.md#hed-familiarity)
+- [Encoding](../processes/long_term_memory.md#hed-encoding)
+- [Retrieval](../processes/long_term_memory.md#hed-retrieval)
+- [Episodic memory](../processes/long_term_memory.md#hed-episodic-memory)
+
+## Variations
+
+The forms of the task that studies use, each described in full.
 
 ```{list-table}
-:widths: 15 85
-:header-rows: 0
-
-* - **Procedure**
-  - 1. Participants study a list of items, then view a test list containing studied (old) items and unstudied (new) items and classify each as old or new.
-    2. Optional: Items are studied in pairs and the old/new judgment is made on pairs, with rearranged pairs of studied items as lures.
-* - **Manipulations**
-  - - Study list length
-    - Encoding depth (levels of processing)
-    - Retention interval
-    - Confidence judgment
-    - Response deadline
-    - Study and test structure (continuous vs. separate lists)
-* - **Measurements**
-  - - Hit rate
-    - False alarm rate
-    - d-prime (discriminability)
-    - Criterion (response bias)
-    - Confidence ratings
-    - ROC curves
-    - ERP old/new effects (FN400, LPC)
-    - RT
-```
-
-## Variants
-
-Attested forms of the task that change the participant's job: a rule, the phases, a
-second game combined in, or a change the vocabulary cannot yet code (said in the note).
-Each states only what differs from the base form above and inherits the rest. The
-identifier is `hedvar_<task>__<variant>`.
-
-```{list-table}
-:widths: 22 33 15 30
+:widths: 20 40 40
 :header-rows: 1
 
-* - Name
-  - What differs
-  - Processes added
-  - Note
-* - Associative Recognition
-
-    `hedvar_old_new_recognition_memory__associative_recognition`
-  - studied material: <a href="vocabulary.html#rule-study-then-test-studied-material-pairs">pairs</a>
-  - -
+* - Variation
+  - Description
+  - Variation differences
+* - <span id="variation-associative-recognition"></span>Associative Recognition
   - Items are studied in pairs and the old/new judgment is made on pairs, with rearranged pairs of studied items as lures.
-* - Forced-Choice Recognition
-
-    `hedvar_old_new_recognition_memory__forced_choice_recognition`
-  - test form: <a href="vocabulary.html#rule-study-then-test-test-form-forced-choice">forced choice</a>
-  - -
-  - Each test trial shows a studied item beside one or more new items and the participant picks the studied one.
-* - Continuous Recognition
-
-    `hedvar_old_new_recognition_memory__continuous_recognition`
+  - - Study and test: <a href="vocabulary.html#rule-study-then-test-study-and-test-separate">separate</a>
+    - Retention interval: <a href="vocabulary.html#rule-study-then-test-retention-interval-minutes">minutes</a>
+    - Studied material: <a href="vocabulary.html#rule-study-then-test-studied-material-pairs">pairs</a>
+    - Test form: <a href="vocabulary.html#rule-study-then-test-test-form-old-new">old new</a>
+* - <span id="variation-continuous-recognition"></span>Continuous Recognition
 
     Cognitive Atlas: [continuous recognition paradigm](https://www.cognitiveatlas.org/task/id/tsk_4a57abb9499c7)
-  - study and test: <a href="vocabulary.html#rule-study-then-test-study-and-test-merged">merged</a>; retention interval: <a href="vocabulary.html#rule-study-then-test-retention-interval-seconds">seconds</a>
-  - -
   - Study and test are merged into one stream in which every item is judged new or repeated, and an item may repeat again later.
-```
-
-## Versions
-
-Named ways of running the base form with the same job: another sense, material or
-device, or a named instrument. Each states only what differs from the base form and
-inherits the rest; a named instrument may differ in name only. A paper's task is
-compared with the base form or a variant, never with a version.
-
-```{list-table}
-:widths: 22 33 15 30
-:header-rows: 1
-
-* - Name
-  - What differs
-  - Processes added
-  - Note
-* - DRM (Deese-Roediger-McDermott) False Memory Variant
-
-    `hedvar_old_new_recognition_memory__drm_deese_roediger_mcdermott_false_memory_variant`
-  - named form
-  - -
+  - - Study and test: <a href="vocabulary.html#rule-study-then-test-study-and-test-merged">merged</a>
+    - Retention interval: <a href="vocabulary.html#rule-study-then-test-retention-interval-seconds">seconds</a>
+    - Studied material: <a href="vocabulary.html#rule-study-then-test-studied-material-items">items</a>
+    - Test form: <a href="vocabulary.html#rule-study-then-test-test-form-old-new">old new</a>
+* - <span id="variation-drm-deese-roediger-mcdermott-false-memory-variant"></span>DRM (Deese-Roediger-McDermott) False Memory Variant
   - Each study list is built from associates of one unpresented word, and that word is placed among the test items so its false-alarm rate can be measured.
+  - - Study and test: <a href="vocabulary.html#rule-study-then-test-study-and-test-separate">separate</a>
+    - Retention interval: <a href="vocabulary.html#rule-study-then-test-retention-interval-minutes">minutes</a>
+    - Studied material: <a href="vocabulary.html#rule-study-then-test-studied-material-items">items</a>
+    - Test form: <a href="vocabulary.html#rule-study-then-test-test-form-old-new">old new</a>
+* - <span id="variation-forced-choice-recognition"></span>Forced-Choice Recognition
+  - Each test trial shows a studied item beside one or more new items and the participant picks the studied one.
+  - - Study and test: <a href="vocabulary.html#rule-study-then-test-study-and-test-separate">separate</a>
+    - Retention interval: <a href="vocabulary.html#rule-study-then-test-retention-interval-minutes">minutes</a>
+    - Studied material: <a href="vocabulary.html#rule-study-then-test-studied-material-items">items</a>
+    - Test form: <a href="vocabulary.html#rule-study-then-test-test-form-forced-choice">forced choice</a>
+* - <span id="variation-old-new-recognition-memory-task-original-form"></span>Old/New Recognition Memory Task, original form
+  - Provisional record of the form the task record described before 2026-12-12; its name and description are still to be written.
+  - - Study and test: <a href="vocabulary.html#rule-study-then-test-study-and-test-separate">separate</a>
+    - Retention interval: <a href="vocabulary.html#rule-study-then-test-retention-interval-minutes">minutes</a>
+    - Studied material: <a href="vocabulary.html#rule-study-then-test-studied-material-items">items</a>
+    - Test form: <a href="vocabulary.html#rule-study-then-test-test-form-old-new">old new</a>
 ```
 
 ## Studies compared with this task
@@ -157,4 +140,10 @@ This task is designed to engage the following processes:
 - Cognitive Atlas: [recognition memory test](https://www.cognitiveatlas.org/task/id/tsk_4a57abb949d40)
 
 - CogPO: [Cued Explicit Recognition Paradigm](http://www.wiki.cogpo.org/index.php?title=Cued_Explicit_Recognition_Paradigm)
+
+### Datasets
+
+Datasets on [NEMAR](https://nemar.org) that run the task, from the task models of their papers:
+
+- Movie watching and recognition memory: depth-electrode macro iEEG from Keles et al. 2024 (DANDI 000623): [10.82901/nemar.nm000357](https://doi.org/10.82901/nemar.nm000357)
 
