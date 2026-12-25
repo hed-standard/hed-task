@@ -22,8 +22,8 @@ own anchor, which the task pages link to. The source files are
 | <span id="game-decide-together"></span>`decide_together` | Decide together | Two or more players settle one answer, choice or product between them by exchanging proposals, in talk or by signals. | No player has an outcome of their own: the result belongs to all of them, and what the result is, is settled in the exchange. If each player's part is fixed beforehand by a score, a beat or a rule and the others only set the timing, the game is Make a movement. If the moves set a separate outcome for each player, the game is Play an economic game. A person who does not act back is material, not a partner. A task with content of its own that is answered jointly, such as a list a group recalls together, keeps its own game as the main game and has Decide together as a combined game. |
 | <span id="game-solve-problem"></span>`solve_problem` | Solve a puzzle | The player works out an answer or a sequence of moves. | The answer has to be worked out; it cannot be read off the stimulus by a rule. |
 | <span id="game-produce-movement"></span>`produce_movement` | Make a movement | The player carries out or learns a movement pattern. | The movement is the point of the task, not a way to express a choice: the movement, or the brain activity that goes with it, is what is measured. |
-| <span id="game-imagine-action"></span>`imagine_action` | Imagine performing an action | On a cue, the player imagines performing an action - moving, speaking, or picturing a scene or an event - and makes no movement or sound. | The player imagines the action and makes no movement or sound; if the movement is really made, the game is Make a movement. The player imagines and does not work anything out; working out a sum or a count in the head is calculating, not imagining, and the game is Solve a puzzle. The player imagines on a cue each time; if one state is kept through the whole recording with no cues, the game is Hold a state. If the player is asked to describe or rate what the player imagined, the game is still Imagine performing an action, and the description or rating is recorded as an extra answer. |
-| <span id="game-experience-passively"></span>`experience_passively` | Experience passively | The player takes in what is presented without making a conscious judgment or choice about it; the player's reaction is measured rather than reported by the player. | No conscious judgment or choice about what is presented is asked while it runs, and no answer is scored against a correct one as a main measure. A report that was not announced may follow. When the player is told in advance that a judgment or report will be asked, at the end or on each item, the game is not Experience passively. A second job done meanwhile is a combined game. |
+| <span id="game-imagine-action"></span>`imagine_action` | Imagine performing an action | On a cue, the player imagines performing an action - moving, speaking, or picturing a scene or an event - and makes no movement or sound. | The player imagines the action and makes no movement or sound; if the movement is really made, the game is Make a movement. The player imagines and does not work anything out; working out a sum or a count in the head is calculating, not imagining, and the game is Solve a puzzle. The player usually imagines on a cue each time. Imagining that is kept up through a whole recording from one instruction, with no cue for each act, such as singing a song silently, is still Imagine performing an action; Hold a state covers only rest and fixation, where the player is given nothing to imagine or to attend to. If the player is asked to describe or rate what the player imagined, the game is still Imagine performing an action, and the description or rating is recorded as an extra answer. |
+| <span id="game-experience-passively"></span>`experience_passively` | Experience passively | The player takes in what is presented without making a conscious judgment or choice about it; the player's reaction is measured rather than reported by the player. | No conscious judgment or choice about what is presented is asked while it runs, and no answer is scored against a correct one as a main measure. A report that was not announced may follow. When the player is told in advance that a judgment or report will be asked, at the end or on each item, the game is not Experience passively. One case is left out of that rule: a rating asked only after a block or a run, about the block as a whole, with nothing asked item by item (the average pain of the stimuli of a block, how focused the player was), is an extra answer, and the game is still Experience passively. A second job done meanwhile is a combined game. |
 | <span id="game-undergo-conditioning"></span>`undergo_conditioning` | Undergo conditioning | The player is given a cue or a setting that is followed, time after time, by a pleasant or unpleasant event such as food or a shock, and comes to react to the cue as a sign that the event is coming; that reaction is measured rather than reported by the player. | The event comes whatever the player does. If the player can act to get the event or to avoid the event, the game is Choose for a payoff. There is always a cue or a setting that goes with the event; an event given with no cue is not this game. If the player is also asked for a rating, such as how likely the event is, the game is still Undergo conditioning, and the rating is recorded as an extra answer. |
 | <span id="game-navigate"></span>`navigate` | Find the way | The player moves through a space to reach a goal. | The path through the space is the measure. |
 | <span id="game-keep-control"></span>`keep_control` | Keep control | The player acts all the time to keep something on course or out of trouble, or to bring it to a target - a vehicle, a cursor, their own balance - as conditions change. | While control lasts the player acts without a break: what the player must do next comes from how things stand now, and the measure is how well control is kept, how the player reacts when it is disturbed, or whether a target is reached. The run may be unbroken or divided into trials. If there is a place to reach and the path is the measure it is Find the way; if a set movement is carried out or learned it is Make a movement; if each stimulus calls for one response under a rule it is Respond under a rule. The control is exercised by motor action; if something on a screen is driven by imagining, with no movement, it is Imagine performing an action. If the player plays a fast game or sport with several jobs going together, the game is Play an action game or sport. |
@@ -56,6 +56,7 @@ Rules of the game type `respond_to_rule`.
 | <span id="rule-respond-to-rule-competitor-preceding-prime"></span>`preceding_prime` | An item shown just before the target favours one response. |
 | <span id="rule-respond-to-rule-competitor-preceding-distractor"></span>`preceding_distractor` | An item shown just before the target, which the player must ignore, calls for none of the responses but can draw attention away (a masked threat word). |
 | <span id="rule-respond-to-rule-competitor-previous-rule"></span>`previous_rule` | The rule that was in force a moment ago still favours its own response. |
+| <span id="rule-respond-to-rule-competitor-salient-distractor"></span>`salient_distractor` | An item elsewhere in the display, as conspicuous as the target, calls for a different response (the square of the other colour in a search display with two colour singletons). Items next to the target are `neighbouring_items`; an item that calls for none of the responses is `distractor`. |
 
 <span id="rule-respond-to-rule-cue"></span>**Does a cue come before the target?** Rule `cue`, default `none`.
 
@@ -178,6 +179,8 @@ Rules of the game type `study_then_test`.
 | <span id="rule-study-then-test-studied-material-pairs"></span>`pairs` | Pairs of items to be linked. |
 | <span id="rule-study-then-test-studied-material-sequence-order"></span>`sequence_order` | A sequence whose order must be kept. |
 | <span id="rule-study-then-test-studied-material-items-with-context"></span>`items_with_context` | Items together with where or how each was presented. |
+| <span id="rule-study-then-test-studied-material-continuous-episode"></span>`continuous_episode` | One continuous story, talk or film, taken in as a whole. Words, pictures or sentences presented one at a time are `items`. |
+| <span id="rule-study-then-test-studied-material-sample-array"></span>`sample_array` | A display of several items at their places, held as a whole to be compared with a later display. |
 
 <span id="rule-study-then-test-study-instruction"></span>**What is the player told to remember?** Rule `study_instruction`, default `remember_all`.
 
@@ -185,6 +188,7 @@ Rules of the game type `study_then_test`.
 |---|---|
 | <span id="rule-study-then-test-study-instruction-remember-all"></span>`remember_all` | The player is told to remember everything presented. |
 | <span id="rule-study-then-test-study-instruction-remember-or-forget-by-cue"></span>`remember_or_forget_by_cue` | A cue after each item or list says whether to remember it or forget it. |
+| <span id="rule-study-then-test-study-instruction-remember-cued-subset"></span>`remember_cued_subset` | A cue given before or with the material says which part of the material to take in and remember - by place, by a feature or by source - and the rest is to be ignored. A cue after an item that says whether to remember or forget that item is `remember_or_forget_by_cue`. |
 
 <span id="rule-study-then-test-study-job"></span>**What does the player do while studying?** Rule `study_job`, default `view`.
 
@@ -206,6 +210,8 @@ Rules of the game type `study_then_test`.
 | <span id="rule-study-then-test-test-form-old-new-remember-know"></span>`old_new_remember_know` | Say whether each item was studied and, if so, whether it is remembered or only known. |
 | <span id="rule-study-then-test-test-form-same-changed"></span>`same_changed` | Say whether a display is the same as the one studied or has changed. |
 | <span id="rule-study-then-test-test-form-source-attribution"></span>`source_attribution` | Say where or how each item was studied. |
+| <span id="rule-study-then-test-test-form-content-question"></span>`content_question` | Answer a question about the content of the material: what happened, what was said, who did what. The answer may be open, yes or no, or picked from alternatives. Picking the studied item from a set is `forced_choice`, and saying whether an item was studied is `old_new`. |
+| <span id="rule-study-then-test-test-form-externalized-free-recall"></span>`externalized_free_recall` | Free recall in which the player says every word that comes to mind, including words the player believes to be wrong. |
 
 ### Recall from life
 
@@ -257,6 +263,7 @@ Rules of the game type `choose_for_payoff`.
 | <span id="rule-choose-for-payoff-option-set-one-option-with-stop"></span>`one_option_with_stop` | One option to keep taking until the player chooses to stop (pumping a balloon). |
 | <span id="rule-choose-for-payoff-option-set-two-stage"></span>`two_stage` | A first choice leads, with fixed probabilities, to one of several second-stage choices, and only the second choice pays; the value of the first depends on where it usually leads. |
 | <span id="rule-choose-for-payoff-option-set-stimulus-dependent"></span>`stimulus_dependent` | Which option is right depends on the stimulus shown on the trial (the card's color, shape or number; the category of the stimulus). |
+| <span id="rule-choose-for-payoff-option-set-equivalent-options"></span>`equivalent_options` | Two or more options whose outcomes are hidden until one is chosen and come from one schedule whichever is chosen, so that no option can be learned to pay more (doors, balloons or cards to guess). Options whose payoffs differ and are learned are `k_hidden_outcome`. |
 
 <span id="rule-choose-for-payoff-outcome-knowledge"></span>**How does the player learn what pays?** Rule `outcome_knowledge`, default `experienced`.
 
@@ -264,6 +271,7 @@ Rules of the game type `choose_for_payoff`.
 |---|---|
 | <span id="rule-choose-for-payoff-outcome-knowledge-experienced"></span>`experienced` | The player learns what an option pays by choosing it and seeing the outcome. |
 | <span id="rule-choose-for-payoff-outcome-knowledge-described"></span>`described` | The player is told what each option pays before choosing. |
+| <span id="rule-choose-for-payoff-outcome-knowledge-described-and-experienced"></span>`described_and_experienced` | The player is told part of what decides the payoffs (the amounts, or how options lead to outcomes) and learns the rest by choosing. |
 
 <span id="rule-choose-for-payoff-tradeoff"></span>**What is traded against what?** Rule `tradeoff`, default `amount_vs_risk`.
 
@@ -275,6 +283,7 @@ Rules of the game type `choose_for_payoff`.
 | <span id="rule-choose-for-payoff-tradeoff-probability-learning"></span>`probability_learning` | Learning which option pays most often. |
 | <span id="rule-choose-for-payoff-tradeoff-amount-vs-delay"></span>`amount_vs_delay` | A bigger reward against a longer wait. |
 | <span id="rule-choose-for-payoff-tradeoff-rule-learning"></span>`rule_learning` | Finding out from feedback which features of the stimulus decide which option is right. |
+| <span id="rule-choose-for-payoff-tradeoff-none"></span>`none` | Nothing is traded: the outcome does not depend on which option is chosen, and the design sets the outcome by a schedule (guessing which door hides the prize). |
 
 ### Play an economic game
 
@@ -735,6 +744,8 @@ What kind of thing is shown, played or delivered: words, faces, tones, pictures,
 | <span id="facet-stimulus-type-pain"></span>`pain` | A stimulus delivered to hurt, whatever produces it. | `Pain` Exact tag, under Somatic-attribute. |
 | <span id="facet-stimulus-type-imposed-movement"></span>`imposed_movement` | Movement imposed on the participant's body or on the surface that supports it: a push or pull, a tilt or rotation, a belt or platform that moves underfoot, a limb moved by a machine or by another person. What moves it is named by task_io_device. | No standard tag; catalog only. |
 | <span id="facet-stimulus-type-neuromodulation"></span>`neuromodulation` | Stimulation applied to the brain or a nerve directly, not through a sense organ: a magnetic pulse, a current through scalp or implanted electrodes, focused ultrasound. It may produce what the participant perceives or does, or disturb a brain region during the task. A current on the skin that is there to be felt is `electrical`. | No standard tag; catalog only. |
+| <span id="facet-stimulus-type-data-graphics"></span>`data_graphics` | A chart, plot, bar or gauge that shows numbers in graphic form: a pie chart of a share, a bar of accumulated earnings, a plot of the participant's own response force. | `Image` Nearest tag; HED has no item for a chart or a graph. |
+| <span id="facet-stimulus-type-bodily-signal"></span>`bodily_signal` | A signal from inside the participant's own body, such as the heartbeat, that the task asks the participant to attend to or to judge. | No standard tag; catalog only. The modality `somatic` says that the signal is felt through the body. |
 
 ### Emotional aspect
 
@@ -806,6 +817,7 @@ The equipment the task is delivered on and the response is collected through: th
 | <span id="facet-task-io-device-stationary-movement-device"></span>`stationary_movement_device` | A machine on which the participant walks, runs, climbs, pedals or rows while staying in one place: a treadmill, a stair stepper, an elliptical trainer, a stationary bicycle. It may be driven by a motor or moved by the participant, and it may also record the steps or the effort. | No standard tag for the device; when it is a treadmill, HED's On-treadmill says the participant is on one. |
 | <span id="facet-task-io-device-body-moving-device"></span>`body_moving_device` | A machine that moves, pushes or pulls the participant's body or a limb: a powered exoskeleton, a motion platform under the seat, cables or a platform that disturb balance, a robot arm that moves or resists the hand, a rotating chair. A machine on which the participant moves themselves is `stationary_movement_device`. | No standard tag for the class; a motion platform has HED's Motion-platform. |
 | <span id="facet-task-io-device-light-source"></span>`light_source` | A lamp, an LED or a flash unit whose light is itself the stimulus or signal, as against an image on a display: a flickering LED, a photic stimulation lamp, a coloured room light, a signal light on a panel. | No standard tag found for a lamp or LED as a device. |
+| <span id="facet-task-io-device-physiological-recording"></span>`physiological_recording` | Equipment that records a bodily signal the task depends on while the task runs, such as an electrocardiogram whose beats time the stimuli. A recording that the task does not use while it runs is a measurement and not a device of the task. | No standard tag; catalog only. |
 
 ### Trial structure
 
@@ -821,7 +833,8 @@ How the run of trials is delivered to the participant: one trial after another a
 | <span id="facet-trial-structure-deadline-trials"></span>`deadline_trials` | A response counts only if it comes within a set time; a later response is cut off, lost or marked as too slow. | No standard tag; catalog only. |
 | <span id="facet-trial-structure-blocked-trials"></span>`blocked_trials` | Each condition is run in its own block of trials. | No standard tag; catalog only (Time-block and Condition-variable mark runs in a dataset). |
 | <span id="facet-trial-structure-interleaved-trials"></span>`interleaved_trials` | Conditions are mixed trial by trial within a block. | No standard tag; catalog only. |
-| <span id="facet-trial-structure-adaptive-trials"></span>`adaptive_trials` | Difficulty changes with the participant's performance, as in a staircase. | No standard tag; catalog only. |
+| <span id="facet-trial-structure-adaptive-trials"></span>`adaptive_trials` | What is presented on a trial is set from the participant's earlier responses: difficulty that follows performance, as in a staircase, or a stimulus adjusted so that two answers stay equally likely. | No standard tag; catalog only. |
+| <span id="facet-trial-structure-graded-intensity-series"></span>`graded_intensity_series` | The intensity of the stimulus is stepped in one direction through a series, rising or falling, until a set level is reported by the participant or observed by the examiner (the method of limits). When each step depends on the last response, as in a staircase, the value is `adaptive_trials`. | No standard tag; catalog only. |
 
 ### Feedback
 
@@ -834,6 +847,7 @@ Whether the participant finds out how they did, and when. A task that gives no f
 | <span id="facet-feedback-trial-feedback"></span>`trial_feedback` | After each trial the participant is shown how it came out: right or wrong, what was won or lost, or what the system took their response to be. | `Feedback`, `Correct-action`, `Incorrect-action` Feedback is the exact tag; Correct-action or Incorrect-action is added when the feedback says right or wrong. |
 | <span id="facet-feedback-block-feedback"></span>`block_feedback` | A score or summary at the end of a run. | `Feedback` Exact tag; HED has no tag for the timing. |
 | <span id="facet-feedback-continuous-feedback"></span>`continuous_feedback` | A display that shows how the participant is doing while they act, updated all the time, such as a cursor or gauge driven by their brain activity or another body signal (neurofeedback, biofeedback) or a running score. | `Feedback` Exact tag; HED has no tag for the timing. |
+| <span id="facet-feedback-limit-warning"></span>`limit_warning` | A signal given only when performance crosses a set limit, and not after each trial: a message after three misses in a row, rumble-strip noise when a simulated vehicle leaves the road. | `Feedback` Feedback in general; HED has no tag for a signal given only at a limit. |
 
 ### Experimental environment
 
@@ -940,6 +954,8 @@ the task in one paper gives their values.
 | <span id="setting-target-size"></span>`target_size` | The size of the target, or of the zone the player must stay within: a target width, a lane, a beam, a distance to keep. |
 | <span id="setting-information-completeness"></span>`information_completeness` | How much of the information the choice depends on the player is given: all of it, or a share (a part of the odds masked, one player not told the size of the pot). |
 | <span id="setting-movement-amplitude"></span>`movement_amplitude` | How far the participant is to move: a reach distance, the distance between tap targets, a saccade amplitude, a joint angle, a step length. |
+| <span id="setting-stimulus-size"></span>`stimulus_size` | The size of a presented stimulus, as a visual angle or a physical extent. The size of a target to reach or of a zone to stay within is `target_size`. |
+| <span id="setting-target-duration"></span>`target_duration` | The length of time the player is asked to produce, to reproduce or to judge other lengths of time against. The timing of the trial is given by the other duration settings. |
 
 ## Answers
 

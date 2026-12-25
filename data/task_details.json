@@ -3332,7 +3332,6 @@
       "set_size"
     ],
     "candidates": [
-      "cand_study_then_test__studied_material__sample_array",
       "cand_setting__number_of_changes"
     ],
     "variants": [
@@ -3346,7 +3345,7 @@
           "interval_filler": "nothing",
           "study_and_test": "separate",
           "retention_interval": "seconds",
-          "studied_material": "items",
+          "studied_material": "sample_array",
           "study_instruction": "remember_all",
           "study_job": "view",
           "test_form": "same_changed"
@@ -3439,8 +3438,8 @@
           "interval_filler": "nothing",
           "study_and_test": "separate",
           "retention_interval": "seconds",
-          "studied_material": "items",
-          "study_instruction": "remember_or_forget_by_cue",
+          "studied_material": "sample_array",
+          "study_instruction": "remember_cued_subset",
           "study_job": "view",
           "test_form": "same_changed"
         },
@@ -12410,7 +12409,7 @@
           "studied_material": "items",
           "study_instruction": "remember_all",
           "study_job": "view",
-          "test_form": "free_recall"
+          "test_form": "externalized_free_recall"
         },
         "answers": [
           {
@@ -12451,9 +12450,6 @@
         "hed_process_ids": [
           "hed_semantic_processing",
           "hed_rehearsal"
-        ],
-        "candidates": [
-          "cand_study_then_test__test_form__externalized_free_recall"
         ]
       },
       {
@@ -33832,7 +33828,7 @@
           "studied_material": "items",
           "study_instruction": "remember_all",
           "study_job": "view",
-          "test_form": "forced_choice"
+          "test_form": "content_question"
         },
         "answers": [
           {
@@ -33868,9 +33864,6 @@
           "hed_reading",
           "hed_error_detection",
           "hed_conflict_monitoring"
-        ],
-        "candidates": [
-          "cand_study_then_test__test_form__content_question"
         ]
       },
       {
@@ -33886,7 +33879,7 @@
           "studied_material": "items",
           "study_instruction": "remember_all",
           "study_job": "view",
-          "test_form": "forced_choice"
+          "test_form": "content_question"
         },
         "answers": [
           {
@@ -33923,9 +33916,6 @@
           "hed_reading",
           "hed_error_detection",
           "hed_conflict_monitoring"
-        ],
-        "candidates": [
-          "cand_study_then_test__test_form__content_question"
         ]
       },
       {
@@ -33941,7 +33931,7 @@
           "studied_material": "items",
           "study_instruction": "remember_all",
           "study_job": "view",
-          "test_form": "forced_choice"
+          "test_form": "content_question"
         },
         "answers": [
           {
@@ -33976,9 +33966,6 @@
           "hed_semantic_processing",
           "hed_lexical_access",
           "hed_word_recognition"
-        ],
-        "candidates": [
-          "cand_study_then_test__test_form__content_question"
         ]
       },
       {
@@ -33994,7 +33981,7 @@
           "studied_material": "items",
           "study_instruction": "remember_all",
           "study_job": "view",
-          "test_form": "forced_choice"
+          "test_form": "content_question"
         },
         "answers": [
           {
@@ -34031,8 +34018,7 @@
           "hed_word_recognition"
         ],
         "candidates": [
-          "cand_uncaptured__self_paced_reading_task__cumulative_self_paced_reading",
-          "cand_study_then_test__test_form__content_question"
+          "cand_uncaptured__self_paced_reading_task__cumulative_self_paced_reading"
         ]
       },
       {
@@ -34048,7 +34034,7 @@
           "studied_material": "items",
           "study_instruction": "remember_all",
           "study_job": "view",
-          "test_form": "forced_choice"
+          "test_form": "content_question"
         },
         "answers": [
           {
@@ -34084,9 +34070,6 @@
           "hed_lexical_access",
           "hed_word_recognition",
           "hed_speech_perception"
-        ],
-        "candidates": [
-          "cand_study_then_test__test_form__content_question"
         ]
       }
     ],
@@ -35618,7 +35601,7 @@
           "study_and_test": "separate",
           "retention_interval": "seconds",
           "studied_material": "items",
-          "study_instruction": "remember_or_forget_by_cue",
+          "study_instruction": "remember_cued_subset",
           "study_job": "view",
           "test_form": "old_new"
         },
@@ -40538,7 +40521,7 @@
           "contingency_cue": "none",
           "contingency_stability": "drifting",
           "option_set": "two_stage",
-          "outcome_knowledge": "experienced",
+          "outcome_knowledge": "described_and_experienced",
           "tradeoff": "explore_vs_exploit"
         },
         "answers": [
@@ -40589,10 +40572,7 @@
             "trial_feedback"
           ]
         },
-        "material": "A pair of first-stage options leading by explained transition probabilities to second-stage pairs whose rewards must be learned.",
-        "candidates": [
-          "cand_choose_for_payoff__outcome_knowledge__mixed"
-        ]
+        "material": "A pair of first-stage options leading by explained transition probabilities to second-stage pairs whose rewards must be learned."
       }
     ],
     "source_task_numbers": [
@@ -49042,9 +49022,7 @@
     },
     "task_facets": {},
     "candidates": [
-      "cand_report_on_self__report_of__internal_bodily_event",
-      "cand_facet__stimulus_type__bodily_signal",
-      "cand_facet__task_io_device__physiological_recording"
+      "cand_report_on_self__report_of__internal_bodily_event"
     ],
     "variants": [
       {
@@ -49071,6 +49049,9 @@
         "task_facets": {
           "stimulus_modality": [
             "somatic"
+          ],
+          "stimulus_type": [
+            "bodily_signal"
           ],
           "task_io_device": [
             "keys_or_buttons",
@@ -49113,12 +49094,14 @@
             "auditory"
           ],
           "stimulus_type": [
-            "tones"
+            "tones",
+            "bodily_signal"
           ],
           "task_io_device": [
             "computer_screen",
             "keys_or_buttons",
-            "headphones"
+            "headphones",
+            "physiological_recording"
           ],
           "trial_structure": [
             "fixed_time_trials"
@@ -49129,9 +49112,7 @@
           "hed_auditory_perception"
         ],
         "candidates": [
-          "cand_report_on_self__prompt__heartbeat_locked_tones",
-          "cand_facet__stimulus_type__bodily_signal",
-          "cand_facet__task_io_device__physiological_recording"
+          "cand_report_on_self__prompt__heartbeat_locked_tones"
         ]
       },
       {
@@ -49164,6 +49145,9 @@
         "task_facets": {
           "stimulus_modality": [
             "somatic"
+          ],
+          "stimulus_type": [
+            "bodily_signal"
           ],
           "task_io_device": [
             "keys_or_buttons",
@@ -49199,6 +49183,9 @@
             "auditory",
             "visual"
           ],
+          "stimulus_type": [
+            "bodily_signal"
+          ],
           "task_io_device": [
             "computer_screen",
             "keys_or_buttons",
@@ -49213,9 +49200,6 @@
         "hed_process_ids": [
           "hed_auditory_perception",
           "hed_visual_perception"
-        ],
-        "candidates": [
-          "cand_facet__task_io_device__physiological_recording"
         ]
       },
       {
@@ -51338,7 +51322,6 @@
         },
         "material": "A rubber hand that is stroked in or out of time with the hidden hand and then threatened.",
         "candidates": [
-          "cand_facet__task_io_device__physiological_recording",
           "cand_experience_passively__phases__induction_then_threat_probe"
         ]
       }

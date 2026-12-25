@@ -400,6 +400,20 @@
           "definition": "Stimulation applied to the brain or a nerve directly, not through a sense organ: a magnetic pulse, a current through scalp or implanted electrodes, focused ultrasound. It may produce what the participant perceives or does, or disturb a brain region during the task. A current on the skin that is there to be felt is `electrical`.",
           "hed_tags": [],
           "hed_note": "No standard tag; catalog only."
+        },
+        {
+          "value": "data_graphics",
+          "definition": "A chart, plot, bar or gauge that shows numbers in graphic form: a pie chart of a share, a bar of accumulated earnings, a plot of the participant's own response force.",
+          "hed_tags": [
+            "Image"
+          ],
+          "hed_note": "Nearest tag; HED has no item for a chart or a graph."
+        },
+        {
+          "value": "bodily_signal",
+          "definition": "A signal from inside the participant's own body, such as the heartbeat, that the task asks the participant to attend to or to judge.",
+          "hed_tags": [],
+          "hed_note": "No standard tag; catalog only. The modality `somatic` says that the signal is felt through the body."
         }
       ]
     },
@@ -668,6 +682,12 @@
           "definition": "A lamp, an LED or a flash unit whose light is itself the stimulus or signal, as against an image on a display: a flickering LED, a photic stimulation lamp, a coloured room light, a signal light on a panel.",
           "hed_tags": [],
           "hed_note": "No standard tag found for a lamp or LED as a device."
+        },
+        {
+          "value": "physiological_recording",
+          "definition": "Equipment that records a bodily signal the task depends on while the task runs, such as an electrocardiogram whose beats time the stimuli. A recording that the task does not use while it runs is a measurement and not a device of the task.",
+          "hed_tags": [],
+          "hed_note": "No standard tag; catalog only."
         }
       ]
     },
@@ -718,7 +738,13 @@
         },
         {
           "value": "adaptive_trials",
-          "definition": "Difficulty changes with the participant's performance, as in a staircase.",
+          "definition": "What is presented on a trial is set from the participant's earlier responses: difficulty that follows performance, as in a staircase, or a stimulus adjusted so that two answers stay equally likely.",
+          "hed_tags": [],
+          "hed_note": "No standard tag; catalog only."
+        },
+        {
+          "value": "graded_intensity_series",
+          "definition": "The intensity of the stimulus is stepped in one direction through a series, rising or falling, until a set level is reported by the participant or observed by the examiner (the method of limits). When each step depends on the last response, as in a staircase, the value is `adaptive_trials`.",
           "hed_tags": [],
           "hed_note": "No standard tag; catalog only."
         }
@@ -754,6 +780,14 @@
             "Feedback"
           ],
           "hed_note": "Exact tag; HED has no tag for the timing."
+        },
+        {
+          "value": "limit_warning",
+          "definition": "A signal given only when performance crosses a set limit, and not after each trial: a message after three misses in a row, rumble-strip noise when a simulated vehicle leaves the road.",
+          "hed_tags": [
+            "Feedback"
+          ],
+          "hed_note": "Feedback in general; HED has no tag for a signal given only at a limit."
         }
       ]
     },

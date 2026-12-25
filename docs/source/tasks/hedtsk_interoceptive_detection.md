@@ -64,6 +64,7 @@ The forms of the task that studies use, each described in full.
     - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: a number, on each item; the player is told beforehand.
     - <a href="vocabulary.html#answer-label-confidence-in-own-answer">Confidence in own answer</a>: a place on a continuous scale, on each item; the player is told beforehand. A line from no confidence to full confidence in the best-known version; other versions use numbered steps.
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-somatic">somatic</a>
+    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-bodily-signal">bodily signal</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
 * - <span id="variation-heartbeat-counting-schandry"></span>Heartbeat Counting (Schandry)
@@ -72,6 +73,7 @@ The forms of the task that studies use, each described in full.
     - Answer asked: <a href="vocabulary.html#rule-monitor-self-answer-asked-count">count</a>
     - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: a number, on each item; the player is told beforehand.
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-somatic">somatic</a>
+    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-bodily-signal">bodily signal</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
     - Settings: <a href="vocabulary.html#setting-block-duration">block duration</a>
@@ -81,8 +83,8 @@ The forms of the task that studies use, each described in full.
     - Answer asked: <a href="vocabulary.html#rule-monitor-self-answer-asked-compare-with-outside-signal">compare with outside signal</a>
     - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of 2 categories, on each item; the player is told beforehand.
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-somatic">somatic</a>, <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>
-    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-tones">tones</a>
-    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-headphones">headphones</a>
+    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-tones">tones</a>, <a href="vocabulary.html#facet-stimulus-type-bodily-signal">bodily signal</a>
+    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-headphones">headphones</a>, <a href="vocabulary.html#facet-task-io-device-physiological-recording">physiological recording</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
     - Also engages: [Auditory perception](../processes/auditory_and_pre_attentive_deviance_processing.md#hed-auditory-perception)
 * - <span id="variation-interoceptive-attention-manipulation"></span>Interoceptive Attention Manipulation
@@ -90,6 +92,7 @@ The forms of the task that studies use, each described in full.
   - - Compares: Heart and brain responses while attending to the heartbeat against while attending to an outside stimulus.
     - No answer is asked.
     - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-somatic">somatic</a>, <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>, <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
+    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-bodily-signal">bodily signal</a>
     - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-headphones">headphones</a>
     - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>, <a href="vocabulary.html#facet-trial-structure-blocked-trials">blocked trials</a>
     - Also engages: [Auditory perception](../processes/auditory_and_pre_attentive_deviance_processing.md#hed-auditory-perception), [Visual perception](../processes/face_and_object_perception.md#hed-visual-perception)
@@ -106,6 +109,7 @@ The forms of the task that studies use, each described in full.
 ## Studies compared with this task
 
 - [Pereira et al. (2020)](../papers/pereira_2020_disentangling_origins_confidence.md), Observation condition: confidence rating for an observed decision (dataset task label main): new task, compared with the base form; 1 difference (draft model)
+- [Veillette et al. (2026)](../papers/veillette_2026_listening_your_heart.md), Heartbeat discrimination task (dataset label discrimination): the variant "Heartbeat Discrimination (Whitehead)"; 2 differences (draft model)
 
 ## Key references
 
@@ -126,4 +130,6 @@ The forms of the task that studies use, each described in full.
 Datasets on [NEMAR](https://nemar.org) that run the task, from the task models of their papers:
 
 - Disentangling the origins of confidence in speeded perceptual judgments through multimodal imaging: [10.82901/nemar.on002158](https://doi.org/10.82901/nemar.on002158)
+- Auditory Streaming and Interoception: [10.82901/nemar.on007895](https://doi.org/10.82901/nemar.on007895) (variation [Heartbeat Discrimination (Whitehead)](#variation-heartbeat-discrimination-whitehead))
+- Auditory Streaming and Interoception: [10.82901/nemar.on007949](https://doi.org/10.82901/nemar.on007949) (variation [Heartbeat Discrimination (Whitehead)](#variation-heartbeat-discrimination-whitehead))
 
